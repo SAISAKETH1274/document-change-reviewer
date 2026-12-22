@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "annotation": "Source-only annotation of dominant within-section correspondence, frozen before model inference on these cases. IDs are paragraph ordinals after normalization.",
+  "cases": {
+    "2.2": {
+      "matches": [[1,1],[2,2],[3,3],[4,4],[5,5],[6,6],[7,7]],
+      "added": [8,9,10],
+      "removed": [8],
+      "rewritten": [],
+      "notes": "The former criminal-construction paragraph is replaced by a different list of limitations."
+    },
+    "2.4": {
+      "matches": [[1,2]],
+      "added": [1,3,4],
+      "removed": [2],
+      "rewritten": [1],
+      "notes": "The general route for reporting violations becomes the right to file a complaint. The former opioid-program-specific route has no distinct successor."
+    },
+    "2.13": {
+      "matches": [[1,1],[2,2],[3,3],[4,4]],
+      "added": [],
+      "removed": [5,6,7,8,9,10,11,12],
+      "rewritten": [],
+      "notes": "The separate list-of-disclosures subsection leaves this section. Removals are scoped to this section."
+    },
+    "2.16": {
+      "matches": [[1,1],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],[9,10],[10,11],[11,12],[12,13]],
+      "added": [2,14,15],
+      "removed": [13],
+      "rewritten": [7,12],
+      "notes": "Paper and electronic requirements move into nested lists. An exception and breach subsection are added, and the reserved placeholder is removed."
+    },
+    "2.32": {
+      "matches": [[1,1],[2,[3,4,7]],[3,8]],
+      "added": [2,5,6,9],
+      "removed": [4],
+      "rewritten": [],
+      "notes": "The former long notice is redistributed among the notice body, the pre-existing consent exception, and the authorization warning. Two new exception paragraphs intervene before the warning. The new statement heading is separate scaffolding."
+    },
+    "2.33": {
+      "matches": [[1,[1,2]],[2,[4,7]],[26,8]],
+      "added": [3,5,6],
+      "removed": [3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+      "rewritten": [],
+      "notes": "The opening consent condition and the directly authorized disclosures are separated. The older onward-disclosure condition and contractor-specific permission survive in the new lead-in and contractor paragraph, separated by newly enumerated covered-entity and program cases. The old example list is absent here."
+    },
+    "2.35": {
+      "matches": [[1,1],[2,2],[3,3],[4,4],[5,5],[6,6],[7,7],[8,8],[9,9]],
+      "added": [],
+      "removed": [],
+      "rewritten": [9],
+      "notes": "Positions remain stable through edits to terminology and restrictions."
+    },
+    "2.66": {
+      "matches": [[1,1],[2,2],[3,9],[4,10],[5,14],[6,15]],
+      "added": [3,4,5,6,7,8,11,12,13],
+      "removed": [],
+      "rewritten": [4],
+      "notes": "The previous requirements paragraph continues as the new requirements lead. Newly spelled-out criteria have no explicit old counterpart in this section, even when old text points elsewhere."
+    },
+    "25.110": {
+      "matches": [[3,1],[4,2],[[5,10],3],[6,4],[7,5],[8,[6,7,8,9,10,11]],[9,13],[11,14]],
+      "added": [12],
+      "removed": [1,2],
+      "rewritten": [9],
+      "notes": "The two separated admonitions on rare use and restricted reporting are consolidated into one paragraph. The older foreign-entity condition is expanded into a lead-in, four conditions, and a risk-review clause. The removed introductory and individual-exception passages are scored only within this section."
+    },
+    "25.200": {
+      "matches": [[1,1],[2,2],[3,3],[[4,9],4],[5,5],[[6,7],6]],
+      "added": [],
+      "removed": [8],
+      "rewritten": [],
+      "notes": "The registration maintenance clause now incorporates the annual update paragraph that previously appeared later. The eligibility statement also absorbs its introductory line."
+    },
+    "25.205": {
+      "matches": [[1,1],[[2,4],2]],
+      "added": [],
+      "removed": [3],
+      "rewritten": [1],
+      "notes": "The noncompliance condition and the alternative-award action become one paragraph. The intervening separate determination-of-qualification step disappears."
+    },
+    "180.715": {
+      "matches": [[1,1],[2,2],[3,3],[4,4],[5,6],[6,8],[7,9],[8,10],[9,11],[10,12],[11,13],[12,14]],
+      "added": [5,7],
+      "removed": [],
+      "rewritten": [8],
+      "notes": "Two conditions are inserted into the reasons list. A shift in position is not evidence of a split."
+    },
+    "200.329": {
+      "matches": [[1,1],[[2,3],2],[4,3],[5,4],[6,5],[7,6],[8,7],[9,8],[[10,11,12],9],[13,10],[14,11]],
+      "added": [],
+      "removed": [],
+      "rewritten": [4,9,13,14],
+      "notes": "The reporting-collection requirements are consolidated, and the lead-in with positive and adverse developments is rewritten as one paragraph."
+    }
+  }
+}

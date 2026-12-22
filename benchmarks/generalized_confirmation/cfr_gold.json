@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "cases": {
+    "1910.21": {
+      "matches": [
+        [
+          [
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "added": [],
+      "removed": [],
+      "rewritten": [
+        2,
+        3
+      ],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2016-11-18/html/2016-24557.htm",
+      "note": "The section analysis explicitly lists these five prior local scope provisions when explaining the new single scope. The two housekeeping passages are retained controls, and this excerpt does not trace section-specific exceptions that went elsewhere. The rulemaking also appears in diagnosis, but these sections and passage texts are distinct."
+    },
+    "1303.4": {
+      "matches": [
+        [
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "added": [],
+      "removed": [],
+      "rewritten": [
+        1
+      ],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2016-09-06/html/2016-19748.htm",
+      "note": "The final redesignation table maps the old financial-assistance and waiver sections to §1303.4. The excerpt covers the cost-share ceiling, the cross-reference to the waiver, the match cap and the general waiver provision. Historical exceptions and training provisions are outside this excerpt. The insurance section is a control mapped by the same table."
+    }
+  }
+}

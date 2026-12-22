@@ -1,0 +1,579 @@
+--- a/reviewer/alignment.py
++++ b/reviewer/alignment.py
+@@ -11,7 +11,6 @@
+ 
+ from .baseline import terms
+ from .document import Clause, normalized
+-from .ordered_groups import propose_anchored_insertions, propose_conditional_groups, propose_ordered_groups
+ from .scoped_groups import propose_scoped_groups
+ from .semantics import EmbeddingError, RerankingError
+ from .structural import propose_groups
+@@ -43,7 +42,7 @@
+ 
+ 
+ def align(before: list[Clause], after: list[Clause], model=None, allow_groups=True, reranker=None,
+-          *, group_finder=propose_groups, merge_finder=None, split_finder=None):
++          *, group_finder=propose_groups, merge_finder=None):
+     remaining_old = {c.id: c for c in before}
+     remaining_new = {c.id: c for c in after}
+     exact = []
+@@ -73,12 +72,6 @@
+             *_group_edges(right, left, split=False, group_finder=group_finder),
+             *_group_edges(before, after, split=True, group_finder=propose_scoped_groups),
+             *_group_edges(after, before, split=False, group_finder=propose_scoped_groups),
+-            *_group_edges(before, after, split=True, group_finder=propose_ordered_groups),
+-            *_group_edges(after, before, split=False, group_finder=propose_ordered_groups),
+-            *_group_edges(before, after, split=True, group_finder=propose_conditional_groups),
+-            *_group_edges(after, before, split=False, group_finder=propose_conditional_groups),
+-            *_group_edges(before, after, split=True, group_finder=propose_anchored_insertions),
+-            *_group_edges(after, before, split=False, group_finder=propose_anchored_insertions),
+         ]
+         reserved_old = {edge.old[0]: edge.new[0] for edge in exact}
+         reserved_new = {edge.new[0]: edge.old[0] for edge in exact}
+@@ -90,12 +83,6 @@
+             proposals.extend(edge for edge in with_anchors if any(reserved_old.get(i) in edge.new for i in edge.old))
+         if merge_finder is not None:
+             proposals.extend(_group_edges(after, before, split=False, group_finder=merge_finder))
+-        if split_finder is not None:
+-            # A verbatim surviving provision already accounts for the old body.
+-            # Require ordered or hierarchical evidence to treat a related new
+-            # paragraph as part of a split rather than an addition.
+-            proposals.extend(edge for edge in _group_edges(before, after, split=True, group_finder=split_finder)
+-                             if edge.old[0] not in reserved_old)
+         for edge in proposals:
+             # A consolidation may contain a verbatim match. An unrelated
+             # group must still leave both ends of a verbatim match together.
+@@ -109,7 +96,6 @@
+                 edge = replace(edge, score=max(edge.score, prior.score),
+                                signals=tuple(dict.fromkeys((*prior.signals, *edge.signals))))
+             structural[key] = edge
+-    structural = _prefer_complete_runs(structural)
+     contested_old = {i for edge in structural.values() for i in edge.old}
+     contested_new = {i for edge in structural.values() for i in edge.new}
+     contested = [edge for edge in exact if edge.old[0] in contested_old and edge.new[0] in contested_new]
+@@ -122,50 +108,25 @@
+     return exact, selected, candidates, optimizer
+ 
+ 
+-def _prefer_complete_runs(structural):
+-    # A shorter group is redundant when an ordered run already accounts for its
+-    # members and supplies independent evidence for the omissions.
+-    runs = [edge for edge in structural.values() if any(signal.startswith("Ordered ") for signal in edge.signals)]
+-    return {key: edge for key, edge in structural.items() if not any(
+-        run.score >= edge.score and (
+-            (run.old == edge.old and set(edge.new) < set(run.new))
+-            or (run.new == edge.new and set(edge.old) < set(run.old))
+-        ) for run in runs
+-    )}
+-
+-
+ def rerank(candidates, before, after, reranker):
+     def passage(clauses, identities):
+         return "\n".join(" ".join((clauses[i].title, clauses[i].text)).strip() for i in identities)
+ 
+     pairs = [(passage(before, edge.old), passage(after, edge.new)) for edge in candidates]
+-    component_ranges = {}
+-    for index, (edge, (left, right)) in enumerate(zip(candidates, list(pairs), strict=True)):
+-        if not edge.structural or any(signal.startswith("Ordered ") for signal in edge.signals):
+-            continue
+-        start = len(pairs)
+-        if len(edge.old) > 1:
+-            pairs.extend((passage(before, (identity,)), right) for identity in edge.old)
+-        else:
+-            pairs.extend((left, passage(after, (identity,))) for identity in edge.new)
+-        component_ranges[index] = slice(start, len(pairs))
+     try:
+         scores = np.asarray(reranker.score(pairs))
+-        if scores.shape != (len(pairs),) or not np.isfinite(scores).all():
+-            raise ValueError("Expected one finite score per passage pair.")
++        if scores.shape != (len(candidates),) or not np.isfinite(scores).all():
++            raise ValueError("Expected one finite score per candidate.")
+     except (RuntimeError, TypeError, ValueError) as error:
+         raise RerankingError("The local cross-encoder could not score the candidate links.") from error
+-    reranked = []
+-    for index, edge in enumerate(candidates):
+-        score = float(scores[index])
+-        if index in component_ranges:
+-            # Topic similarity of an entire group must not hide a member
+-            # receiving little support. The retrieval score still stands.
+-            weakest = float(scores[component_ranges[index]].min())
+-            score = min(score, max(0.5, weakest + 0.20))
+-        reranked.append(replace(edge, score=min(0.995, max(0.0, edge.score + RERANK_DELTA * (score - 0.5))),
+-                                signals=(*edge.signals, "Cross-encoder relevance")))
+-    return reranked
++    return [
++        replace(
++            edge,
++            score=min(0.995, max(0.0, edge.score + RERANK_DELTA * (float(score) - 0.5))),
++            signals=(*edge.signals, "Cross-encoder relevance"),
++        )
++        for edge, score in zip(candidates, scores, strict=True)
++    ]
+ 
+ 
+ def _cosine(documents: list[str], split: int, *, analyzer: str, ngrams: tuple[int, int]):
+--- a/reviewer/compare.py
++++ b/reviewer/compare.py
+@@ -18,13 +18,12 @@
+ def compare_with_report(
+     before: list[Clause], after: list[Clause], model=None, *,
+     allow_groups=True, reranker=None, include_candidates=False,
+-    group_finder=propose_groups, merge_finder=None, split_finder=None, review_policy=needs_review,
++    group_finder=propose_groups, merge_finder=None, review_policy=needs_review,
+ ):
+     old = {clause.id: clause for clause in before}
+     new = {clause.id: clause for clause in after}
+     exact, selected, candidates, optimizer = align(
+-        before, after, model, allow_groups, reranker, group_finder=group_finder,
+-        merge_finder=merge_finder, split_finder=split_finder,
++        before, after, model, allow_groups, reranker, group_finder=group_finder, merge_finder=merge_finder,
+     )
+     uncertain = {edge for edge in selected if review_policy(edge, candidates, selected)}
+     stationary = _stationary(exact + [edge for edge in selected if edge not in uncertain])
+--- a/reviewer/document.py
++++ b/reviewer/document.py
+@@ -13,10 +13,9 @@
+ MAX_TEXT = 120_000
+ MAX_CLAUSES = 250
+ NUMBERED = re.compile(r"^(?:(?P<prefix>§|Sec\.)\s*)?(?P<number>\d+(?:\.\d+)*\.?)[ \t]+(?P<title>\D.+)$")
+-MARKER = re.compile(r"^((?:\(\s*[a-zA-Z0-9]+\s*\)\s*)+)")
++MARKER = re.compile(r"^((?:\([a-zA-Z0-9]+\)\s*)+)")
+ ROMAN = re.compile(r"(?:i|ii|iii|iv|v|vi|vii|viii|ix|x)")
+ PAGE_LABEL = re.compile(r"^(?:page\s+\d+(?:\s+of\s+\d+)?|\d+ of \d+)$", re.I)
+-CITATION_TAIL = re.compile(r"^(?:C\.?F\.?R\.?|F\.?R\.?|U\.?S\.?C\.?|Stat\.)\s", re.I)
+ 
+ 
+ class DocumentError(ValueError):
+@@ -66,12 +65,10 @@
+             if not number:
+                 self.levels.clear()
+         elif not number.startswith("("):
+-            return tuple(self.levels.values())
++            return ()
+         else:
+             label = MARKER.match(number)
+-            if not label:
+-                return tuple(self.levels.values())
+-            parts = re.findall(r"\(([^)]+)\)", "".join(label[1].split()))
++            parts = re.findall(r"\(([^)]+)\)", label[1])
+             marker = parts[-1]
+             alpha = self.levels.get(10)
+             if len(parts) > 1:
+@@ -127,7 +124,7 @@
+             if PAGE_LABEL.fullmatch(line):
+                 continue
+             if not line:
+-                if not at_page_start and chunks and (heading or not number):
++                if not at_page_start and not heading and not number:
+                     finish()
+                 continue
+             if label := _heading(line):
+@@ -154,7 +151,7 @@
+     if match and len(match.group("title")) <= 110:
+         number, title = match["number"], match["title"]
+         # A wrapped citation such as "422 of this chapter" is body text.
+-        if match["prefix"] or not number.isdecimal() or (title[0].isupper() and not CITATION_TAIL.match(title)):
++        if match["prefix"] or not number.isdecimal() or title[0].isupper():
+             return number.rstrip("."), title
+     if 4 <= len(line) <= 80 and line.isupper() and line[0].isalpha() and not line.endswith("."):
+         return "", line
+--- a/reviewer/main.py
++++ b/reviewer/main.py
+@@ -15,7 +15,7 @@
+ from .document import DocumentError, MAX_BYTES, read_pdf
+ from .explain import configured_model, explain_changes
+ from .reranker import load_reranker
+-from .semantic_merges import propose_review_merges, propose_review_splits
++from .semantic_merges import propose_review_merges
+ from .semantics import ContextualEmbeddingError, EmbeddingError, RerankingError, load_local_model
+ from .sentence_groups import propose_with_phrases, propose_with_sentences
+ from .structural import propose_groups
+@@ -132,13 +132,10 @@
+         "The local cross-encoder could not be loaded. Candidate scores use the available retrieval signals.",
+     )
+     while True:
+-        semantic_groups = {
+-            "merge_finder": partial(propose_review_merges, model=contextual),
+-            "split_finder": partial(propose_review_splits, model=contextual),
+-        } if contextual is not None else {}
++        merge_finder = partial(propose_review_merges, model=contextual) if contextual is not None else None
+         try:
+             rows, engine = compare_with_report(before, after, encoder, reranker=reranker,
+-                                               group_finder=group_finder, **semantic_groups)
++                                               group_finder=group_finder, merge_finder=merge_finder)
+             break
+         except ContextualEmbeddingError:
+             contextual = None
+@@ -152,7 +149,6 @@
+     engine["sentence_alignment"] = group_finder is not propose_groups
+     engine["phrase_alignment"] = group_finder is propose_with_phrases
+     engine["contextual_merges"] = contextual is not None
+-    engine["contextual_splits"] = contextual is not None
+     engine["cross_encoder"] = reranker is not None
+     if model:
+         notes, failed = explain_changes(rows, model)
+--- a/reviewer/ordered_groups.py
++++ /dev/null
+@@ -1,233 +0,0 @@
+-"""Align successive fragments and conditional provisions as complete groups."""
+-
+-from collections import Counter
+-from difflib import SequenceMatcher
+-import re
+-
+-from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
+-
+-from .document import MARKER, normalized
+-from .sentence_groups import is_list_context, is_list_prompt, sentence_units
+-from .structural import Group
+-
+-MAX_ORDERED_PARTS = 16
+-MAX_WORDS = 600
+-WORD = re.compile(r"[^\W_]+")
+-CITATION = re.compile(r"\(\s*§{1,2}\s*[^()]*\)")
+-LIST_PROMPT = re.compile(r"^(?:(?:all|any|one) of )?(?:the )?following (?:conditions|criteria|requirements)\b", re.I)
+-CONDITION = re.compile(r"^(?:if|when|unless|where|provided that)\b", re.I)
+-
+-
+-def _words(text):
+-    text = CITATION.sub(" ", normalized(text)).casefold()
+-    text = re.sub(r"\bsec\.\s*", "section ", text)
+-    return tuple(WORD.findall(text))
+-
+-
+-def _body(clause):
+-    return MARKER.sub("", clause.text or clause.title, count=1)
+-
+-
+-def _enumeration(clause):
+-    marker = MARKER.match(clause.number or clause.text)
+-    return "".join(marker[1].split()) if marker else ""
+-
+-
+-def _list_children(clauses):
+-    """Recognize a short introduction only when its complete list is present."""
+-    children = {}
+-    for i, clause in enumerate(clauses):
+-        if not LIST_PROMPT.match(_body(clause)) or not clause.text.rstrip().endswith((":", "—", "--")):
+-            continue
+-        for count, child in enumerate(clauses[i + 1:], 1):
+-            if child.id != clause.id + count or _enumeration(child) != f"({count})":
+-                break
+-        else:
+-            count = len(clauses) - i
+-        if count >= 3:
+-            children[clause.id] = clauses[i + count - 1].id
+-    return children
+-
+-
+-def _windows(clauses):
+-    lists = _list_children(clauses)
+-    texts = [_words(_body(clause)) for clause in clauses]
+-    for start, first in enumerate(clauses):
+-        words, sizes, terms = [], [], set()
+-        last_required = 0
+-        for i in range(start, min(start + MAX_ORDERED_PARTS, len(clauses))):
+-            clause = clauses[i]
+-            if clause.id != first.id + i - start or not texts[i]:
+-                break
+-            if clause.parents[:1] != first.parents[:1] and clause.parents and first.parents:
+-                # Section headings are boundaries, even when their bodies have similar text.
+-                if not clause.parents[0].number.startswith("(") and not first.parents[0].number.startswith("("):
+-                    break
+-            part = texts[i]
+-            if clause.id in lists:
+-                last_required = max(last_required, lists[clause.id])
+-                part = ()
+-            sizes.append(len(part))
+-            words.extend(part)
+-            terms.update(part)
+-            if len(words) > MAX_WORDS:
+-                break
+-            if len(sizes) >= 2 and clause.id >= last_required and sum(size > 0 for size in sizes) >= 2:
+-                yield (tuple(range(first.id, clause.id + 1)), tuple(words), tuple(sizes), frozenset(terms))
+-
+-
+-def _coverage(whole, words, sizes, *, list_prompt=False):
+-    matching = set()
+-    blocks = _matches(whole, words)
+-    for block in blocks:
+-        matching.update(range(block.b, block.b + block.size))
+-    consumed = 0
+-    for size in sizes:
+-        if size:
+-            count = sum(i in matching for i in range(consumed, consumed + size))
+-            minimum = size if size <= 3 else max(4, (0.32 if list_prompt else 0.58) * size)
+-            # A rewritten member may carry additional material around a long
+-            # verbatim anchor. Check that the anchor belongs to this member.
+-            strong_anchor = any(_distinct_anchor(words, block, consumed, consumed + size) for block in blocks)
+-            if count < minimum and not strong_anchor:
+-                return None
+-        consumed += size
+-    return len(matching) / len(whole), len(matching) / len(words)
+-
+-
+-def _distinct_anchor(words, block, start, end):
+-    shared = words[max(start, block.b):min(end, block.b + block.size)]
+-    return len(shared) >= max(6, 0.24 * (end - start)) and len(set(shared) - ENGLISH_STOP_WORDS) >= 4
+-
+-
+-def propose_ordered_groups(whole_side, fragment_side):
+-    """Find strongly supported runs before discarding their smallest fragments."""
+-    windows = list(_windows(fragment_side))
+-    results = {}
+-    for clause in whole_side:
+-        whole = _words(_body(clause))
+-        if not 10 <= len(whole) <= MAX_WORDS:
+-            continue
+-        terms = set(whole)
+-        candidates = []
+-        for ids, words, sizes, other in windows:
+-            if not 0.65 <= len(words) / len(whole) <= 1.45:
+-                continue
+-            has_prompt = 0 in sizes
+-            floor = 0.58 if has_prompt else 0.75
+-            if len(terms & other) < floor * len(terms):
+-                continue
+-            coverage = _coverage(whole, words, sizes, list_prompt=has_prompt)
+-            if coverage is None or min(coverage) < floor:
+-                continue
+-            recall, precision = coverage
+-            if has_prompt:
+-                signal = "Ordered conditions with their list introduction"
+-            else:
+-                signal = "Ordered fragments with independent evidence"
+-            score = 0.60 + 0.36 * (0.6 * recall + 0.4 * precision)
+-            candidates.append(Group(ids, score, (signal,)))
+-        if candidates:
+-            results[clause.id] = sorted(candidates, key=lambda group: (-group.score, -len(group.ids), group.ids))[:3]
+-    return results
+-
+-
+-def propose_conditional_groups(whole_side, fragment_side):
+-    """Align a condition and one of its children using their shared local context."""
+-    contexts = {(clause.number, normalized(clause.text)): clause for clause in fragment_side
+-                if clause.number and CONDITION.match(clause.text)}
+-    pairs = []
+-    for child in fragment_side:
+-        for scope in reversed(child.parents):
+-            parent = contexts.get((scope.number, normalized(scope.text)))
+-            if parent is not None and parent.id < child.id:
+-                pairs.append((parent, child, _words(parent.text), _words(child.text)))
+-                break
+-    result = {}
+-    for clause in whole_side:
+-        if not CONDITION.match(clause.text):
+-            continue
+-        # Match the conditional sentence separately from other duties removed in the revision.
+-        old = _words(sentence_units(clause.text)[0])
+-        options = []
+-        for parent, child, condition, duty in pairs:
+-            shared = set(old) & set(duty)
+-            if len(shared) < 7 or len(shared) < 0.60 * len(set(duty)):
+-                continue
+-            boundary = next((i for i, word in enumerate(old) if word in ("may", "must", "shall")), 0)
+-            if boundary < 6:
+-                continue
+-            premise = _words(clause.text.split(",", 1)[0])
+-            prefix = _words(parent.text.split(",", 1)[0])
+-            premise_match = SequenceMatcher(None, premise, prefix, autojunk=False).ratio()
+-            premise_coverage = len(set(premise) & (set(prefix) | set(duty))) / len(set(premise))
+-            duty_match = SequenceMatcher(None, old[boundary:], duty, autojunk=False).ratio()
+-            if premise_match < 0.61 or premise_coverage < 0.80 or duty_match < 0.50:
+-                continue
+-            score = 0.65 + 0.30 * (0.25 * premise_match + 0.75 * duty_match)
+-            options.append(Group((parent.id, child.id), score, ("Shared condition and its subordinate duty",)))
+-        if options:
+-            result[clause.id] = sorted(options, key=lambda group: (-group.score, group.ids))[:2]
+-    return result
+-
+-
+-def _matches(old, new):
+-    return SequenceMatcher(None, old, new, autojunk=False).get_matching_blocks()[:-1]
+-
+-
+-def _fourgrams(words):
+-    return set(zip(words, words[1:], words[2:], words[3:]))
+-
+-
+-def _insertion_grams(clause):
+-    if is_list_context(_body(clause)):
+-        return set()
+-    units = sentence_units(_body(clause))
+-    evidence = [_words(unit) for unit in units if not is_list_prompt(unit)]
+-    return set().union(*(_fourgrams(unit) for unit in evidence))
+-
+-
+-def propose_anchored_insertions(whole_side, fragment_side):
+-    """Find an adjacent clause absorbed as a distinct exception, example, or requirement."""
+-    text = {clause.id: _words(_body(clause)) for clause in fragment_side}
+-    whole_text = {clause.id: _words(_body(clause)) for clause in whole_side}
+-    source_grams = {clause.id: _insertion_grams(clause) for clause in fragment_side}
+-    source_frequency = Counter(gram for grams in source_grams.values() for gram in grams)
+-    target_grams = {i: _fourgrams(words) for i, words in whole_text.items()}
+-    target_frequency = Counter(gram for grams in target_grams.values() for gram in grams)
+-    terms = {i: set(words) - ENGLISH_STOP_WORDS for i, words in text.items()}
+-    result = {}
+-    for i, whole in whole_text.items():
+-        if not 15 <= len(whole) <= MAX_WORDS:
+-            continue
+-        vocabulary = set(whole) - ENGLISH_STOP_WORDS
+-        ranked = []
+-        for j, words in terms.items():
+-            overlap = len(vocabulary & words)
+-            if overlap >= 5 and 8 <= len(text[j]) <= MAX_WORDS:
+-                ranked.append((2 * overlap / (len(words) + len(vocabulary)), j))
+-        candidates = {}
+-        for _, primary in sorted(ranked, reverse=True)[:5]:
+-            lead = _matches(text[primary], whole)
+-            matched = sum(block.size for block in lead)
+-            recall, precision = matched / len(whole), matched / len(text[primary])
+-            if recall < 0.30 or (precision < 0.40 and recall < 0.55):
+-                continue
+-            occupied = {k for block in lead for k in range(block.b, block.b + block.size)}
+-            for secondary in (primary - 1, primary + 1):
+-                distinctive = {gram for gram in source_grams.get(secondary, set()) & target_grams[i]
+-                               if source_frequency[gram] == target_frequency[gram] == 1
+-                               and sum(word not in ENGLISH_STOP_WORDS for word in gram) >= 2}
+-                if not distinctive:
+-                    continue
+-                if not any(tuple(whole[k:k+4]) in distinctive and not occupied.intersection(range(k, k + 4))
+-                           for k in range(len(whole) - 3)):
+-                    continue
+-                ids = tuple(sorted((primary, secondary)))
+-                score = 0.77 + 0.16 * (0.65 * recall + 0.35 * precision)
+-                candidate = Group(ids, score, ("Adjacent provision contributes a distinctive retained phrase",))
+-                if ids not in candidates or score > candidates[ids].score:
+-                    candidates[ids] = candidate
+-        if candidates:
+-            result[i] = sorted(candidates.values(), key=lambda group: (-group.score, group.ids))[:2]
+-    return result
+--- a/reviewer/scoped_groups.py
++++ b/reviewer/scoped_groups.py
+@@ -1,13 +1,10 @@
+ """Recognize repeated duties whose original provisions had different scopes."""
+ 
+-from collections import Counter, defaultdict
++from collections import defaultdict
+ from difflib import SequenceMatcher
+ from functools import lru_cache
+ from itertools import combinations
+-from math import log1p
+ import re
+-
+-from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
+ 
+ from .document import normalized
+ from .structural import Group, MAX_GROUP_PARTS
+@@ -98,71 +95,4 @@
+             score = min(supported[pair] for pair in combinations(ids, 2))
+             groups.append(Group(ids, 0.84 + 0.15 * score, ("Equivalent duties under distinct scopes",)))
+         result[target.id] = sorted(groups, key=lambda group: (-group.score, -len(group.ids), group.ids))[:3]
+-    return _extend_parallel_sections(result, targets, sources)
+-
+-
+-def _section(clause):
+-    return clause.parents[0].number if clause.parents else ""
+-
+-
+-def _content(clause):
+-    return set(_words(clause.text)) - ENGLISH_STOP_WORDS - {"paragraph", "reference", "section", "shall", "must"}
+-
+-
+-def _extend_parallel_sections(groups, targets, sources):
+-    """Reuse a confirmed section consolidation when other parallel duties were rewritten."""
+-    by_source = {clause.id: clause for clause in sources}
+-    by_target = {clause.id: clause for clause in targets}
+-    corroborated = defaultdict(set)
+-    used = set()
+-    for identity, options in groups.items():
+-        for group in options:
+-            used.update(group.ids)
+-            sections = {_section(by_source[i]) for i in group.ids}
+-            if len(sections) == 2 and all(section and not section.startswith("(") for section in sections):
+-                corroborated[(*sorted(sections), _section(by_target[identity]))].add(identity)
+-    if not any(len(ids) >= 2 for ids in corroborated.values()):
+-        return groups
+-
+-    content = {clause.id: _content(clause) for clause in targets if clause.id not in groups}
+-    counts = Counter(word for words in content.values() for word in words)
+-    weights = {word: 1 + log1p(len(content) / n) for word, n in counts.items()}
+-
+-    def mass(words):
+-        return sum(weights.get(word, 1 + log1p(len(content))) for word in sorted(words))
+-
+-    for (left, right, target_section), confirming_ids in corroborated.items():
+-        if len(confirming_ids) < 2:
+-            continue
+-        first = [clause for clause in sources if clause.id not in used and _section(clause) == left]
+-        second = [clause for clause in sources if clause.id not in used and _section(clause) == right]
+-        destinations = {i: words for i, words in content.items() if _section(by_target[i]) == target_section}
+-        proposed = defaultdict(list)
+-        for a in first:
+-            for b in second:
+-                if a.text.rstrip().endswith((":", "--", "—")) or b.text.rstrip().endswith((":", "--", "—")):
+-                    continue
+-                words_a, words_b = _words(a.text), _words(b.text)
+-                if words_a != words_b and _similarity(words_a, words_b) < 0.82:
+-                    continue
+-                common_duty = _content(a) & _content(b)
+-                if len(common_duty) < 2:
+-                    continue
+-                ranked = []
+-                for i, wording in destinations.items():
+-                    hits = common_duty & wording
+-                    short_repeat = len(common_duty) == len(wording) == 2 and words_a == words_b
+-                    if len(hits) < (1 if short_repeat else 3):
+-                        continue
+-                    overlap = mass(hits)
+-                    recall, precision = overlap / mass(common_duty), overlap / mass(wording)
+-                    if recall >= 0.42 and precision >= 0.22:
+-                        ranked.append((0.75 * recall + 0.25 * precision, i))
+-                ranked.sort(reverse=True)
+-                for score, i in ranked[:2]:
+-                    if score >= ranked[0][0] - 0.08:
+-                        proposed[i].append(Group(tuple(sorted((a.id, b.id))), 0.84 + 0.15 * score,
+-                                                 ("Reworded duties in corroborated parallel sections",)))
+-        for i, options in proposed.items():
+-            groups.setdefault(i, []).extend(sorted(options, key=lambda group: (-group.score, group.ids))[:3])
+-    return groups
++    return result
+--- a/reviewer/semantic_merges.py
++++ b/reviewer/semantic_merges.py
+@@ -10,7 +10,7 @@
+ from sklearn.preprocessing import normalize
+ 
+ from .semantics import ContextualEmbeddingError
+-from .sentence_groups import is_list_context, sentence_units
++from .sentence_groups import sentence_units
+ from .structural import Group, MAX_GROUP_PARTS
+ 
+ MIN_PARTS = 3
+@@ -290,9 +290,3 @@
+                                               keep_alternatives=True, cover_multiple=True, encodings=encodings))
+     return groups
+ 
+-
+-def propose_review_splits(whole, divided, *, model):
+-    # Use the evidence-checked coverage search in the opposite direction.
+-    substantive = [clause for clause in divided if not is_list_context(clause.text)]
+-    return propose_semantic_merges(whole, substantive, model=model, span_sources=True,
+-                                   keep_alternatives=True, cover_multiple=True)
+--- a/reviewer/sentence_groups.py
++++ b/reviewer/sentence_groups.py
+@@ -43,15 +43,6 @@
+ 
+ def is_list_prompt(unit: str) -> bool:
+     return len(unit.split()) <= 14 and LIST_PROMPT.search(unit) is not None
+-
+-
+-def is_list_context(text: str) -> bool:
+-    units = sentence_units(text)
+-    body = " ".join(unit for unit in units if not is_list_prompt(unit))
+-    words = set(CONTENT_WORD.findall(body.casefold()))
+-    return any(is_list_prompt(unit) for unit in units) and len(words) <= 12 and not (
+-        words & {"must", "may", "shall"}
+-    )
+ 
+ 
+ def _index(clauses: list[Clause]):

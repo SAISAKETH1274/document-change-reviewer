@@ -1,0 +1,807 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "HHS",
+      "editions": {
+        "before": {
+          "edition": 2023,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+          "source_sha256": "d77ed9c74909e769c7bfe1dc1e9bd28ac3c09ed025415a85ab795091d6e4d1fa"
+        },
+        "after": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+          "source_sha256": "aeff76198371f60470dceef686ecabe1995f8e217634fb631347a19232e61c95"
+        }
+      }
+    },
+    {
+      "name": "OMB",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+          "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+          "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+        }
+      }
+    },
+    {
+      "name": "CEQ",
+      "editions": {
+        "before": {
+          "edition": 2019,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+          "source_sha256": "01f7402471e7c3a96b06241c4b3bb6d41dd175b6c62a44b16c6d6d9746fb027a"
+        },
+        "after": {
+          "edition": 2021,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+          "source_sha256": "9f56b1c589b0337c7c35a6fe8b69688e7da22ec4265f9b02a0e6c497d17ebc91"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "438.340",
+      "before": {
+        "heading": "Managed care State quality strategy.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Submit to CMS the following:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "A copy of the initial strategy for CMS comment and feedback prior to adopting it in final."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "A copy of the revised strategy whenever significant changes, as defined in the state's quality strategy per paragraph (b)(11) of this section, are made to the document, or whenever significant changes occur within the State's Medicaid program."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 26,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Availability. The State must make the final quality strategy available on the Web site required under § 438.10(c)(3)."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Managed care State quality strategy.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Prior to adopting as final, submit to CMS the following:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "A copy of the initial strategy for CMS comment and feedback."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "A copy of the strategy—"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 26,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "Every 3 years following the review in paragraph (c)(2) of this section;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 27,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "Whenever significant changes, as defined in the State's quality strategy per paragraph (b)(10) of this section, are made to the document;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 28,
+            "xml_segment": 1,
+            "marker": "(C)",
+            "heading": "",
+            "text": "Whenever significant changes occur within the State's Medicaid program."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 29,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Availability. The State must make the final quality strategy available on the Web site required under § 438.10(c)(3)."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.315",
+      "before": {
+        "heading": "Intangible property.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Title to intangible property (see definition for Intangible property in § 200.1) acquired under a Federal award vests upon acquisition in the non-Federal entity. The non-Federal entity must use that property for the originally-authorized purpose, and must not encumber the property without approval of the Federal awarding agency. When no longer needed for the originally authorized purpose, disposition of the intangible property must occur in accordance with the provisions in § 200.313(e)."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The non-Federal entity may copyright any work that is subject to copyright and was developed, or for which ownership was acquired, under a Federal award. The Federal awarding agency reserves a royalty-free, nonexclusive and irrevocable right to reproduce, publish, or otherwise use the work for Federal purposes, and to authorize others to do so."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The non-Federal entity is subject to applicable regulations governing patents and inventions, including governmentwide regulations issued by the Department of Commerce at 37 CFR part 401, “Rights to Inventions Made by Nonprofit Organizations and Small Business Firms Under Government Awards, Contracts and Cooperative Agreements.”"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The Federal Government has the right to:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Obtain, reproduce, publish, or otherwise use the data produced under a Federal award; and"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Authorize others to receive, reproduce, publish, or otherwise use such data for Federal purposes."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(e)(1)",
+            "heading": "",
+            "text": "In response to a Freedom of Information Act (FOIA) request for research data relating to published research findings produced under a Federal award that were used by the Federal Government in developing an agency action that has the force and effect of law, the Federal awarding agency must request, and the non-Federal entity must provide, within a reasonable time, the research data so that they can be made available to the public through the procedures established under the FOIA. If the Federal awarding agency obtains the research data solely in response to a FOIA request, the Federal awarding agency may charge the requester a reasonable fee equaling the full incremental cost of obtaining the research data. This fee should reflect costs incurred by the Federal agency and the non-Federal entity. This fee is in addition to any fees the Federal awarding agency may assess under the FOIA (5 U.S.C. 552(a)(4)(A))."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Published research findings means when:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Research findings are published in a peer-reviewed scientific or technical journal; or"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "A Federal agency publicly and officially cites the research findings in support of an agency action that has the force and effect of law. “Used by the Federal Government in developing an agency action that has the force and effect of law” is defined as when an agency publicly and officially cites the research findings in support of an agency action that has the force and effect of law."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Research data means the recorded factual material commonly accepted in the scientific community as necessary to validate research findings, but not any of the following: Preliminary analyses, drafts of scientific papers, plans for future research, peer reviews, or communications with colleagues. This “recorded” material excludes physical objects ( e.g., laboratory samples). Research data also do not include:"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Trade secrets, commercial information, materials necessary to be held confidential by a researcher until they are published, or similar information which is protected under law; and"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Personnel and medical information and similar information the disclosure of which would constitute a clearly unwarranted invasion of personal privacy, such as information that could be used to identify a particular person in a research study."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Intangible property.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Title to intangible property acquired under a Federal award vests upon acquisition in the recipient or subrecipient. The recipient or subrecipient must use that intangible property for the originally authorized purpose and must not encumber the property without the approval of the Federal agency or pass-through entity. When no longer needed for the originally authorized purpose, disposition of the intangible property must occur in accordance with the provisions in § 200.313(e)."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "To the extent permitted by law, the recipient or subrecipient may copyright any work that is subject to copyright and was developed, or for which ownership was acquired, under a Federal award. The Federal agency reserves a royalty-free, nonexclusive, and irrevocable right to reproduce, publish, or otherwise use the work for Federal purposes and to authorize others to do so. This includes the right to require recipients and subrecipients to make such works available through agency-designated public access repositories."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The recipient or subrecipient is subject to applicable regulations governing patents and inventions, including government-wide regulations in 37 CFR part 401."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The Federal Government has the right to:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Obtain, reproduce, publish, or otherwise use the data produced under a Federal award; and"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Authorize others to receive, reproduce, publish, or otherwise use the data for Federal purposes."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(e)(1)",
+            "heading": "",
+            "text": "The recipient or subrecipient must provide research data relating to published research findings produced under the Federal award and that were used by the Federal Government in developing an agency action that has the force and effect of law if requested by the Federal agency in response to a Freedom of Information Act (FOIA) request. When the Federal agency obtains the research data solely in response to a FOIA request, the Federal agency may charge the requester a fee for the cost of obtaining the research data. This fee should reflect the costs incurred by the Federal agency and the recipient or subrecipient. This fee is in addition to any fees the Federal agency may assess under the FOIA (5 U.S.C. 552(a)(4)(A))."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Published research findings mean:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Research findings published in a peer-reviewed scientific or technical journal; or"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Research findings publicly cited by a Federal agency in developing an agency action that has the force and effect of law."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Research data means the recorded factual material commonly accepted in the scientific community as necessary to validate research findings. Research data does not include any of the following:"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Preliminary analyses, drafts of scientific papers, plans for future research, peer reviews, or communications with colleagues. This “recorded” material excludes physical objects (for example, laboratory samples)."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Trade secrets, commercial information, materials necessary to be held confidential by a researcher until they are published, or similar information which is protected under law; and"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Personnel, medical, and other personally identifiable information that, if disclosed, would constitute an invasion of personal privacy. Information that could identify a particular person in a research study is not considered research data."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Federal agencies should work with recipients to maximize public access to Federally funded research results and data in a manner that protects data providers' confidentiality, privacy, and security. Agencies should provide guidance to recipients to make restricted-access data available through a variety of mechanisms. FOIA may not be the most appropriate mechanism for providing access to intangible property, including Federally funded research results and data."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.420",
+      "before": {
+        "heading": "Considerations for selected items of cost.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "This section provides principles to be applied in establishing the allowability of certain items involved in determining cost, in addition to the requirements of Subtitle II of this subpart. These principles apply whether or not a particular item of cost is properly treated as direct cost or indirect (F&A) cost. Failure to mention a particular item of cost is not intended to imply that it is either allowable or unallowable; rather, determination as to allowability in each case should be based on the treatment provided for similar or related items of cost, and based on the principles described in §§ 200.402 through 200.411. In case of a discrepancy between the provisions of a specific Federal award and the provisions below, the Federal award governs. Criteria outlined in § 200.403 must be applied in determining allowability. See also § 200.102."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Considerations for selected items of cost.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "This section provides principles to be applied in establishing the allowability of certain items involved in determining cost, in addition to other requirements of this subpart. These principles apply whether or not a particular cost item is properly treated as a direct or indirect cost."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The following sections are not intended to be a comprehensive list of potential items of cost encountered under Federal awards. Failure to mention a particular item of cost, including as an example in certain sections, is not intended to imply that it is either allowable or unallowable. When determining the allowability for an item of cost, each case should be based on the treatment provided for similar or related items of cost and based on the principles described in §§ 200.402 through 200.411. In case of a discrepancy between the provisions of a specific Federal award and the provisions below, the Federal award governs. Criteria outlined in § 200.403 must be applied in determining allowability."
+          }
+        ]
+      }
+    },
+    {
+      "section": "180.860",
+      "before": {
+        "heading": "What factors may influence the debarring official's decision?",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "This section lists the mitigating and aggravating factors that the debarring official may consider in determining whether to debar you and the length of your debarment period. The debarring official may consider other factors if appropriate in light of the circumstances of a particular case. The existence or nonexistence of any factor, such as one of those set forth in this section, is not necessarily determinative of your present responsibility. In making a debarment decision, the debarring official may consider the following factors:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The actual or potential harm or impact that results or may result from the wrongdoing."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The frequency of incidents and/or duration of the wrongdoing."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Whether there is a pattern or prior history of wrongdoing. For example, if you have been found by another Federal agency or a State agency to have engaged in wrongdoing similar to that found in the debarment action, the existence of this fact may be used by the debarring official in determining that you have a pattern or prior history of wrongdoing."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Whether you are or have been excluded or disqualified by an agency of the Federal Government or have not been allowed to participate in State or local contracts or assistance agreements on a basis of conduct similar to one or more of the causes for debarment specified in this part."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Whether you have entered into an administrative agreement with a Federal agency or a State or local government that is not governmentwide but is based on conduct similar to one or more of the causes for debarment specified in this part."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Whether and to what extent you planned, initiated, or carried out the wrongdoing."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Whether you have accepted responsibility for the wrongdoing and recognize the seriousness of the misconduct that led to the cause for debarment."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Whether you have paid or agreed to pay all criminal, civil and administrative liabilities for the improper activity, including any investigative or administrative costs incurred by the government, and have made or agreed to make full restitution."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Whether you have cooperated fully with the government agencies during the investigation and any court or administrative action. In determining the extent of cooperation, the debarring official may consider when the cooperation began and whether you disclosed all pertinent information known to you."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(j)",
+            "heading": "",
+            "text": "Whether the wrongdoing was pervasive within your organization."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(k)",
+            "heading": "",
+            "text": "The kind of positions held by the individuals involved in the wrongdoing."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(l)",
+            "heading": "",
+            "text": "Whether your organization took appropriate corrective action or remedial measures, such as establishing ethics training and implementing programs to prevent recurrence."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(m)",
+            "heading": "",
+            "text": "Whether your principals tolerated the offense."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(n)",
+            "heading": "",
+            "text": "Whether you brought the activity cited as a basis for the debarment to the attention of the appropriate government agency in a timely manner."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(o)",
+            "heading": "",
+            "text": "Whether you have fully investigated the circumstances surrounding the cause for debarment and, if so, made the result of the investigation available to the debarring official."
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(p)",
+            "heading": "",
+            "text": "Whether you had effective standards of conduct and internal control systems in place at the time the questioned conduct occurred."
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(q)",
+            "heading": "",
+            "text": "Whether you have taken appropriate disciplinary action against the individuals responsible for the activity which constitutes the cause for debarment."
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(r)",
+            "heading": "",
+            "text": "Whether you have had adequate time to eliminate the circumstances within your organization that led to the cause for the debarment."
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(s)",
+            "heading": "",
+            "text": "Other factors that are appropriate to the circumstances of a particular case."
+          }
+        ]
+      },
+      "after": {
+        "heading": "What factors may influence the debarring official's decision?",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "This section lists the mitigating and aggravating factors that the debarring official may consider in determining whether to debar you and the length of your debarment period. The debarring official may consider other factors if appropriate in light of the circumstances of a particular case. The existence or nonexistence of any factor, such as one of those set forth in this section, is not necessarily determinative of your present responsibility. In making a debarment decision, the debarring official may consider the following factors:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The actual or potential harm or impact that results or may result from the wrongdoing."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The frequency of incidents or duration of the wrongdoing."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Whether there is a pattern or prior history of wrongdoing. For example, if you have been found by another Federal agency or a State agency to have engaged in wrongdoing similar to that found in the debarment action, the existence of this fact may be used by the debarring official in determining that you have a pattern or prior history of wrongdoing."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Whether you are or have been excluded or disqualified by an agency of the Federal Government or have not been allowed to participate in State or local contracts or assistance agreements on a basis of conduct similar to one or more of the causes for debarment specified in this part."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Whether you have entered into an administrative agreement with a Federal agency or a State or local government that is not government-wide but is based on conduct similar to one or more of the causes for debarment specified in this part."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Whether and to what extent you planned, initiated, or carried out the wrongdoing."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Whether you have accepted responsibility for the wrongdoing and recognize the seriousness of the misconduct that led to the cause for debarment."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Whether you have paid or agreed to pay all criminal, civil, and administrative liabilities for the improper activity, including any investigative or administrative costs incurred by the government, and have made or agreed to make full restitution."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Whether you have cooperated fully with the government agencies during the investigation and any court or administrative action. In determining the extent of cooperation, the debarring official may consider when the cooperation began and whether you disclosed all pertinent information known to you."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(j)",
+            "heading": "",
+            "text": "Whether the wrongdoing was pervasive within your organization."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(k)",
+            "heading": "",
+            "text": "The kind of positions held by the individuals involved in the wrongdoing."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(l)",
+            "heading": "",
+            "text": "Whether your organization took appropriate corrective action or implemented remedial or protective measures in the form of procedures, policies, and programs to effectively address the activity cited as a basis for the debarment."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(m)",
+            "heading": "",
+            "text": "Whether your principals tolerated the offense."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(n)",
+            "heading": "",
+            "text": "Whether you brought the activity cited as a basis for the debarment to the attention of the appropriate government agency in a timely manner."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(o)",
+            "heading": "",
+            "text": "Whether you have fully investigated the circumstances surrounding the cause for debarment and, if so, made the result of the investigation available to the debarring official."
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(p)",
+            "heading": "",
+            "text": "Whether you had effective standards of conduct and internal control systems in place at the time the questioned conduct occurred."
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(q)",
+            "heading": "",
+            "text": "Whether you have taken appropriate disciplinary action against the individuals responsible for the activity which constitutes the cause for debarment."
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(r)",
+            "heading": "",
+            "text": "Whether you have had adequate time to eliminate the circumstances within your organization that led to the cause for the debarment."
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(s)",
+            "heading": "",
+            "text": "Whether your business, technical, or professional license(s) has been suspended, terminated, or revoked."
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(t)",
+            "heading": "",
+            "text": "Other factors that are appropriate to the circumstances of a particular case."
+          }
+        ]
+      }
+    },
+    {
+      "section": "1502.6",
+      "before": {
+        "heading": "Interdisciplinary preparation.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Environmental impact statements shall be prepared using an inter-disciplinary approach which will insure the integrated use of the natural and social sciences and the environmental design arts (section 102(2)(A) of the Act). The disciplines of the preparers shall be appropriate to the scope and issues identified in the scoping process (§ 1501.7)."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Interdisciplinary preparation.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Agencies shall prepare environmental impact statements using an interdisciplinary approach that will ensure the integrated use of the natural and social sciences and the environmental design arts (section 102(2)(A) of NEPA). The disciplines of the preparers shall be appropriate to the scope and issues identified in the scoping process (§ 1501.9 of this chapter)."
+          }
+        ]
+      }
+    }
+  ]
+}

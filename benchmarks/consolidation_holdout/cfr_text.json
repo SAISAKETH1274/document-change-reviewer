@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "nasa-2025": {
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol5/xml/CFR-2025-title14-vol5.xml",
+      "sha256": "9d0a7a153e7dd52a2cfe22ade1dece503e26552d721347e88ce5d7907d98c568"
+    },
+    "edu-2025": {
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol1/xml/CFR-2025-title34-vol1.xml",
+      "sha256": "ae8240e991b053ecb0187d2f0734ad37822d7f11356dd75ebd3686796f41b806"
+    },
+    "blm-2023": {
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title43-vol2/xml/CFR-2023-title43-vol2.xml",
+      "sha256": "c0a50a0b48b89ed6064838ec9bf6e865b8473489997cf507834ff418be3b801c"
+    },
+    "blm-2025": {
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title43-vol2/xml/CFR-2025-title43-vol2.xml",
+      "sha256": "6986742598b9496b657358ada41077630a80f19a0afbf5b5c2697255862c6df8"
+    },
+    "nasa-final": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25181.htm",
+      "sha256": "78225a5a1538fc04c46577c82abc5b624b5f84f254c857684491b6bb2f9285fc"
+    },
+    "edu-final": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20687.htm",
+      "sha256": "74d3512fc8345c71e41f0b5fafb8fb031f47b3b27246547b103d9ae48adf042e"
+    },
+    "blm-final": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-12/html/2024-06997.htm",
+      "sha256": "6fbe5bc98bd89c133fd9ac241397da61183813d1806960c75a579721a5ad9c82"
+    }
+  },
+  "cases": [
+    {
+      "section": "1206.600",
+      "before": {
+        "heading": "NASA FOIA procedures",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title14-vol5/xml/CFR-2025-title14-vol5.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1206.600",
+            "marker": "§ 1206.600",
+            "heading": "General policy.",
+            "text": "(a) Notice shall be given to a submitter whenever the information requested is commercial information and has been designated by the submitter as information deemed protected from disclosure under Exemption 4 of the Act, or the Agency otherwise has reason to believe that the information may be protected from disclosure under Exemption 4. For the purpose of applying the notice requirements, commercial information is information provided by a submitter and in the possession of NASA, that may arguably be exempt from disclosure under the provisions of Exemption 4 of the FOIA (5 U.S.C. 552(b)(4)). The meaning ascribed to this term for the purpose of this notice requirement is separate and should not be confused with use of this or similar terms in determining whether information satisfies one of the elements of Exemption 4.\n(b) A submitter is a person or entity outside the Federal Government from whom the Agency directly or indirectly obtains commercial or financial information. The term submitter includes, but is not limited to corporations, state governments, individuals, and foreign governments.\n(c) The notice requirements of § 1206.601 will not apply if:\n(1) The information has been lawfully published or officially made available to the public; or\n(2) Disclosure of the information is required by a statute (other than this part); or\n(3) The submitter has received notice of a previous FOIA request which encompassed information requested in the later request, and the Agency intends to withhold and/or release information in the same manner as in the previous FOIA request.\n(d) An additional limited exception to the notice requirements of § 1206.601, to be used only when all of the following exceptional circumstances are found to be present, authorizes the Agency to withhold information that is the subject of a FOIA request, based on Exemption 4 (5 U.S.C. 552(b)(4)), without providing the submitter individual notice when:\n(1) The Agency would be required to provide notice to over ten (10) submitters, in which case, notification may be accomplished by posting or publishing the notice in a place reasonably calculated to accomplish notification.\n(2) Absent any response to the published notice, the Agency determines that if it provided notice as is otherwise required by § 1206.601, it is reasonable to assume that the submitter would object to disclosure of the information based on Exemption 4; and,\n(3) If the submitter expressed the anticipated objections, the Agency would uphold those objections.\n(e) The exception shall be used only with the approval of the Chief Counsel of the Center, the Counsel to the Inspector General, or the Associate General Counsel responsible for providing advice on the request. This exception shall not be used for a class of documents or requests, but only as warranted by an individual FOIA request.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 2,
+            "source_section": "1206.601",
+            "marker": "§ 1206.601",
+            "heading": "Notice to submitters.",
+            "text": "(a) Except as provided in § 1206.603(b) and § 1206.603(c), the Agency shall provide a submitter with prompt written notice of a FOIA request that seeks its commercial information whenever required under § 1206.600(a).\n(b) A notice to a submitter must include:\n(1) The exact language of the request or an accurate description of the request;\n(2) Access to or a description of the responsive records or portions thereof containing the commercial information to the submitter;\n(3) A description of the procedures for objecting to the release of the possibly confidential information under § 1206.602;\n(4) A time limit for responding to the Agency that shall not exceed 10 working days from the date of the letter sent to the submitter by the FOIA Office or publication of the notice (as set forth in § 1206.603(b)) to object to the release and to explain the basis for the objection;\n(5) Notice that the information contained in the submitter's objections may itself be subject to disclosure under the FOIA;\n(6) Notice that the Agency, not the submitter, is responsible for deciding whether the information shall be released or withheld;\n(7) Notice that failing to respond within the timeframe specified under § 1206.601(b)(4) will create a presumption that the submitter has no objection to the disclosure of the information in question.\n(c) Whenever the Agency provides notice pursuant to this section, the Agency shall advise the requester that notice and opportunity to comment are being provided to the submitter.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 3,
+            "source_section": "1206.602",
+            "marker": "§ 1206.602",
+            "heading": "Opportunity to object to disclosure.",
+            "text": "(a) If a submitter has any objections to the disclosure of commercial information, the submitter must provide a detailed written statement to the FOIA office that specifies all factual and/or legal grounds for withholding the particular information under any FOIA exemptions.\n(b) The submitter must include a daytime telephone number, an email and mailing address, and a fax number if available on a response to the FOIA office.\n(c) A submitter who does not respond within the time period specified under this subpart will be considered to have no objection to disclosure of the information.\n(d) Responses received by the FOIA office after the time period specified in § 1206.601(b)(4) will not be considered by the FOIA office. An extension of time to respond may be granted provided the submitter provides an explanation justifying additional time within the time period specified in § 1206.601(b)(4).",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 4,
+            "source_section": "1206.603",
+            "marker": "§ 1206.603",
+            "heading": "Notice of intent to disclose.",
+            "text": "(a) The Agency shall carefully consider any objections of the submitter in the course of determining whether to disclose commercial information. The Agency, not the submitter, is responsible for deciding whether the information will be released or withheld.\n(b) Whenever the Agency decides to disclose commercial information over the objection of a submitter, the Agency shall forward to the submitter a written statement which shall include the following:\n(1) A brief explanation as to why the Agency did not agree with any objections;\n(2) A description of the commercial information to be disclosed, sufficient to identify information to the submitter; and\n(3) A date after which disclosure is expected, which shall be no less than 10 working days from the date of the letter providing notification to the submitter by the FOIA Office (§ 1206.601).\n(c) The FOIA office will provide notification regarding a FOIA lawsuit:\n(1) To a submitter, when a requester brings suit seeking to compel disclosure of commercial information; or\n(2) To a requester, when a submitter brings suit against the Agency in order to prevent disclosure of commercial information.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 5,
+            "source_section": "1206.700",
+            "marker": "§ 1206.700",
+            "heading": "How to submit an appeal.",
+            "text": "(a) A member of the public who has requested an Agency record in accordance with subpart C of this part, and who has received an initial determination which does not comply fully with the request, may appeal such an adverse initial determination to the Administrator, or, for records as specified in § 1206.805, to the Inspector General within 90 days from the date of the initial determination letter.\n(b) The appeal must:\n(1) Be in writing;\n(2) Be addressed to the Administrator, NASA Headquarters, Executive Secretariat, Washington, DC 20546, or, for records as specified in § 1206.805, to the Inspector General, NASA Headquarters, Room 8U71, 300 E Street, SW, Washington, DC 20546;\n(3) Be identified clearly on the envelope and in the letter as an “Appeal under the Freedom of Information Act;”\n(4) Include a copy of the initial request for the Agency record and a copy of the adverse initial determination along with any other correspondence with the FOIA office;\n(5) To the extent possible, state the reasons the adverse initial determination should be reversed; and\n(6) Be sent to the Administrator or the Inspector General, as appropriate, within 90 days of the date of the initial determination.\n(c) An official authorized to make a final determination may waive any of the requirements of paragraph (b) of this section, in which case the time limit for the final determination (see § 1206.701(a)) shall run from the date of such waiver.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 6,
+            "source_section": "1206.701",
+            "marker": "§ 1206.701",
+            "heading": "Actions on appeals.",
+            "text": "(a) Except as provided in § 1206.403, the Administrator or designee, or in the case of records as specified in § 1206.805, the Inspector General or designee, shall make a final determination on an appeal and notify the appellant thereof, within 20 working days after the receipt of the appeal by the Administrator's Office.\n(b) In “unusual circumstances” as defined in § 1206.403, the time limit for a final determination may be extended, but not to exceed a total of 10 working days in the aggregate in the processing of any specific appeal for an Agency record. The extension must be taken before the expiration of the 20 working day time limit. The appellant will be notified in writing in accordance with § 1206.403.\n(c) If processing time will exceed or is expected to exceed 30 working days, the appellant will be notified of the delay in processing and the reason for the delay.\n(d) If the final determination reverses in whole or in part the initial determination, the record requested (or portions thereof) shall be made available promptly to the requester, as provided in the final determination.\n(e) If a reversal in whole or in part of the initial determination requires additional document search or production, associated fees will be applicable in accordance with fee guidance in this regulation.\n(f) If the final determination sustains in whole or in part an adverse initial determination, the notification of the final determination shall:\n(1) Explain the basis on which the record (or portions thereof) will not be made available;\n(2) Include the name and title of the person making the final determination;\n(3) Include a statement that the final determination is subject to judicial review under 5 U.S.C. 552(a)(4);\n(4) Provide a statement regarding the mediation services of the Office of Government Information Services (OGIS) as a non-exclusive alternative to litigation; and\n(5) Enclose a copy of 5 U.S.C. 552(a)(4).\n(g) Before seeking a review by a court of a FOIA office's adverse initial determination, a requester must generally submit a timely administrative appeal in accordance with this part.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 7,
+            "source_section": "1206.702",
+            "marker": "§ 1206.702",
+            "heading": "Litigation.",
+            "text": "In any instance in which a requester brings suit concerning a request for an Agency record under this part, the matter shall promptly be referred to the General Counsel with a report on the details and status of the request.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 8,
+            "source_section": "1206.800",
+            "marker": "§ 1206.800",
+            "heading": "Delegation of authority.",
+            "text": "Authority necessary to carry out the responsibilities specified in this subpart is delegated from the Administrator to the officials named in this subpart.",
+            "locator": "SECTION/P"
+          }
+        ]
+      },
+      "after": {
+        "heading": "NASA FOIA procedures",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25181.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1206.600",
+            "marker": "§ 1206.600",
+            "heading": "Requirements for processing records requests seeking business information.",
+            "text": "(a) In general, NASA is responsible for making the final determination with regard to the disclosure or nondisclosure of business information in records submitted by an outside entity. (b) For purposes of this section the following terms apply: (1) Confidential commercial information means commercial or financial information obtained by NASA from a submitter that may be protected from disclosure under Exemption 4 of FOIA, 5 U.S.C. 552(b)(4). (2) Submitter means any person or entity, including a corporation, State, foreign government, or Tribe, but not including another Federal Government entity, that provides confidential commercial information, either directly or indirectly, to the Federal Government. (c) A submitter of confidential commercial information must use good-faith efforts to designate, by appropriate markings, at the time of submission, any portion of its submission that it considers to be protected from disclosure under Exemption 4. These designations expire 10 years after the date of submission unless the submitter requests and provides justification for a longer designation period. (d) When notice to the submitter is required: (1) NASA must promptly provide written notice to the submitter of confidential commercial information whenever records containing such information are requested under FOIA if NASA determines that it may be required to disclose the records, provided that: (i) The requested information has been designated in good faith by the submitter as information considered protected from disclosure under Exemption 4; or (ii) NASA has reason to believe that the requested information may be protected from disclosure under Exemption 4 but has not yet determined whether the information is protected from disclosure. (2) The notice must either describe the commercial information requested or include a copy of the requested records or portions of records containing the information. In cases involving a voluminous number of submitters, NASA may post or publish a notice in a place or manner reasonably likely to inform the submitters of the proposed disclosure instead of sending individual notifications. (e) The notice requirements of this section do not apply if: (1) NASA determines that the information is exempt under FOIA and therefore will not be disclosed; (2) The information has been lawfully published or has been officially made available to the public; (3) Disclosure of the information is required by statute, other than FOIA, or by a regulation issued in accordance with Executive Order 12600; or (4) The designation made by the submitter under paragraph (c) of this section appears obviously frivolous. In that case, NASA must give the submitter written notice of any final decision to disclose the information within a reasonable number of days before a specified disclosure date. (f) Submitter's opportunity to object to disclosure: (1) NASA must specify a reasonable time period within which the submitter must respond to the notice referenced in paragraph (d) of this section. (2) If a submitter objects to disclosure of any portion of the records, the submitter must provide NASA with a detailed written statement that specifies all grounds for withholding the particular information. The submitter must show why the information is a trade secret or commercial or financial information that is privileged or confidential. (3) A submitter who fails to respond within the time period specified in the notice will be considered to have no objection to disclosure of the information. NASA is not required to consider any information received after the date of any disclosure decision. Any information provided by a submitter under this section may itself be subject to disclosure under FOIA. (g) If NASA decides to disclose confidential commercial information over the objection of a submitter, NASA will give the submitter written notice that includes: (1) A statement of the reasons why each of the submitter's disclosure objections was not sustained; (2) A description of the information to be disclosed or copies of the records as NASA intends to release them; and (3) A disclosure date subsequent to the notice. (h) Whenever a requester files a lawsuit seeking to compel the disclosure of confidential commercial information, NASA will promptly notify the submitter. (i) NASA must notify the requester whenever NASA provides the submitter with notice and an opportunity to object to disclosure, whenever NASA notifies the submitter of its intent to disclose the requested information, and whenever a submitter files a lawsuit to prevent the disclosure of the information.",
+            "locator": "Amendatory text, § 1206.600"
+          },
+          {
+            "id": 2,
+            "source_section": "1206.700",
+            "marker": "§ 1206.700",
+            "heading": "Administrative appeals.",
+            "text": "(a) If a requester is dissatisfied with NASA's response to the requester's request, the requester may submit a written appeal of NASA's adverse determination denying the request in any respect. (b) Requesters must make the appeal in writing and address it to the Administrator, NASA Headquarters, Executive Secretariat, 300 E Street SW, Washington, DC 20546 Washington, DC 20546, or, for records specified in Sec. 1206.900, to the Inspector General, NASA Headquarters, Room 8U71, 300 E Street SW, Washington, DC 20546. (c) To be considered timely, the appeal must be postmarked within 90 calendar days of the date of the adverse determination. The responsible official adjudicating perfected appeals will ordinarily inform the requester of the appeal determination within 20 working days of its date of receipt, plus any extension authorized by Sec. 1206.400(d). (d) The decision on appeal will be made in writing. (1) If NASA grants the appeal in whole or in part, NASA will inform the requester of any conditions surrounding the grant of the request, such as payment of fees. If NASA grants only a portion of the appeal, NASA will treat the portion not granted as a denial. (2) If NASA denies the appeal, either in whole or in part, NASA will inform the requester of the decision and of the following: (i) The reasons for denial, including any FOIA exemptions asserted; (ii) The name and title or position of each official responsible for denial of the appeal; (iii) The availability of mediation services offered by OGIS of the National Archives and Records Administration and NASA's FOIA Public Liaison as a non-exclusive alternative to litigation; and (iv) The right to judicial review of the denial in accordance with 5 U.S.C. 552(a)(4)(B). (e) Submission of an appeal before judicial review. Before seeking review by a court of NASA's adverse determination, a requester generally must first submit a timely administrative appeal. (f) An appeal ordinarily will not be adjudicated if the request becomes a matter of FOIA litigation.",
+            "locator": "Amendatory text, § 1206.700"
+          },
+          {
+            "id": 3,
+            "source_section": "1206.800",
+            "marker": "§ 1206.800",
+            "heading": "General Counsel responsibilities.",
+            "text": "The General Counsel is responsible for the interpretation of 5 U.S.C. 552 and this part, as well as for providing legal guidance with regard to disclosure of Agency records. The General Counsel is also responsible for handling litigation and providing legal concurrence in connection with appeals of requests for Agency records under this part.",
+            "locator": "Amendatory text, § 1206.800"
+          }
+        ]
+      }
+    },
+    {
+      "section": "222.61",
+      "before": {
+        "heading": "Impact Aid eligibility",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol1/xml/CFR-2025-title34-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "222.61",
+            "marker": "§ 222.61",
+            "heading": "What data are used to determine a local educational agency's eligibility under section 8003(b)(2) of the Act?",
+            "text": "(a) Computations and determinations made with regard to an LEA's eligibility under section 8003(b)(2) in §§ 222.61 through 222.66 of these regulations are based on the LEA's final student, revenue, expenditure, and tax data from the third fiscal year preceding the fiscal year for which it seeks assistance.\n(b) Except for an LEA described in § 222.64(a)(3)(ii), the LEAs used for meeting the applicable tax rate requirement are the comparable LEAs that are identified in § 222.74 or all LEAs in the applicant's State.\n(c) As used in this subpart, the phrase “tax rate for general fund purposes” means “local real property tax rates for current expenditures purposes” as defined in § 222.2. “Current expenditures” is defined in section 8013(4) of the ESEA.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 2,
+            "source_section": "222.62",
+            "marker": "§ 222.62",
+            "heading": "How are local educational agencies determined eligible under section 8003(b)(2)?",
+            "text": "(a) An applicant that wishes to be considered to receive a heavily impacted payment must submit the required information indicating tax rate eligibility under §§ 222.63 or 222.64 with the annual section 7003 Impact Aid application. Final LEA tax rate eligibility must be verified by the SEA under the process described in § 222.73.\n(b) An LEA that is eligible to apply for a “continuing” heavily impacted payment under section 8003(b)(2)(B) is one that received a heavily impacted LEA payment for fiscal year 2000 and that meets eligibility requirements specified in § 222.63.\n(c) An LEA that is eligible to apply for a “new” heavily impacted payment under section 8003(b)(2)(C) is one that did not receive see above and throughout the section for fiscal year 2000 and that meets eligibility requirements specified in § 222.64 for two consecutive application years.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 3,
+            "source_section": "222.65",
+            "marker": "§ 222.65",
+            "heading": "What other requirements must a local educational agency meet to be eligible for financial assistance under section 8003(b)(2)?",
+            "text": "Subject to § 222.66, an LEA described in § 222.63 or § 222.64 is eligible for financial assistance under section 8003(b)(2) if the Secretary determines that the LEA meets the following requirements:\n(a) The LEA timely applies for assistance under section 8003(b)(2) and meets all of the other application and eligibility requirements of subparts A and C of these regulations.\n(b) Except for an LEA described in § 222.63(a) or (d), or § 222.64(b) or (c), the LEA meets the applicable tax rate requirement in accordance with the procedures and requirements of §§ 222.68 through 222.74.",
+            "locator": "SECTION/P"
+          },
+          {
+            "id": 4,
+            "source_section": "222.75",
+            "marker": "§ 222.75",
+            "heading": "How does the Secretary compute the average per pupil expenditure of generally comparable local educational agencies under this subpart?",
+            "text": "For applicant LEAs described in § 222.64(a)(2)(ii), the Secretary computes average per pupil expenditures (APPE) by dividing the sum of the total current expenditures for the third preceding fiscal year for the identified generally comparable LEAs by the sum of the total ADA of those LEAs for the same fiscal year.",
+            "locator": "SECTION/P"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Impact Aid eligibility",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20687.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "222.61",
+            "marker": "§ 222.61",
+            "heading": "What data are used to determine a local educational agency's eligibility under section 7003(b)(2) of the Act?",
+            "text": "(a) Data. Computations and determinations made about an LEA's eligibility under section 7003(b)(2) in Sec. Sec. 222.61 through 222.66 are based on the LEA's final student, revenue, expenditure, and tax data from the third fiscal year preceding the fiscal year for which it seeks assistance. (b) Tax rate. (1) Consistent with the requirements in Sec. Sec. 222.68 through 222.74, the tax rate LEAs used for meeting the applicable tax rate requirement are either: (i) The generally comparable LEAs that are identified in Sec. 222.74; or (ii) All LEAs in the applicant's State. (2) As used in this subpart, the phrase ``tax rate for general fund purposes'' means ``local real property tax rates for current expenditures purposes'' as defined in Sec. 222.2. ``Current expenditures'' is defined in section 7013(4) of the ESEA. (c) Per-pupil expenditure. For LEAs described in Sec. 222.63(a) and (b), the Secretary computes average per-pupil expenditures by dividing the sum of the total current expenditures for the third preceding fiscal year for those LEAs which the Secretary has determined to be generally comparable, consistent with Sec. 222.74, by the sum of the total ADA of those LEAs for the same fiscal year.",
+            "locator": "Amendatory text, § 222.61"
+          },
+          {
+            "id": 2,
+            "source_section": "222.62",
+            "marker": "§ 222.62",
+            "heading": "How does a local educational agency receive a payment under section 7003(b)(2)(B) for heavily impacted districts?",
+            "text": "(a) An LEA must annually apply for assistance under section 7003(b)(1) Basic Support Payment by submitting a timely application to the Secretary and providing its state educational agency (SEA) with a copy of the application and must meet all the other application and eligibility requirements in statute and these regulations. (b) An LEA must note on its annual Impact Aid application that it wishes to be considered for a heavily impacted payment under section 7003(b)(2)(B), and the SEA must submit relevant average per-pupil expenditure information and verify the LEA's tax rate under the process described in Sec. 222.73. (c) An LEA must meet the eligibility criteria listed in Sec. 222.63 for two consecutive application years and, consistent with Sec. 222.66, will not receive a heavily impacted payment for the first year of eligibility.",
+            "locator": "Amendatory text, § 222.62"
+          }
+        ]
+      }
+    },
+    {
+      "section": "2807.20",
+      "before": {
+        "heading": "Amending or replacing grants",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title43-vol2/xml/CFR-2023-title43-vol2.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "2807.20",
+            "marker": "(a)",
+            "heading": "",
+            "text": "You must amend your application or seek an amendment of your grant when there is a proposed substantial deviation in location or use.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 2,
+            "source_section": "2807.20",
+            "marker": "(b)",
+            "heading": "",
+            "text": "The requirements to amend an application or grant are the same as those for a new application, including paying processing and monitoring fees and rent according to §§ 2804.14, 2805.16, and 2806.10 of this part.",
+            "locator": "P[2]"
+          },
+          {
+            "id": 3,
+            "source_section": "2807.20",
+            "marker": "(c)",
+            "heading": "",
+            "text": "Any activity not authorized by your grant may subject you to prosecution under applicable law and to trespass charges under subpart 2808 of this part.",
+            "locator": "P[3]"
+          },
+          {
+            "id": 4,
+            "source_section": "2807.20",
+            "marker": "(d)",
+            "heading": "",
+            "text": "If your grant was issued prior to October 21, 1976, and there is a proposed substantial deviation in the location or use or terms and conditions of your right-of-way grant, you must apply for a new grant consistent with the remainder of this section. BLM may respond to your request in one of the following ways:",
+            "locator": "P[4]"
+          },
+          {
+            "id": 5,
+            "source_section": "2807.20",
+            "marker": "(1)",
+            "heading": "",
+            "text": "If BLM approves your application, BLM will terminate your old grant and you will receive a new grant under 43 U.S.C. 1761 et seq. and the regulations in this part. BLM may include the same terms and conditions in the new grant as were in the original grant as to annual rent, duration, and nature of interest if BLM determines, based on current land use plans and other management decisions, that it is in the public interest to do so; or",
+            "locator": "P[5]"
+          },
+          {
+            "id": 6,
+            "source_section": "2807.20",
+            "marker": "(2)",
+            "heading": "",
+            "text": "Alternatively, BLM may keep the old grant in effect and issue a new grant for the new use or location, or terms and conditions.",
+            "locator": "P[6]"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Amending or replacing grants",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title43-vol2/xml/CFR-2025-title43-vol2.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "2807.20",
+            "marker": "(a)",
+            "heading": "",
+            "text": "You must amend your application or seek an amendment of your grant when there is a proposed substantial deviation in location or use.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 2,
+            "source_section": "2807.20",
+            "marker": "(b)",
+            "heading": "",
+            "text": "The requirements to amend an application or grant are the same as those for a new application, including paying processing and monitoring fees and rent according to §§ 2804.14, 2805.16, and 2806.10, except for solar and wind energy development grants and leases per § 2806.51(c) requesting a rent adjustment addressed under paragraph (f) of this section.",
+            "locator": "P[2]"
+          },
+          {
+            "id": 3,
+            "source_section": "2807.20",
+            "marker": "(c)",
+            "heading": "",
+            "text": "Any activity not authorized by your grant may subject you to prosecution under applicable law and to trespass charges under subpart 2808 of this part.",
+            "locator": "P[3]"
+          },
+          {
+            "id": 4,
+            "source_section": "2807.20",
+            "marker": "(1)",
+            "heading": "",
+            "text": "If there is a proposed substantial deviation in the location or use, or terms and conditions of your right-of-way grant, you must apply for a new grant consistent with the remainder of this section. The BLM may keep the old grant in effect for the portion of the right-of-way not amended and issue a new grant for the new use or location, or terms and conditions.",
+            "locator": "P[5]"
+          },
+          {
+            "id": 5,
+            "source_section": "2807.20",
+            "marker": "(2)",
+            "heading": "",
+            "text": "If you wish to renew your grant, you must apply for a new grant.",
+            "locator": "P[6]"
+          },
+          {
+            "id": 6,
+            "source_section": "2807.20",
+            "marker": "(3)",
+            "heading": "",
+            "text": "If the BLM has terminated your grant due to non-compliance with the terms and conditions of your grant, you must apply for a new grant.",
+            "locator": "P[7]"
+          },
+          {
+            "id": 7,
+            "source_section": "2807.20",
+            "marker": "(4)",
+            "heading": "",
+            "text": "If the BLM approves your application for an amendment, the BLM will terminate your old grant and you will receive a new grant under 43 U.S.C. 1761 et seq. and the regulations in this part. The BLM may include the same terms and conditions in the new grant as were in the original grant as to annual rent, duration, and nature of interest if the BLM determines, based on current land use plans and other management decisions, that it is in the public interest to do so.",
+            "locator": "P[8]"
+          }
+        ]
+      }
+    }
+  ]
+}

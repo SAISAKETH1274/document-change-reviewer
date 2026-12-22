@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "cases": {
+    "1915.80": {
+      "matches": [
+        [
+          [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "added": [],
+      "removed": [],
+      "rewritten": [
+        3
+      ],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2011-05-02/html/2011-9567.htm",
+      "note": "The §1915.80(a) preamble explicitly consolidates the scope provisions of former Subpart F. The excerpt includes each of the eight former scope sentences and one neighboring illumination obligation as a control."
+    },
+    "23.2155": {
+      "matches": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          1
+        ],
+        [
+          [
+            6,
+            7,
+            8
+          ],
+          2
+        ]
+      ],
+      "added": [],
+      "removed": [],
+      "rewritten": [],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2016-12-30/html/2016-30246.htm",
+      "note": "Appendix 1 of the final rule maps whole sections. The ground/water handling section is the compact target. The longer vibration/high-speed consolidation is a control."
+    },
+    "585.626": {
+      "matches": [
+        [
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "added": [
+        4
+      ],
+      "removed": [],
+      "rewritten": [
+        3,
+        5
+      ],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2024-05-15/html/2024-08791.htm",
+      "note": "The §585.626 discussion explicitly combines previous (a)(1), (2), (4), and (6). The report category and statement columns are included; the detailed examples column and other tables are outside this excerpt. New row 4 is new within this excerpt."
+    }
+  }
+}

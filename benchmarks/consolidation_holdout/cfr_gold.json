@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "cases": {
+    "1206.600": {
+      "matches": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          1
+        ],
+        [
+          [
+            5,
+            6,
+            7
+          ],
+          2
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "added": [],
+      "removed": [],
+      "rewritten": [
+        8
+      ],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25181.htm",
+      "note": "The final section explanation maps former sections 1206.601–603 into revised 1206.600 and former 1206.701–702 into revised 1206.700. Whole sections are the annotation units. §1206.800 is a neighboring revised control."
+    },
+    "222.61": {
+      "matches": [
+        [
+          [
+            1,
+            4
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          2
+        ]
+      ],
+      "added": [],
+      "removed": [],
+      "rewritten": [],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20687.htm",
+      "note": "The final rule absorbs §222.75 in §222.61 and §222.65 in §222.62. Whole sections are the annotation units."
+    },
+    "2807.20": {
+      "matches": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          4
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "added": [
+        5,
+        6
+      ],
+      "removed": [],
+      "rewritten": [
+        2,
+        5
+      ],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2024-04-12/html/2024-06997.htm",
+      "note": "The final explanation merges the former opening of (d) and (d)(2) in new (d)(1), and redesignates former (d)(1) as (d)(4). The new (d)(2) and (d)(3) add requirements to this excerpt. The revised list heading and other paragraphs are outside the excerpt."
+    }
+  }
+}

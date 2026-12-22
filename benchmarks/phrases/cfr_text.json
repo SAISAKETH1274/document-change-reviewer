@@ -1,0 +1,2235 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "Annual CFR Title 42, volume 4",
+      "editions": {
+        "before": {
+          "edition": 2023,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+          "source_sha256": "d77ed9c74909e769c7bfe1dc1e9bd28ac3c09ed025415a85ab795091d6e4d1fa"
+        },
+        "after": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+          "source_sha256": "aeff76198371f60470dceef686ecabe1995f8e217634fb631347a19232e61c95"
+        }
+      }
+    },
+    {
+      "name": "Annual CFR Title 2, volume 1",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+          "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+          "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+        }
+      }
+    },
+    {
+      "name": "NRC Medical Use of Byproduct Material proposal and final rule",
+      "editions": {
+        "before": {
+          "edition": "1998-08-13",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+          "source_sha256": "b4eb79a9092f745c733b7bab37e428861c74067b5ee7353d81cb8e5549e0755b"
+        },
+        "after": {
+          "edition": "2002-04-24",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+          "source_sha256": "955ad9382a6f08e5c341d56ff24c8e488be2d1a2a9836141974e8b7b4cbd88f0"
+        }
+      }
+    },
+    {
+      "name": "Annual CFR Title 40, volume 37",
+      "editions": {
+        "before": {
+          "edition": 2019,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+          "source_sha256": "01f7402471e7c3a96b06241c4b3bb6d41dd175b6c62a44b16c6d6d9746fb027a"
+        },
+        "after": {
+          "edition": 2021,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+          "source_sha256": "9f56b1c589b0337c7c35a6fe8b69688e7da22ec4265f9b02a0e6c497d17ebc91"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "431.201",
+      "before": {
+        "heading": "Definitions.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "For purposes of this subpart:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Action means a termination, suspension of, or reduction in covered benefits or services, or a termination, suspension of, or reduction in Medicaid eligibility or an increase in beneficiary liability, including a determination that a beneficiary must incur a greater amount of medical expenses in order to establish income eligibility in accordance with § 435.121(e)(4) or § 435.831 of this chapter or is subject to an increase in premiums or cost-sharing charges under subpart A of part 447 of this chapter. It also means a determination by a skilled nursing facility or nursing facility to transfer or discharge a resident and an adverse determination by a State with regard to the preadmission screening and resident review requirements of section 1919(e)(7) of the Act."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Adverse determination means a determination made in accordance with sections 1919(b)(3)(F) or 1919(e)(7)(B) of the Act that the individual does not require the level of services provided by a nursing facility or that the individual does or does not require specialized services."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Date of action means the intended date on which a termination, suspension, reduction, transfer or discharge becomes effective. It also means the date of the determination made by a State with regard to the preadmission screening and annual resident review requirements of section 1919(e)(7) of the Act."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "De novo hearing means a hearing that starts over from the beginning."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Evidentiary hearing means a hearing conducted so that evidence may be presented."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Joint fair hearing request means a request for a Medicaid fair hearing which is included in an appeal request submitted to an Exchange or Exchange appeals entity under 45 CFR 155.520 or other insurance affordability program or appeals entity, in accordance with the signed agreement between the agency and an Exchange or Exchange appeals entity or other program or appeals entity described in § 435.1200(b)(3) of this chapter ."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Local evidentiary hearing means a hearing held on the local or county level serving a specified portion of the State."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Notice means a written statement that meets the requirements of § 431.210."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Request for a hearing means a clear expression by the applicant or beneficiary, or his authorized representative, that he wants the opportunity to present his case to a reviewing authority."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Send means deliver by mail or in electronic format consistent with § 435.918 of this chapter."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Service authorization request means a managed care enrollee's request for the provision of a service."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Definitions.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "For purposes of this subpart:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Action means one of the following:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "A termination, suspension of, or reduction in covered benefits or services, including benefits or services for which there is a current approved prior authorization;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A termination, suspension of, or reduction in Medicaid eligibility, or an increase in beneficiary liability, including a determination that a beneficiary must incur a greater amount of medical expenses to establish income eligibility in accordance with § 435.121(e)(4) or § 435.831 of this chapter;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "A determination that a beneficiary is subject to an increase in premiums or cost-sharing charges under subpart A of part 447 of this chapter; or"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "A determination by a skilled nursing facility or nursing facility to transfer or discharge a resident and an adverse determination by a State regarding the preadmission screening and resident review requirements of section 1919(e)(7) of the Act."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Adverse determination means a determination made in accordance with sections 1919(b)(3)(F) or 1919(e)(7)(B) of the Act that the individual does not require the level of services provided by a nursing facility or that the individual does or does not require specialized services."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Date of action means the intended date on which a termination, suspension, reduction, transfer or discharge becomes effective. It also means the date of the determination made by a State with regard to the preadmission screening and annual resident review requirements of section 1919(e)(7) of the Act."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "De novo hearing means a hearing that starts over from the beginning."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Evidentiary hearing means a hearing conducted so that evidence may be presented."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Joint fair hearing request means a request for a Medicaid fair hearing which is included in an appeal request submitted to an Exchange or Exchange appeals entity under 45 CFR 155.520 or other insurance affordability program or appeals entity, in accordance with the signed agreement between the agency and an Exchange or Exchange appeals entity or other program or appeals entity described in § 435.1200(b)(3) of this chapter ."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Local evidentiary hearing means a hearing held on the local or county level serving a specified portion of the State."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Notice means a written statement that meets the requirements of § 431.210."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Request for a hearing means a clear expression by the applicant or beneficiary, or his authorized representative, that he wants the opportunity to present his case to a reviewing authority."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Send means deliver by mail or in electronic format consistent with § 435.918 of this chapter."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Service authorization request means a managed care enrollee's request for the provision of a service."
+          }
+        ]
+      }
+    },
+    {
+      "section": "438.354",
+      "before": {
+        "heading": "Qualifications of external quality review organizations.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General rule. The State must ensure that an EQRO meets the requirements of this section."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Competence. The EQRO must have at a minimum the following:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Staff with demonstrated experience and knowledge of—"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Medicaid beneficiaries, policies, data systems, and processes;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Managed care delivery systems, organizations, and financing;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Quality assessment and improvement methods; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Research design and methodology, including statistical analysis."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Sufficient physical, technological, and financial resources to conduct EQR or EQR-related activities."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Other clinical and nonclinical skills necessary to carry out EQR or EQR-related activities and to oversee the work of any subcontractors."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Independence. The EQRO and its subcontractors must be independent from the State Medicaid agency and from the MCOs, PIHPs, PAHPs, or PCCM entities (described in § 438.310(c)(2)) that they review. To qualify as “independent”—"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "If a State agency, department, university, or other State entity:"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "May not have Medicaid purchasing or managed care licensing authority; and"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Must be governed by a Board or similar body the majority of whose members are not government employees."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "An EQRO may not:"
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Review any MCO, PIHP, PAHP, or PCCM entity (described in § 438.310(c)(2)), or a competitor operating in the State, over which the EQRO exerts control or which exerts control over the EQRO (as used in this paragraph, “control” has the meaning given the term in 48 CFR 19.101) through—"
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "Stock ownership;"
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "Stock options and convertible debentures;"
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(C)",
+            "heading": "",
+            "text": "Voting trusts;"
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(D)",
+            "heading": "",
+            "text": "Common management, including interlocking management; and"
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(E)",
+            "heading": "",
+            "text": "Contractual relationships."
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Deliver any health care services to Medicaid beneficiaries;"
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 22,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Conduct, on the State's behalf, ongoing Medicaid managed care program operations related to oversight of the quality of MCO, PIHP, PAHP, or PCCM entity (described in § 438.310(c)(2)) services, except for the related activities specified in § 438.358;"
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Review any MCO, PIHP, PAHP or PCCM entity (described in § 438.310(c)(2)) for which it is conducting or has conducted an accreditation review within the previous 3 years; or"
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(v)",
+            "heading": "",
+            "text": "Have a present, or known future, direct or indirect financial relationship with an MCO, PIHP, PAHP, or PCCM entity (described in § 438.310(c)(2)) that it will review as an EQRO."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Qualifications of external quality review organizations.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General rule. The State must ensure that an EQRO meets the requirements of this section."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Competence. The EQRO must have at a minimum the following:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Staff with demonstrated experience and knowledge of—"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Medicaid beneficiaries, policies, data systems, and processes;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Managed care delivery systems, organizations, and financing;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Quality assessment and improvement methods; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Research design and methodology, including statistical analysis."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Sufficient physical, technological, and financial resources to conduct EQR or EQR-related activities."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Other clinical and nonclinical skills necessary to carry out EQR or EQR-related activities and to oversee the work of any subcontractors."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Independence. The EQRO and its subcontractors must be independent from the State Medicaid agency and from the MCOs, PIHPs, PAHPs, or PCCM entities (described in § 438.310(c)(2)) that they review. To qualify as “independent”—"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "If a State agency, department, university, or other State entity:"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "May not have Medicaid purchasing or managed care licensing authority; and"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Must be governed by a Board or similar body the majority of whose members are not government employees."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "An EQRO may not:"
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Review any MCO, PIHP, PAHP, or PCCM entity (described in § 438.310(c)(2)), or a competitor operating in the State, over which the EQRO exerts control or which exerts control over the EQRO (as used in this paragraph, “control” has the meaning given the term in 48 CFR 19.101) through—"
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "Stock ownership;"
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "Stock options and convertible debentures;"
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(C)",
+            "heading": "",
+            "text": "Voting trusts;"
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(D)",
+            "heading": "",
+            "text": "Common management, including interlocking management; and"
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(E)",
+            "heading": "",
+            "text": "Contractual relationships."
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Deliver any health care services to Medicaid beneficiaries;"
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 22,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Conduct, on the State's behalf, ongoing Medicaid managed care program operations related to oversight of the quality of MCO, PIHP, PAHP, or PCCM entity (described in § 438.310(c)(2)) services that it will review as an EQRO, except for the related activities specified in § 438.358;"
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Review any MCO, PIHP, PAHP or PCCM entity (described in § 438.310(c)(2)) for which it is conducting or has conducted an accreditation review within the previous 3 years; or"
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(v)",
+            "heading": "",
+            "text": "Have a present, or known future, direct or indirect financial relationship with an MCO, PIHP, PAHP, or PCCM entity (described in § 438.310(c)(2)) that it will review as an EQRO."
+          }
+        ]
+      }
+    },
+    {
+      "section": "457.1230",
+      "before": {
+        "heading": "Access standards.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Availability of services. The State must ensure that the services are available and accessible to enrollees in accordance with the terms of § 438.206 of this chapter."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Assurances of adequate capacity and services. The State must ensure, through its contracts, that each MCO, PIHP and PAHP has adequate capacity to serve the expected enrollment in accordance with the terms of § 438.207 of this chapter."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Coordination and continuity of care. The State must ensure, through its contracts, that each MCO, PIHP and PAHP complies with the coordination and continuity of care requirements in accordance with the terms of § 438.208 of this chapter, except that the applicability date in § 438.208(d) does not apply."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Coverage and authorization of services. The State must ensure, through its contracts, that each MCO, PIHP or PAHP complies with the coverage and authorization of services requirements in accordance with the terms of § 438.210 of this chapter, except that the following do not apply: § 438.210(a)(5) of this chapter (related to medical necessity standard); § 438.210(b)(2)(iii) of this chapter (related to authorizing LTSS), and § 438.210(f) (relating to the applicability date)."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Access standards.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Availability of services. The State must ensure that the services are available and accessible to enrollees in accordance with the terms of § 438.206 of this chapter."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Assurances of adequate capacity and services. The State must ensure, through its contracts, that each MCO, PIHP and PAHP has adequate capacity to serve the expected enrollment in accordance with the terms of § 438.207 of this chapter, except that the reporting requirements in § 438.207(d)(3)(i) of this chapter do not apply. The State must evaluate the most recent annual enrollee experience survey results as required at section 2108(e)(4) of the Act as part of the State's analysis of network adequacy as described at § 438.207(d) of this chapter."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Coordination and continuity of care. The State must ensure, through its contracts, that each MCO, PIHP and PAHP complies with the coordination and continuity of care requirements in accordance with the terms of § 438.208 of this chapter, except that the applicability date in § 438.208(d) does not apply."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Coverage and authorization of services. The State must ensure, through its contracts, that each MCO, PIHP, or PAHP complies with the coverage and authorization of services requirements in accordance with the terms of § 438.210 of this chapter, except that the following do not apply:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Section 438.210(a)(5) of this chapter (related to medical necessity standard)."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Section 438.210(b)(2)(iii) of this chapter (related to authorizing long term services and supports (LTSS))."
+          }
+        ]
+      }
+    },
+    {
+      "section": "457.340",
+      "before": {
+        "heading": "Application for and enrollment in CHIP.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Application and renewal assistance, availability of program information, and Web site. The terms of §§ 435.905, 435.906, 435.908, and 435.1200(f) of this chapter apply equally to the State in administering a separate CHIP."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Use of Social Security number. The terms of §§ 435.910 and 435.907(e) of this chapter regarding the provision and use of Social Security Numbers and non-applicant information apply equally to the State in administering a separate CHIP."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Notice of rights and responsibilities. A State must inform applicants at the time of application, in writing and orally if appropriate, about the application and eligibility requirements, the time frame for determining eligibility, and the right to review of eligibility determinations as described in § 457.1130."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Timely determination of eligibility. (1) The terms in § 435.912 of this chapter apply equally to CHIP, except that standards for transferring electronic accounts to other insurance affordability programs are pursuant to § 457.350 and the standards for receiving applications from other insurance affordability programs are pursuant to § 457.348 of this part."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "In applying timeliness standards, the State must define “date of application” and must count each calendar day from the date of application to the day the agency provides notice of its eligibility decision."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "In the case of individuals subject to a period of uninsurance under this part, the state must identify and implement processes to facilitate enrollment of CHIP-eligible children who have satisfied a period of uninsurance (as described under § 457.805). To minimize burden on individuals, a state may not require a new application or information already provided by a family immediately preceding the beginning of a waiting period. States must also ensure that the proper safeguards are in place to prevent a disruption in coverage for children transitioning from coverage under another insurance affordability program after the completion of a period of uninsurance."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Notice of eligibility determinations. The State must provide each applicant or enrollee with timely and adequate written notice of any decision affecting his or her eligibility, including an approval, denial or termination, or suspension of eligibility, consistent with §§ 457.315, 457.348, and 457.350. The notice must be written in plain language; and accessible to persons who are limited English proficient and individuals with disabilities, consistent with § 435.905(b) of this chapter and § 457.110."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Content of eligibility notice. (i) Any notice of an approval of CHIP eligibility must include, but is not limited to, the following—"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "The basis and effective date of eligibility;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "The circumstances under which the individual must report and procedures for reporting, any changes that may affect the individual's eligibility;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(C)",
+            "heading": "",
+            "text": "Basic information on benefits and services and if applicable, any premiums, enrollment fees, and cost sharing required, and an explanation of how to receive additional detailed information on benefits and financial responsibilities; and"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(D)",
+            "heading": "",
+            "text": "Information on the enrollees' right and responsibilities, including the opportunity to request a review of matters described in § 457.1130."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Any notice of denial, termination, or suspension of CHIP eligibility must include, but is not limited to the following—"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "The basis supporting the action and the effective date,"
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "Information on the individual's right to a review process, in accordance with § 457.1180;"
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "In the case of a suspension or termination of eligibility, the State must provide sufficient notice to enable the child's parent or other caretaker to take any appropriate actions that may be required to allow coverage to continue without interruption."
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The State's responsibility to provide notice under this paragraph is satisfied by a combined eligibility notice, as defined in § 457.10, provided by an Exchange or other insurance affordability program in accordance with paragraph (f) of this section, except that, if the information described in paragraph (e)(1)(i)(C) of this section is not included in such combined eligibility notice, the State must provide the individual with a supplemental notice of such information, consistent with this section."
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Coordination of notices with other programs. The State must—"
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Include in the agreement into which the State has entered under § 457.348(a) that for individuals who are transferred between the State and another insurance affordability program in accordance with § 457.348 or § 457.350, the State, Exchange or other insurance affordability program will provide, to the maximum extent feasible, a combined eligibility notice to individuals, as well as to multiple members of the same household included on the same application or renewal form."
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "For individuals and other household members who will not receive a combined eligibility notice, include appropriate coordinated content, as defined in § 457.10, in any notice provided by the State in accordance with paragraph (e)(1) of this section."
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Effective date of eligibility. A State must specify a method for determining the effective date of eligibility for CHIP, which can be determined based on the date of application or through any other reasonable method that ensures coordinated transition of children between CHIP and other insurance affordability programs as family circumstances change and avoids gaps or overlaps in coverage."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Application for and enrollment in CHIP.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Application and renewal assistance, availability of program information, and Web site. The terms of §§ 435.905, 435.906, 435.908, and 435.1200(f) of this chapter apply equally to the State in administering a separate CHIP."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Use of Social Security number. The terms of §§ 435.910 and 435.907(e) of this chapter regarding the provision and use of Social Security Numbers and non-applicant information apply equally to the State in administering a separate CHIP."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Notice of rights and responsibilities. A State must inform applicants at the time of application, in writing and orally if appropriate, about the application and eligibility requirements, the time frame for determining eligibility, and the right to review of eligibility determinations as described in § 457.1130."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Timely determination and redetermination of eligibility. (1) The terms in § 435.912 of this chapter apply equally to CHIP, except that—"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The terms of § 435.912(c)(4)(ii), (c)(5)(iii), and (c)(6)(ii) of this chapter (relating to timelines for completing renewals and redeterminations when States must consider other bases of eligibility) do not apply; and"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The standards for transferring electronic accounts to other insurance affordability programs are pursuant to § 457.350 and the standards for receiving applications from other insurance affordability programs are pursuant to § 457.348."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "In applying timeliness standards, the State must define “date of application” and must count each calendar day from the date of application to the day the agency provides notice of its eligibility decision."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "In the case of individuals subject to a period of uninsurance under this part, the state must identify and implement processes to facilitate enrollment of CHIP-eligible children who have satisfied a period of uninsurance (as described under § 457.805). To minimize burden on individuals, a state may not require a new application or information already provided by a family immediately preceding the beginning of a waiting period. States must also ensure that the proper safeguards are in place to prevent a disruption in coverage for children transitioning from coverage under another insurance affordability program after the completion of a period of uninsurance."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Notice of eligibility determinations. The State must provide each applicant or enrollee with timely and adequate written notice of any decision affecting his or her eligibility, including an approval, denial or termination, or suspension of eligibility, consistent with §§ 457.315, 457.348, and 457.350. The notice must be written in plain language; and accessible to persons who are limited English proficient and individuals with disabilities, consistent with § 435.905(b) of this chapter and § 457.110."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Content of eligibility notice. (i) Any notice of an approval of CHIP eligibility must include, but is not limited to, the following—"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "The basis and effective date of eligibility;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "The circumstances under which the individual must report and procedures for reporting, any changes that may affect the individual's eligibility;"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(C)",
+            "heading": "",
+            "text": "Basic information on benefits and services and if applicable, any premiums, enrollment fees, and cost sharing required, and an explanation of how to receive additional detailed information on benefits and financial responsibilities; and"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(D)",
+            "heading": "",
+            "text": "Information on the enrollees' right and responsibilities, including the opportunity to request a review of matters described in § 457.1130."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Any notice of denial, termination, or suspension of CHIP eligibility must include, but is not limited to the following—"
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "The basis supporting the action and the effective date,"
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "Information on the individual's right to a review process, in accordance with § 457.1180;"
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "In the case of a suspension or termination of eligibility, the State must provide sufficient notice to enable the child's parent or other caretaker to take any appropriate actions that may be required to allow coverage to continue without interruption."
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The State's responsibility to provide notice under this paragraph is satisfied by a combined eligibility notice, as defined in § 457.10, provided by an Exchange or other insurance affordability program in accordance with paragraph (f) of this section, except that, if the information described in paragraph (e)(1)(i)(C) of this section is not included in such combined eligibility notice, the State must provide the individual with a supplemental notice of such information, consistent with this section."
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Coordination of notices with other programs. The State must—"
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Include in the agreement into which the State has entered under § 457.348(a) that, a combined eligibility notice, as defined in § 457.10, will be provided:"
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 22,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "To an individual, by the State agency administering a separate CHIP or the Medicaid agency, when a determination of CHIP eligibility is completed for such individual by the State agency administering Medicaid in accordance with § 457.348(e), or a determination of Medicaid eligibility is completed by the State in accordance with § 457.350(b)(1);"
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "To the maximum extent feasible, to an individual who is not described in paragraph (f)(1)(i) of this section but who is transferred between the State and another insurance affordability program in accordance with § 457.348 or § 457.350; and"
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "To the maximum extent feasible, to multiple members of the same household included on the same application or renewal form."
+          },
+          {
+            "id": 25,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "For individuals and other household members who will not receive a combined eligibility notice, include appropriate coordinated content, as defined in § 457.10, in any notice provided by the State in accordance with paragraph (e)(1) of this section."
+          },
+          {
+            "id": 26,
+            "xml_paragraph": 26,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Effective date of eligibility. A State must specify a method for determining the effective date of eligibility for CHIP, which can be determined based on the date of application or through any other reasonable method that ensures coordinated transition of children between CHIP and other insurance affordability programs as family circumstances change and avoids gaps or overlaps in coverage."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.340",
+      "before": {
+        "heading": "Termination.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The Federal award may be terminated in whole or in part as follows:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "By the Federal awarding agency or pass-through entity, if a non-Federal entity fails to comply with the terms and conditions of a Federal award;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "By the Federal awarding agency or pass-through entity, to the greatest extent authorized by law, if an award no longer effectuates the program goals or agency priorities;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "By the Federal awarding agency or pass-through entity with the consent of the non-Federal entity, in which case the two parties must agree upon the termination conditions, including the effective date and, in the case of partial termination, the portion to be terminated;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "By the non-Federal entity upon sending to the Federal awarding agency or pass-through entity written notification setting forth the reasons for such termination, the effective date, and, in the case of partial termination, the portion to be terminated. However, if the Federal awarding agency or pass-through entity determines in the case of partial termination that the reduced or modified portion of the Federal award or subaward will not accomplish the purposes for which the Federal award was made, the Federal awarding agency or pass-through entity may terminate the Federal award in its entirety; or"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "By the Federal awarding agency or pass-through entity pursuant to termination provisions included in the Federal award."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "A Federal awarding agency should clearly and unambiguously specify termination provisions applicable to each Federal award, in applicable regulations or in the award, consistent with this section."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "When a Federal awarding agency terminates a Federal award prior to the end of the period of performance due to the non-Federal entity's material failure to comply with the Federal award terms and conditions, the Federal awarding agency must report the termination to the OMB-designated integrity and performance system accessible through SAM (currently FAPIIS)."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The information required under paragraph (c) of this section is not to be reported to designated integrity and performance system until the non-Federal entity either—"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Has exhausted its opportunities to object or challenge the decision, see § 200.342; or"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Has not, within 30 calendar days after being notified of the termination, informed the Federal awarding agency that it intends to appeal the Federal awarding agency's decision to terminate."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "If a Federal awarding agency, after entering information into the designated integrity and performance system about a termination, subsequently:"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Learns that any of that information is erroneous, the Federal awarding agency must correct the information in the system within three business days;"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Obtains an update to that information that could be helpful to other Federal awarding agencies, the Federal awarding agency is strongly encouraged to amend the information in the system to incorporate the update in a timely way."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Federal awarding agencies, must not post any information that will be made publicly available in the non- public segment of designated integrity and performance system that is covered by a disclosure exemption under the Freedom of Information Act. If the non-Federal entity asserts within seven calendar days to the Federal awarding agency who posted the information, that some of the information made publicly available is covered by a disclosure exemption under the Freedom of Information Act, the Federal awarding agency who posted the information must remove the posting within seven calendar days of receiving the assertion. Prior to reposting the releasable information, the Federal agency must resolve the issue in accordance with the agency's Freedom of Information Act procedures."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "When a Federal award is terminated or partially terminated, both the Federal awarding agency or pass-through entity and the non-Federal entity remain responsible for compliance with the requirements in §§ 200.344 and 200.345."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Termination.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The Federal award may be terminated in part or its entirety as follows:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "By the Federal agency or pass-through entity if the recipient or subrecipient fails to comply with the terms and conditions of the Federal award;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "By the Federal agency or pass-through entity with the consent of the recipient or subrecipient, in which case the two parties must agree upon the termination conditions. These conditions include the effective date and, in the case of partial termination, the portion to be terminated;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "By the recipient or subrecipient upon sending the Federal agency or pass-through entity a written notification of the reasons for such termination, the effective date, and, in the case of partial termination, the portion to be terminated. However, if the Federal agency or pass-through entity determines that the remaining portion of the Federal award will not accomplish the purposes for which the Federal award was made, the Federal agency or pass-through entity may terminate the Federal award in its entirety; or"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "By the Federal agency or pass-through entity pursuant to the terms and conditions of the Federal award, including, to the extent authorized by law, if an award no longer effectuates the program goals or agency priorities."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The Federal agency or pass-through entity must clearly and unambiguously specify all termination provisions in the terms and conditions of the Federal award."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "When the Federal agency terminates the Federal award prior to the end of the period of performance due to the recipient's material failure to comply with the terms and conditions of the Federal award, the Federal agency must report the termination in SAM.gov . A Federal agency must use the Contractor Performance Assessment Reporting System (CPARS) to enter information in SAM.gov ."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The information required under paragraph (c) of this section is not to be reported in SAM.gov until the recipient has either:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Exhausted its opportunities to object or challenge the decision (see § 200.342); or"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Has not, within 30 calendar days after being notified of the termination, informed the Federal agency that it intends to appeal the decision to terminate."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "If a Federal agency, after entering information about a termination in SAM.gov , subsequently:"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Learns that any of that information is erroneous, the Federal agency must correct the information in the system within three business days;"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Obtains an update to that information that could be helpful to other Federal agencies, the Federal agency is strongly encouraged to amend the information in the system to incorporate the update in a timely way."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The Federal agency must not post any information that will be made publicly available in the non-public segment of SAM.gov that is covered by a disclosure exemption under the Freedom of Information Act (FOIA). When the recipient asserts within seven calendar days to the Federal agency which posted the information that a disclosure exemption under FOIA covers some of the information made publicly available, the Federal agency that posted the information must remove the posting within seven calendar days of receiving the assertion. Before reposting the releasable information, the Federal agency must resolve the issue in accordance with the agency's FOIA procedures."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "When the Federal award is terminated in part or its entirety, the Federal agency or pass-through entity and recipient or subrecipient remain responsible for compliance with the requirements in §§ 200.344 and 200.345."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.512",
+      "before": {
+        "heading": "Report submission.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General. (1) The audit must be completed and the data collection form described in paragraph (b) of this section and reporting package described in paragraph (c) of this section must be submitted within the earlier of 30 calendar days after receipt of the auditor's report(s), or nine months after the end of the audit period. If the due date falls on a Saturday, Sunday, or Federal holiday, the reporting package is due the next business day."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Unless restricted by Federal statutes or regulations, the auditee must make copies available for public inspection. Auditees and auditors must ensure that their respective parts of the reporting package do not include protected personally identifiable information."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Data collection. The FAC is the repository of record for subpart F of this part reporting packages and the data collection form. All Federal agencies, pass-through entities and others interested in a reporting package and data collection form must obtain it by accessing the FAC."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The auditee must submit required data elements described in Appendix X to Part 200, which state whether the audit was completed in accordance with this part and provides information about the auditee, its Federal programs, and the results of the audit. The data must include information available from the audit required by this part that is necessary for Federal agencies to use the audit to ensure integrity for Federal programs. The data elements and format must be approved by OMB, available from the FAC, and include collections of information from the reporting package described in paragraph (c) of this section. A senior level representative of the auditee ( e.g., state controller, director of finance, chief executive officer, or chief financial officer) must sign a statement to be included as part of the data collection that says that the auditee complied with the requirements of this part, the data were prepared in accordance with this part (and the instructions accompanying the form), the reporting package does not include protected personally identifiable information, the information included in its entirety is accurate and complete, and that the FAC is authorized to make the reporting package and the form publicly available on a website."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Exception for Indian Tribes and Tribal Organizations. An auditee that is an Indian tribe or a tribal organization (as defined in the Indian Self-Determination, Education and Assistance Act (ISDEAA), 25 U.S.C. 450b(l)) may opt not to authorize the FAC to make the reporting package publicly available on a Web site, by excluding the authorization for the FAC publication in the statement described in paragraph (b)(1) of this section. If this option is exercised, the auditee becomes responsible for submitting the reporting package directly to any pass-through entities through which it has received a Federal award and to pass-through entities for which the summary schedule of prior audit findings reported the status of any findings related to Federal awards that the pass-through entity provided. Unless restricted by Federal statute or regulation, if the auditee opts not to authorize publication, it must make copies of the reporting package available for public inspection."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Using the information included in the reporting package described in paragraph (c) of this section, the auditor must complete the applicable data elements of the data collection form. The auditor must sign a statement to be included as part of the data collection form that indicates, at a minimum, the source of the information included in the form, the auditor's responsibility for the information, that the form is not a substitute for the reporting package described in paragraph (c) of this section, and that the content of the form is limited to the collection of information prescribed by OMB."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Reporting package. The reporting package must include the:"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Financial statements and schedule of expenditures of Federal awards discussed in § 200.510(a) and (b), respectively;"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Summary schedule of prior audit findings discussed in § 200.511(b);"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Auditor's report(s) discussed in § 200.515; and"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Corrective action plan discussed in § 200.511(c)."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Submission to FAC. The auditee must electronically submit to the FAC the data collection form described in paragraph (b) of this section and the reporting package described in paragraph (c) of this section."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Requests for management letters issued by the auditor. In response to requests by a Federal agency or pass-through entity, auditees must submit a copy of any management letters issued by the auditor."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Report retention requirements. Auditees must keep one copy of the data collection form described in paragraph (b) of this section and one copy of the reporting package described in paragraph (c) of this section on file for three years from the date of submission to the FAC."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "FAC responsibilities. The FAC must make available the reporting packages received in accordance with paragraph (c) of this section and § 200.507(c) to the public, except for Indian tribes exercising the option in (b)(2) of this section, and maintain a data base of completed audits, provide appropriate information to Federal agencies, and follow up with known auditees that have not submitted the required data collection forms and reporting packages."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Electronic filing. Nothing in this part must preclude electronic submissions to the FAC in such manner as may be approved by OMB."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Report submission.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General. (1) The audit, the data collection form, and the reporting package must be submitted within 30 calendar days after the auditee receives the auditor's report(s) or nine months after the end of the audit period (whichever is earlier). The cognizant agency for audit or oversight agency for audit (in the absence of a cognizant agency for audit) may authorize an extension when the nine-month timeframe would place an undue burden on the auditee. If the due date falls on a Saturday, Sunday, or Federal holiday, the reporting package is due the next business day."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The auditee must make copies available for public inspection unless restricted by Federal statute or regulation. Auditees and auditors must ensure that their respective parts of the reporting package do not include protected personally identifiable information."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Data collection. The FAC is the repository of record for subpart F reporting packages and the data collection form. All Federal agencies, pass-through entities and others interested in a reporting package and data collection form must obtain it by accessing the FAC."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The auditee must submit the required data collection form described in Appendix X of this part. This form provides information about the auditee, its Federal programs, the results of the audit, and whether the audit was completed in accordance with this part. The form must include all information required by this part that is necessary for Federal agencies to use the audit to ensure the integrity of Federal programs. The form includes data elements and a format that OMB must approve, is available from the FAC, and include collections of information from the reporting package described in paragraph (c)."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A senior-level representative of the auditee (for example, a State controller, director of finance, chief executive officer, or chief financial officer) must sign a statement to be included as part of the data collection form stating that the auditee complied with the requirements of this part, including that:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The data collection form was prepared in accordance with this part (and the instructions accompanying the form);"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The reporting package does not include protected personally identifiable information;"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The information included in its entirety is accurate and complete; and"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "The FAC is authorized to make the reporting package and the form publicly available on a website."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "An auditee that is an Indian Tribe or a tribal organization (as defined in the Indian Self-Determination, Education and Assistance Act (ISDEAA), 25 U.S.C. 450b(l)) may opt not to authorize the FAC to make the reporting package publicly available on a website. To opt-out, an Indian Tribe or tribal organization must exclude the authorization described in paragraph (b)(2)(iv) of this section. In these instances, the Indian Tribe is responsible for submitting the reporting package directly to any pass-through entities through which it has received a Federal award and to pass-through entities for which the summary schedule of prior audit findings reported the status of any findings related to those Federal awards that the pass-through entity provided. Unless restricted by Federal statute or regulation, if the Indian Tribe opts not to authorize publication, it must make copies of the reporting package available for public inspection."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "The auditor must complete the applicable data elements of the data collection form using the information included in the reporting package described in paragraph (c) of this section. The auditor must sign a statement to be included as part of the data collection form stating:"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The source of information included in the data collection form;"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The auditor's responsibility for the information;"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The data collection form is not a substitute for the reporting package described in paragraph (c); and"
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "The content of the form is limited to the collection of information prescribed by OMB."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Reporting package. The reporting package must include the following:"
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Financial statements and schedule of expenditures of Federal awards discussed in § 200.510(a) and (b), respectively;"
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Summary schedule of prior audit findings discussed in § 200.511(b);"
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Auditor's report(s) discussed in § 200.515; and"
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Corrective action plan discussed in § 200.511(c)."
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Submission to FAC. The auditee must electronically submit the data collection form described in paragraph (b) of this section and the reporting package described in paragraph (c) of this section to the FAC."
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 22,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Requests for management letters issued by the auditor. Auditees must submit, when requested by a Federal agency or pass-through entity, a copy of any management letters issued by the auditor."
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Report retention requirements. Auditees must keep a copy of the data collection form described in paragraph (b) of this section and a copy of the reporting package described in paragraph (c) on file for three years from the date of submission to the FAC. Copies of audit records must be maintained in accordance with § 200.336."
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "FAC responsibilities. The FAC must make available the reporting packages received in accordance with paragraph (c) of this section and § 200.507(c) to the public, except for Indian Tribes exercising the option in paragraph (b)(3) of this section, and maintain a database of completed audits, provide appropriate information to Federal agencies, and follow up with known auditees that have not submitted the required data collection forms and reporting packages."
+          },
+          {
+            "id": 25,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Electronic filing. Nothing in this part must preclude electronic submissions to the FAC in such a manner as may be approved by OMB."
+          }
+        ]
+      }
+    },
+    {
+      "section": "35.3047",
+      "before": {
+        "heading": "Sec. 35.3047 Report of a dose to an embryo/fetus or a nursing child.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "A licensee shall report any dose to an embryo/fetus that is greater than 5 mSv (500 mrem) absorbed dose that is a result of an administration of byproduct material or radiation from byproduct material to a pregnant individual unless the dose to the embryo/fetus was specifically approved, in advance, by the authorized user."
+          },
+          {
+            "id": 2,
+            "marker": "(b)",
+            "heading": "",
+            "text": "A licensee shall report any dose to a nursing child that is greater than 5 mSv (500 mrem) total effective dose equivalent that is a result of an administration of byproduct material to a breast feeding individual."
+          },
+          {
+            "id": 3,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The licensee shall notify by telephone the NRC Operations Center within 5 days after discovery of a dose to the embryo/fetus or nursing child that requires a report in paragraphs (a) or (b) in this section."
+          },
+          {
+            "id": 4,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The licensee shall submit a written report to the appropriate NRC Regional Office listed in Sec. 30.6 no later than 15 days after discovery of a dose to the embryo/fetus or nursing child that requires a report in paragraphs (a) or (b) in this section."
+          },
+          {
+            "id": 5,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The written report must include--"
+          },
+          {
+            "id": 6,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The licensee's name;"
+          },
+          {
+            "id": 7,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The name of the prescribing physician;"
+          },
+          {
+            "id": 8,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "A brief description of the event;"
+          },
+          {
+            "id": 9,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Why the event occurred;"
+          },
+          {
+            "id": 10,
+            "marker": "(v)",
+            "heading": "",
+            "text": "The effect on the embryo/fetus or the nursing child;"
+          },
+          {
+            "id": 11,
+            "marker": "(vi)",
+            "heading": "",
+            "text": "What improvements are needed to prevent recurrence; and"
+          },
+          {
+            "id": 12,
+            "marker": "(vii)",
+            "heading": "",
+            "text": "Actions taken to prevent recurrence."
+          },
+          {
+            "id": 13,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The report must not contain the individual's or child's name or any other information that could lead to identification of the individual or child."
+          },
+          {
+            "id": 14,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The licensee shall notify the referring physician and also notify the pregnant individual or mother, hereafter referred to as the mother, within 5 days of discovery of an event that would require reporting under paragraph (a) or (b) of this section, unless the referring physician personally informs the licensee either that he or she will inform the mother or that, based on medical judgment, telling the mother would be harmful;"
+          },
+          {
+            "id": 15,
+            "marker": "(f)",
+            "heading": "",
+            "text": "To meet the requirements of this section, the notification of the mother may be made instead to the mother's or child's responsible relative or guardian, when appropriate."
+          },
+          {
+            "id": 16,
+            "marker": "(g)",
+            "heading": "",
+            "text": "The licensee is not required to notify the mother without first consulting the referring physician. If the referring physician or mother cannot be reached within 5 days, the licensee shall make the appropriate notifications as soon as possible thereafter. The licensee may not delay any appropriate medical care for the embryo/fetus or for the nursing child, including any necessary remedial care as a result of the event, because of any delay in notification."
+          },
+          {
+            "id": 17,
+            "marker": "(h)",
+            "heading": "",
+            "text": "If notification was made pursuant to paragraphs (e) and (f) of this section, the licensee shall also furnish, within 15 days after discovery of the event, a written report to the mother or responsible relative or guardian, by sending either--"
+          },
+          {
+            "id": 18,
+            "marker": "(1)",
+            "heading": "",
+            "text": "A copy of the report that was submitted to the NRC; or"
+          },
+          {
+            "id": 19,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A brief description of both the event and the consequences as they may affect the embryo/fetus or nursing child."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 35.3047 Report and notification of a dose to an embryo/fetus or a nursing child.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "A licensee shall report any dose to an embryo/fetus that is greater than 50 mSv (5 rem) dose equivalent that is a result of an administration of byproduct material or radiation from byproduct material to a pregnant individual unless the dose to the embryo/fetus was specifically approved, in advance, by the authorized user."
+          },
+          {
+            "id": 2,
+            "marker": "(b)",
+            "heading": "",
+            "text": "A licensee shall report any dose to a nursing child that is a result of an administration of byproduct material to a breast-feeding individual that--"
+          },
+          {
+            "id": 3,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Is greater than 50 mSv (5 rem) total effective dose equivalent; or"
+          },
+          {
+            "id": 4,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Has resulted in unintended permanent functional damage to an organ or a physiological system of the child, as determined by a physician."
+          },
+          {
+            "id": 5,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The licensee shall notify by telephone the NRC Operations Center no later than the next calendar day after discovery of a dose to the embryo/fetus or nursing child that requires a report in paragraphs (a) or (b) in this section."
+          },
+          {
+            "id": 6,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The licensee shall submit a written report to the appropriate NRC Regional Office listed in Sec. 30.6 of this chapter within 15 days after discovery of a dose to the embryo/fetus or nursing child that requires a report in paragraphs (a) or (b) in this section."
+          },
+          {
+            "id": 7,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The written report must include--"
+          },
+          {
+            "id": 8,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The licensee's name;"
+          },
+          {
+            "id": 9,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The name of the prescribing physician;"
+          },
+          {
+            "id": 10,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "A brief description of the event;"
+          },
+          {
+            "id": 11,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Why the event occurred;"
+          },
+          {
+            "id": 12,
+            "marker": "(v)",
+            "heading": "",
+            "text": "The effect, if any, on the embryo/fetus or the nursing child;"
+          },
+          {
+            "id": 13,
+            "marker": "(vi)",
+            "heading": "",
+            "text": "What actions, if any, have been taken or are planned to prevent recurrence; and"
+          },
+          {
+            "id": 14,
+            "marker": "(vii)",
+            "heading": "",
+            "text": "Certification that the licensee notified the pregnant individual or mother (or the mother's or child's responsible relative or guardian), and if not, why not."
+          },
+          {
+            "id": 15,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The report must not contain the individual's or child's name or any other information that could lead to identification of the individual or child."
+          },
+          {
+            "id": 16,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The licensee shall provide notification of the event to the referring physician and also notify the pregnant individual or mother, both hereafter referred to as the mother, no later than 24 hours after discovery of an event that would require reporting under paragraph (a) or (b) of this section, unless the referring physician personally informs the licensee either that he or she will inform the mother or that, based on medical judgment, telling the mother would be harmful. The licensee is not required to notify the mother without first consulting with the referring physician. If the referring physician or mother cannot be reached within 24 hours, the licensee shall make the appropriate notifications as soon as possible thereafter. The licensee may not delay any appropriate medical care for the embryo/fetus or for the nursing child, including any necessary remedial care as a result of the event, because of any delay in notification. To meet the requirements of this paragraph, the notification may be made to the mother's or child's responsible relative or guardian instead of the mother. If a verbal notification is made, the licensee shall inform the mother, or the mother's or child's responsible relative or guardian, that a written description of the event can be obtained from the licensee upon request. The licensee shall provide such a written description if requested."
+          },
+          {
+            "id": 17,
+            "marker": "(f)",
+            "heading": "",
+            "text": "A licensee shall:"
+          },
+          {
+            "id": 18,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Annotate a copy of the report provided to the NRC with the:"
+          },
+          {
+            "id": 19,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Name of the pregnant individual or the nursing child who is the subject of the event; and"
+          },
+          {
+            "id": 20,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Social security number or other identification number, if one has been assigned, of the pregnant individual or the nursing child who is the subject of the event; and"
+          },
+          {
+            "id": 21,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Provide a copy of the annotated report to the referring physician, if other than the licensee, no later than 15 days after the discovery of the event."
+          }
+        ]
+      }
+    },
+    {
+      "section": "1502.16",
+      "before": {
+        "heading": "Environmental consequences.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "This section forms the scientific and analytic basis for the comparisons under § 1502.14. It shall consolidate the discussions of those elements required by sections 102(2)(C)(i), (ii), (iv), and (v) of NEPA which are within the scope of the statement and as much of section 102(2)(C)(iii) as is necessary to support the comparisons. The discussion will include the environmental impacts of the alternatives including the proposed action, any adverse environmental effects which cannot be avoided should the proposal be implemented, the relationship between short-term uses of man's environment and the maintenance and enhancement of long-term productivity, and any irreversible or irretrievable commitments of resources which would be involved in the proposal should it be implemented. This section should not duplicate discussions in § 1502.14. It shall include discussions of:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Direct effects and their significance (§ 1508.8)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Indirect effects and their significance (§ 1508.8)."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Possible conflicts between the proposed action and the objectives of Federal, regional, State, and local (and in the case of a reservation, Indian tribe) land use plans, policies and controls for the area concerned. (See § 1506.2(d).)"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The environmental effects of alternatives including the proposed action. The comparisons under § 1502.14 will be based on this discussion."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Energy requirements and conservation potential of various alternatives and mitigation measures."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Natural or depletable resource requirements and conservation potential of various alternatives and mitigation measures."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Urban quality, historic and cultural resources, and the design of the built environment, including the reuse and conservation potential of various alternatives and mitigation measures."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Means to mitigate adverse environmental impacts (if not fully covered under § 1502.14(f))."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Environmental consequences.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The environmental consequences section forms the scientific and analytic basis for the comparisons under § 1502.14. It shall consolidate the discussions of those elements required by sections 102(2)(C)(i), (ii), (iv), and (v) of NEPA that are within the scope of the statement and as much of section 102(2)(C)(iii) of NEPA as is necessary to support the comparisons. This section should not duplicate discussions in § 1502.14. The discussion shall include:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The environmental impacts of the proposed action and reasonable alternatives to the proposed action and the significance of those impacts. The comparison of the proposed action and reasonable alternatives shall be based on this discussion of the impacts."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Any adverse environmental effects that cannot be avoided should the proposal be implemented."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The relationship between short-term uses of man's environment and the maintenance and enhancement of long-term productivity."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Any irreversible or irretrievable commitments of resources that would be involved in the proposal should it be implemented."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Possible conflicts between the proposed action and the objectives of Federal, regional, State, Tribal, and local land use plans, policies and controls for the area concerned. (§ 1506.2(d) of this chapter)"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "Energy requirements and conservation potential of various alternatives and mitigation measures."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(7)",
+            "heading": "",
+            "text": "Natural or depletable resource requirements and conservation potential of various alternatives and mitigation measures."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(8)",
+            "heading": "",
+            "text": "Urban quality, historic and cultural resources, and the design of the built environment, including the reuse and conservation potential of various alternatives and mitigation measures."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(9)",
+            "heading": "",
+            "text": "Means to mitigate adverse environmental impacts (if not fully covered under § 1502.14(e))."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(10)",
+            "heading": "",
+            "text": "Where applicable, economic and technical considerations, including the economic benefits of the proposed action."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Economic or social effects by themselves do not require preparation of an environmental impact statement. However, when the agency determines that economic or social and natural or physical environmental effects are interrelated, the environmental impact statement shall discuss and give appropriate consideration to these effects on the human environment."
+          }
+        ]
+      }
+    }
+  ]
+}

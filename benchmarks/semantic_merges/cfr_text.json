@@ -1,0 +1,1539 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "FCC environmental impact statements",
+      "editions": {
+        "before": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-47/CFR-2025-title47-vol1.xml",
+          "source_sha256": "d549a74d16ec7afd471be68e87e6bc6274bf3495ed68fcbe7e18773c24327479"
+        },
+        "after": {
+          "edition": "2026-11-17",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23385.htm",
+          "source_sha256": "8e107b38d4f6a3eea07bbc7d89b0418d33dfc1788e26f380fb03992473e17924"
+        }
+      }
+    },
+    {
+      "name": "USDA poultry grower ranking systems",
+      "editions": {
+        "before": {
+          "edition": "2024-06-10",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-06-10/html/2024-12415.htm",
+          "source_sha256": "2f5bbee4dc3fd017beb1adfb2ae39cb2cee130c376094e59da71be77b3c3b541"
+        },
+        "after": {
+          "edition": "2025-01-16",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00508.htm",
+          "source_sha256": "3e7ca07025e679b235cb8fd70e78a0e79ac803a4ffab2c8d10e4ffef45b24df7"
+        }
+      }
+    },
+    {
+      "name": "Annual CFR Title 40, volume 37",
+      "editions": {
+        "before": {
+          "edition": 2019,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+          "source_sha256": "01f7402471e7c3a96b06241c4b3bb6d41dd175b6c62a44b16c6d6d9746fb027a"
+        },
+        "after": {
+          "edition": 2021,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+          "source_sha256": "9f56b1c589b0337c7c35a6fe8b69688e7da22ec4265f9b02a0e6c497d17ebc91"
+        }
+      }
+    },
+    {
+      "name": "Annual CFR Title 2, volume 1",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+          "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+          "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "1.1312",
+      "before": {
+        "heading": "Former FCC environmental impact statement provisions",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/html/CFR-2025-title47-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Any Commission action deemed to have a significant effect upon the quality of the human environment requires the preparation of a Draft Environmental Impact Statement (DEIS) and Final Environmental Impact Statement (FEIS) (collectively referred to as EISs) ( see §§ 1.1314, 1.1315 and 1.1317). The Commission has reviewed representative actions and has found no common pattern which would enable it to specify actions that will thus automatically require EISs.",
+            "source_section": "1.1305"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Draft Environmental Impact Statements (DEISs) (§ 1.1315) and Final Environmental Impact Statements (FEISs) (referred to collectively as EISs) (§ 1.1317) shall be prepared by the Bureau responsible for processing the proposal when the Commission's or the Bureau's analysis of the EA (§ 1.1308) indicates that the proposal will have a significant effect upon the environment and the matter has not been resolved by an amendment.",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "As soon as practically feasible, the Bureau will publish in the Federal Register a Notice of Intent to prepare EISs. The Notice shall briefly identify the proposal, concisely describe the environmental issues and concerns presented by the subject application, and generally invite participation from affected or involved agencies, authorities and other interested persons.",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The EISs shall not address non-environmental considerations. To safeguard against repetitive and unnecessarily lengthy documents, the Statements, where feasible, shall incorporate by reference material set forth in previous documents, with only a brief summary of its content. In preparing the EISs, the Bureau will identify and address the significant environmental issues and eliminate the insignificant issues from analysis.",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "To assist in the preparation of the EISs, the Bureau may request further information from the applicant, interested persons and agencies and authorities, which have jurisdiction by law or which have relevant expertise. The Bureau may direct that technical studies be made by the applicant and that the applicant obtain expert opinion concerning the potential environmental problems and costs associated with the proposed action, as well as comparative analyses of alternatives. The Bureau may also consult experts in an effort to identify measures that could be taken to minimize the adverse effects and alternatives to the proposed facilities that are not, or are less, objectionable. The Bureau may also direct that objections be raised with appropriate local, state or Federal land use agencies or authorities (if their views have not been previously sought).",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The Bureau responsible for processing the particular application and, thus, preparing the EISs shall draft supplements to Statements where significant new circumstances occur or information arises relevant to environmental concerns and bearing upon the application.",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "The Application, the EA, the DEIS, and the FEIS and all related documents, including the comments filed by the public and any agency, shall be part of the administrative record and will be routinely available for public inspection. All documents and comments shall be filed electronically.",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "If EISs are to be prepared, the applicant must provide the community with notice of the availability of environmental documents and the scheduling of any Commission hearings in that action.",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "The timing of agency action with respect to applications subject to EISs is set forth in 40 CFR 1506.10. No decision shall be made until ninety (90) days after the Notice of Availability of the Draft Environmental Impact Statement is published in the Federal Register, and thirty (30) days after the Notice of Availability of the Final Environmental Impact Statement is published in the Federal Register, which time period may run concurrently, See 40 CFR 1506.10(c); see also §§ 1.1315(b) and 1.1317(b).",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Guidance concerning preparation of the Draft and Final Environmental Statements is set out in 40 CFR part 1502.",
+            "source_section": "1.1314"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The DEIS shall include:",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "A concise description of the proposal, the nature of the area affected, its uses, and any specific feature of the area that has special environmental significance;",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "An analysis of the proposal, and reasonable alternatives exploring the important consequent advantages and/or disadvantages of the action and indicating the direct and indirect effects and their significance in terms of the short and long-term uses of the human environment.",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "When a DEIS and supplements, if any, are prepared, the Commission shall file the Statement with the Office of Federal Activities, Environmental Protection Agency, consistent with its procedures. Public Notice of the availability of the DEIS will be published in the Federal Register by the Environmental Protection Agency.",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "When copies or summaries of the DEIS are sent to the Environmental Protection Agency, the copies or summaries will be electronically mailed with a request for comment to Federal agencies having jurisdiction by law or special expertise, to the Council on Environmental Quality, to the applicant, to individuals, groups and state and local agencies known to have an interest in the environmental consequences of a grant, and to any other person who has requested a copy. If an interested person lacks access to electronic mail and requests a hard copy or summary of the DEIS, it must be provided by mail.",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Any person or agency may comment on the DEIS and the environmental effect of the proposal described therein within 45 days after notice of the availability of the statement is published in the Federal Register. A copy of those comments shall be electronically mailed to the applicant by the person who files them pursuant to § 1.47 and filed electronically with the Commission. If the interested person is unable to file electronically or mail the copy electronically, or if it would be unreasonably burdensome to do so, such person may submit the comments to the Commission and the applicant by mail, with a request for waiver under § 1.1304(b). If a person submitting comments is especially qualified in any way to comment on the environmental impact of the facilities, a statement of his or her qualifications shall be set out in the comments. In addition, comments submitted by an agency shall identify the person(s) who prepared them.",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The applicant may electronically file reply comments within 15 days after the time for filing comments has expired. Reply comments shall be filed with the Commission and served by the applicant on persons or agencies which filed comments.",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "The preparation of a DEIS and the request for comments shall not open the application to attack on other grounds.",
+            "source_section": "1.1315"
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "After receipt of comments and reply comments, the Bureau will prepare a FEIS, which shall include a summary of the comments, and a response to the comments, and an analysis of the proposal in terms of its environmental consequences, and any reasonable alternatives, and recommendations, if any, and shall cite the Commission's internal appeal procedures ( See 47 CFR 1.101-1.117).",
+            "source_section": "1.1317"
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The FEIS and any supplements will be distributed and published in the same manner as specified in § 1.1315. Copies of the comments and reply comments, or summaries thereof where the record is voluminous, shall be attached to the FEIS.",
+            "source_section": "1.1317"
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "If the action is designated for hearing:",
+            "source_section": "1.1319"
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "In rendering an initial decision, the presiding officer (other than the Commission) shall use the FEIS in considering the environmental issues, together with all other non-environmental issues.",
+            "source_section": "1.1319"
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "When the Commission serves as the presiding officer or upon its review of an initial decision, the Commission will consider and assess all aspects of the FEIS and will render its decision, giving due consideration to the environmental and nonenvironmental issues.",
+            "source_section": "1.1319"
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "In all non-hearing matters, the Commission, as part of its decision-making process, will review the FEIS, along with other relevant issues, to ensure that the environmental effects are specifically assessed and given comprehensive consideration.",
+            "source_section": "1.1319"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 1.1312 Environmental impact statements (EISs).",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23385.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Applicant preparation of EISs. The applicant for any proposed Commission major Federal action requiring an environmental document that the Commission determines has a reasonably foreseeable significant effect on the quality of the human environment shall prepare an Environmental Impact Statement (EIS).",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 2,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Notices of intent (NOI). As soon as practicable after determining that a proposal is sufficiently developed to allow for meaningful public comment and requires an Environmental Impact Statement, the Bureau will publish a Notice of Intent to prepare an EIS.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 3,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Contents. The NOI will identify the proposal, concisely describe the environmental issues and concerns presented by the subject application, and request public comment from affected or involved agencies, authorities and other interested persons on alternatives or impacts and on relevant information, studies, or analyses with respect to the proposed major Federal action.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 4,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Comments and reply comments. Any person or agency may comment on the NOI and the environmental effect of the proposal described therein within 45 days of the publication of the NOI. A copy of those comments shall be filed electronically with the Commission, subject to the waiver provisions of Sec. 1.1304. If a person submitting comments is especially qualified in any way to comment on the environmental impact of the facilities, a statement of his or her qualifications shall be set out in the comments. In addition, comments submitted by an agency shall identify the person(s) who prepared them. Reply comments may be filed within 15 days after the time for filing comments has expired.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 5,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Content of EISs. (1) An EIS for a proposed Commission major Federal action shall contain:",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 6,
+            "marker": "(i)",
+            "heading": "",
+            "text": "A concise description of the proposed major Federal action and the nature of the area affected, its uses, and any specific feature that has special environmental significance;",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 7,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "A statement briefly summarizing the underlying purpose and need for the proposed action;",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 8,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "A detailed statement, with support, of each element listed at 42 U.S.C. 4332(2)(C);",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 9,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "For any proposal that involves unresolved conflicts concerning alternative uses of available resources, include a description of the appropriate alternatives to the recommended major Federal action in the proposal; and",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 10,
+            "marker": "(v)",
+            "heading": "",
+            "text": "A summary of the comments, a response to the comments, and an analysis of the proposal in terms of its environmental consequences, and any reasonable alternatives, and recommendations, if any, and shall cite the Commission's internal appeal procedures (see Sec. Sec. 1.101 through 1.117). Copies of the comments and reply comments, or summaries thereof where the record is voluminous, shall be attached to the EIS.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 11,
+            "marker": "(2)",
+            "heading": "",
+            "text": "An EIS shall not exceed 150 pages, exclusive of citations or appendices, except in the case of a major Federal action of extraordinary complexity, for which the Bureau, in consultation with the applicant, may permit or require an EIS not to exceed 300 pages, exclusive of citations or appendices.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 12,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Limitations on challenges to the application during EIS initiation. The publication of an NOI, including a request for comments, and the preparation of an EIS and the request for comments shall not open the application to attack on other grounds.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 13,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Supplementation of EISs. Where substantial changes are made to the proposed action that are relevant to environmental concerns, or substantial new circumstances occur or information arises about the significance of the adverse effects that bear upon the proposed action or its effects, the Bureau responsible for processing the particular application shall coordinate with the applicant to draft supplements addressing the changes or new circumstances or information.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 14,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Consideration of environmental impact statements. (1) If the major Federal action is designated for hearing:",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 15,
+            "marker": "(i)",
+            "heading": "",
+            "text": "In rendering an initial decision, the presiding officer (other than the Commission) shall use the EIS in considering the environmental issues.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 16,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "When the Commission serves as the presiding officer or upon its review of an initial decision, the Commission will consider and assess all aspects of the EIS and will render its decision, giving due consideration to the environmental and nonenvironmental issues.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 17,
+            "marker": "(2)",
+            "heading": "",
+            "text": "In all non-hearing matters, the Commission, as part of its decision-making process, will review the EIS, along with other relevant issues, to ensure that the environmental effects are specifically assessed and given comprehensive consideration.",
+            "source_section": "1.1312"
+          },
+          {
+            "id": 18,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Completion. EISs shall be completed within two years of the date on which the Commission or relevant Bureau determines that 42 U.S.C. 4332(2)(C) requires the issuance of an environmental impact statement or the date on which the Commission issues a notice of intent to prepare the environmental impact statement, unless the Commission or Bureau, in consultation with the applicant, establishes a new deadline that provides only so much additional time as is necessary to complete the EIS. When the environmental impact statement is published, a responsible official will certify (and the certification will be incorporated into the environmental impact statement) that the resulting environmental impact statement represents the Commission's good-faith effort to fulfill NEPA's requirements within the congressional timeline; that such effort is substantially complete; that, in the Commission's expert opinion, it has thoroughly considered the factors mandated by NEPA; and that, in the Commission's judgment, the analysis contained therein is adequate to inform and reasonably explain the Commission's final decision regarding the proposed Federal action.",
+            "source_section": "1.1312"
+          }
+        ]
+      }
+    },
+    {
+      "section": "201.110",
+      "before": {
+        "heading": "Sec. 201.110 Operation of broiler grower ranking systems.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-06-10/html/2024-12415.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Fair comparison.--(1) Duty of fair comparison. Live poultry dealers providing compensation to broiler growers based upon a grouping, ranking, or comparison of growers delivering poultry must design and operate their poultry grower ranking system to provide a fair comparison among growers.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 2,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Fair comparison factors. In determining whether the live poultry dealer reasonably designed or operated its poultry grower ranking system to deliver a fair comparison among growers or whether the live poultry dealer must utilize a non-comparison compensation method, the Secretary shall consider the following:",
+            "source_section": "201.110"
+          },
+          {
+            "id": 3,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Whether the distribution of inputs by the live poultry dealer causes material differences in performance, and whether appropriate adjustments to grower compensation will be made.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 4,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Whether the assignment of flock production practices by the live poultry dealer causes material differences in performance, and whether appropriate adjustments to grower compensation will be made.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 5,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Whether the designated time period used in the live poultry dealer's comparison is appropriate, including whether the live poultry dealer uses one or more groupings, rankings, or comparisons of growers to mitigate the effects of any differences in inputs over the designated time period.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 6,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Whether conditions and circumstances outside the control of the live poultry dealer render comparison impractical or inappropriate.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 7,
+            "marker": "(v)",
+            "heading": "",
+            "text": "Whether the live poultry dealer has made reasonable efforts to timely resolve concerns a grower raises regarding the live poultry dealer's design and operation of its poultry grower ranking system to deliver a fair comparison among growers.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 8,
+            "marker": "(vi)",
+            "heading": "",
+            "text": "Any other factor relevant to a fair comparison.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 9,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Non-comparison compensation method. When a live poultry dealer uses a poultry grower ranking system and cannot conduct a fair comparison for one or more growers, the live poultry dealer must compensate those growers through a non-comparison method specified in the contract that reflects reasonable compensation to the grower for its services.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 10,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Documentation.--(1) Policies and procedures. A live poultry dealer must establish and maintain written documentation of its processes for the design and operation of a poultry grower ranking system for broiler growers that is consistent with the duty of fair comparison. The written documentation must include the following:",
+            "source_section": "201.110"
+          },
+          {
+            "id": 11,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Inputs under live poultry dealer control. Processes for selecting and distributing inputs, including:",
+            "source_section": "201.110"
+          },
+          {
+            "id": 12,
+            "marker": "(A)",
+            "heading": "",
+            "text": "How and when the live poultry dealer delivers birds, feed, medication, and any other inputs supplied by the live poultry dealer to the growers.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 13,
+            "marker": "(B)",
+            "heading": "",
+            "text": "How and when the live poultry dealer manages similarities and differences of quality and quantity in the delivery of inputs to growers.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 14,
+            "marker": "(C)",
+            "heading": "",
+            "text": "How and when the live poultry dealer identifies differences in inputs and the potential effects of those differences on grower performance.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 15,
+            "marker": "(D)",
+            "heading": "",
+            "text": "How and when the live poultry dealer adjusts the inputs the grower receives.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 16,
+            "marker": "(E)",
+            "heading": "",
+            "text": "How and when the live poultry dealer adjusts compensation calculations based on inputs the grower receives.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 17,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Flock production practices under live poultry dealer control. Processes regarding the production of live poultry, including:",
+            "source_section": "201.110"
+          },
+          {
+            "id": 18,
+            "marker": "(A)",
+            "heading": "",
+            "text": "How and when the live poultry dealer assigns density at delivery.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 19,
+            "marker": "(B)",
+            "heading": "",
+            "text": "How and when the live poultry dealer manages pickup of birds with respect to slaughter weight and bird age, including documenting any variation by pounds and number of growout days.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 20,
+            "marker": "(C)",
+            "heading": "",
+            "text": "How and when the live poultry dealer adjusts how a grower is compared to other growers with different assigned flock production practices or otherwise adjusts the flock production practices the grower receives.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 21,
+            "marker": "(D)",
+            "heading": "",
+            "text": "How and when the live poultry dealer adjusts compensation calculations based on the flock production practices the grower receives.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 22,
+            "marker": "(E)",
+            "heading": "",
+            "text": "How and when the live poultry dealer minimizes, adjusts, or otherwise accounts for differences in production practices.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 23,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Comparison flexibility. Processes describing the live poultry dealer's grower comparison flexibility, including:",
+            "source_section": "201.110"
+          },
+          {
+            "id": 24,
+            "marker": "(A)",
+            "heading": "",
+            "text": "If the live poultry dealer evaluates fair comparison of growers over one or more groupings or rankings (rather than within each grouping or ranking), how the dealer sets a reasonable time period over which the duty of fair comparison is fulfilled.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 25,
+            "marker": "(B)",
+            "heading": "",
+            "text": "If the live poultry dealer removes growers from a ranking group, the dealer must describe when growers are removed and how the live poultry dealer compensates the growers to satisfy the non- comparison compensation method under paragraph (a)(3) of this section.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 26,
+            "marker": "(C)",
+            "heading": "",
+            "text": "If the live poultry dealer groups growers for settlement in any manner other than the one used in recent settlements, how the dealer determines such groupings.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 27,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Communication and cooperation. Processes for how the live poultry dealer resolves a grower's concerns with the design or operation of a poultry grower ranking system for broiler growers that is consistent with the duty of fair comparison, including the timeliness of the resolution.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 28,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Compliance review. Not less than once every 2 years, the live poultry dealer must review its compliance with the processes set forth in paragraph (b)(1) of this section.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 29,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The reviewer must be independent of the management chain of a particular complex and qualified to conduct the review.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 30,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The review must include examination of compliance practices of the complex management, production supervision, and all agents that have discretion in contract implementation.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 31,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The live poultry dealer must prepare a written report with the conclusions of the review, which must be based on work papers of the review and other documentation relevant to the review.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 32,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Record retention. The live poultry dealer must retain all written records relevant to its compliance with this paragraph (b) for no less than 5 years from the date of record creation.",
+            "source_section": "201.110"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 201.110 Operation of broiler grower ranking systems.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00508.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Fair comparison.--(1) Duty of fair comparison. Live poultry dealers providing compensation to broiler growers based upon a grouping, ranking, or comparison of growers delivering poultry must design and operate their poultry grower ranking system to provide a fair comparison among growers.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 2,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Fair comparison factors. In determining whether the live poultry dealer reasonably designed or operated its poultry grower ranking system to deliver a fair comparison among growers or whether the live poultry dealer must utilize a non-comparison compensation method, the Secretary shall consider the following:",
+            "source_section": "201.110"
+          },
+          {
+            "id": 3,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Whether the distribution of inputs by the live poultry dealer causes material differences in performance, and whether appropriate adjustments to grower compensation will be made.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 4,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Whether the assignment of flock production practices by the live poultry dealer causes material differences in performance, and whether appropriate adjustments to grower compensation will be made.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 5,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Whether the designated time period used in the live poultry dealer's comparison is appropriate, including whether the live poultry dealer uses one or more groupings, rankings, or comparisons of growers to mitigate the effects of any differences in inputs over the designated time period.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 6,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Whether conditions and circumstances outside the control of the live poultry dealer render comparison impractical or inappropriate.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 7,
+            "marker": "(v)",
+            "heading": "",
+            "text": "Whether the live poultry dealer has made reasonable efforts to timely resolve concerns a grower raises regarding the live poultry dealer's design and operation of its poultry grower ranking system to deliver a fair comparison among growers.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 8,
+            "marker": "(vi)",
+            "heading": "",
+            "text": "Any other factor relevant to a fair comparison.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 9,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Non-comparison compensation method. When a live poultry dealer uses a poultry grower ranking system and cannot conduct a fair comparison for one or more growers, the live poultry dealer must compensate those growers through a non-comparison method specified in the contract that reflects reasonable compensation to the grower for its services.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 10,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Documentation.--(1) Policies and procedures. A live poultry dealer must establish and maintain written documentation of its processes for the design and operation of a poultry grower ranking system for broiler growers that is consistent with the duty of fair comparison. The written documentation must include the following:",
+            "source_section": "201.110"
+          },
+          {
+            "id": 11,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Inputs under live poultry dealer control. How and when the live poultry dealer assigns, adjusts, or otherwise accounts for similarities and differences of quality and quantity in the delivery of inputs to growers.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 12,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Flock production practices. How and when the live poultry dealer assigns, adjusts, or otherwise accounts for differences in production practices.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 13,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "League composition. How the dealer determines groupings of growers for settlement.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 14,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Evaluation period. A reasonable time period over which the dealer evaluates the duty of fair comparison.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 15,
+            "marker": "(v)",
+            "heading": "",
+            "text": "Non-comparison. When a live poultry dealer may remove growers from a ranking group, and how the live poultry dealer compensates the growers to satisfy the non-comparison compensation method under paragraph (a)(3) of this section.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 16,
+            "marker": "(vi)",
+            "heading": "",
+            "text": "Communication and cooperation. How the live poultry dealer resolves a grower's concerns with the design or operation of a poultry grower ranking system for broiler growers that is consistent with the duty of fair comparison, including the timeliness of the resolution.",
+            "source_section": "201.110"
+          },
+          {
+            "id": 17,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Record retention. The live poultry dealer must retain all written records relevant to its compliance with this paragraph (b) for no less than 5 years from the date of record creation.",
+            "source_section": "201.110"
+          }
+        ]
+      }
+    },
+    {
+      "section": "1500.4",
+      "before": {
+        "heading": "Reducing paperwork.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Agencies shall reduce excessive paperwork by:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Reducing the length of environmental impact statements (§ 1502.2(c)), by means such as setting appropriate page limits (§§ 1501.7(b)(1) and 1502.7)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Preparing analytic rather than encyclopedic environmental impact statements (§ 1502.2(a))."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Discussing only briefly issues other than significant ones (§ 1502.2(b))."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Writing environmental impact statements in plain language (§ 1502.8)."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Following a clear format for environmental impact statements (§ 1502.10)."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Emphasizing the portions of the environmental impact statement that are useful to decisionmakers and the public (§§ 1502.14 and 1502.15) and reducing emphasis on background material (§ 1502.16)."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Using the scoping process, not only to identify significant environmental issues deserving of study, but also to deemphasize insignificant issues, narrowing the scope of the environmental impact statement process accordingly (§ 1501.7)."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Summarizing the environmental impact statement (§ 1502.12) and circulating the summary instead of the entire environmental impact statement if the latter is unusually long (§ 1502.19)."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Using program, policy, or plan environmental impact statements and tiering from statements of broad scope to those of narrower scope, to eliminate repetitive discussions of the same issues (§§ 1502.4 and 1502.20)."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(j)",
+            "heading": "",
+            "text": "Incorporating by reference (§ 1502.21)."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(k)",
+            "heading": "",
+            "text": "Integrating NEPA requirements with other environmental review and consultation requirements (§ 1502.25)."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(l)",
+            "heading": "",
+            "text": "Requiring comments to be as specific as possible (§ 1503.3)."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(m)",
+            "heading": "",
+            "text": "Attaching and circulating only changes to the draft environmental impact statement, rather than rewriting and circulating the entire statement when changes are minor (§ 1503.4(c))."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(n)",
+            "heading": "",
+            "text": "Eliminating duplication with State and local procedures, by providing for joint preparation (§ 1506.2), and with other Federal procedures, by providing that an agency may adopt appropriate environmental documents prepared by another agency (§ 1506.3)."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(o)",
+            "heading": "",
+            "text": "Combining environmental documents with other documents (§ 1506.4)."
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(p)",
+            "heading": "",
+            "text": "Using categorical exclusions to define categories of actions which do not individually or cumulatively have a significant effect on the human environment and which are therefore exempt from requirements to prepare an environmental impact statement (§ 1508.4)."
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(q)",
+            "heading": "",
+            "text": "Using a finding of no significant impact when an action not otherwise excluded will not have a significant effect on the human environment and is therefore exempt from requirements to prepare an environmental impact statement (§ 1508.13)."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Reducing paperwork.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Agencies shall reduce excessive paperwork by:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Using categorical exclusions to define categories of actions that normally do not have a significant effect on the human environment and therefore do not require preparation of an environmental impact statement (§ 1501.4 of this chapter)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Using a finding of no significant impact when an action not otherwise excluded will not have a significant effect on the human environment and therefore does not require preparation of an environmental impact statement (§ 1501.6 of this chapter)."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Reducing the length of environmental documents by means such as meeting appropriate page limits (§§ 1501.5(f) and 1502.7 of this chapter)."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Preparing analytic and concise environmental impact statements (§ 1502.2 of this chapter)."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Discussing only briefly issues other than significant ones (§ 1502.2(b) of this chapter)."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Writing environmental impact statements in plain language (§ 1502.8 of this chapter)."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Following a clear format for environmental impact statements (§ 1502.10 of this chapter)."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Emphasizing the portions of the environmental impact statement that are useful to decision makers and the public ( e.g., §§ 1502.14 and 1502.15 of this chapter) and reducing emphasis on background material (§ 1502.1 of this chapter)."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Using the scoping process, not only to identify significant environmental issues deserving of study, but also to deemphasize insignificant issues, narrowing the scope of the environmental impact statement process accordingly (§ 1501.9 of this chapter)."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(j)",
+            "heading": "",
+            "text": "Summarizing the environmental impact statement (§ 1502.12 of this chapter)."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(k)",
+            "heading": "",
+            "text": "Using programmatic, policy, or plan environmental impact statements and tiering from statements of broad scope to those of narrower scope, to eliminate repetitive discussions of the same issues (§§ 1501.11 and 1502.4 of this chapter)."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(l)",
+            "heading": "",
+            "text": "Incorporating by reference (§ 1501.12 of this chapter)."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(m)",
+            "heading": "",
+            "text": "Integrating NEPA requirements with other environmental review and consultation requirements (§ 1502.24 of this chapter)."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(n)",
+            "heading": "",
+            "text": "Requiring comments to be as specific as possible (§ 1503.3 of this chapter)."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(o)",
+            "heading": "",
+            "text": "Attaching and publishing only changes to the draft environmental impact statement, rather than rewriting and publishing the entire statement when changes are minor (§ 1503.4(c) of this chapter)."
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(p)",
+            "heading": "",
+            "text": "Eliminating duplication with State, Tribal, and local procedures, by providing for joint preparation of environmental documents where practicable (§ 1506.2 of this chapter), and with other Federal procedures, by providing that an agency may adopt appropriate environmental documents prepared by another agency (§ 1506.3 of this chapter)."
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(q)",
+            "heading": "",
+            "text": "Combining environmental documents with other documents (§ 1506.4 of this chapter)."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.325",
+      "before": {
+        "heading": "Federal awarding agency or pass-through entity review.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The non-Federal entity must make available, upon request of the Federal awarding agency or pass-through entity, technical specifications on proposed procurements where the Federal awarding agency or pass-through entity believes such review is needed to ensure that the item or service specified is the one being proposed for acquisition. This review generally will take place prior to the time the specification is incorporated into a solicitation document. However, if the non-Federal entity desires to have the review accomplished after a solicitation has been developed, the Federal awarding agency or pass-through entity may still review the specifications, with such review usually limited to the technical aspects of the proposed purchase."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The non-Federal entity must make available upon request, for the Federal awarding agency or pass-through entity pre-procurement review, procurement documents, such as requests for proposals or invitations for bids, or independent cost estimates, when:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The non-Federal entity's procurement procedures or operation fails to comply with the procurement standards in this part;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The procurement is expected to exceed the Simplified Acquisition Threshold and is to be awarded without competition or only one bid or offer is received in response to a solicitation;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The procurement, which is expected to exceed the Simplified Acquisition Threshold, specifies a “brand name” product;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "The proposed contract is more than the Simplified Acquisition Threshold and is to be awarded to other than the apparent low bidder under a sealed bid procurement; or"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "A proposed contract modification changes the scope of a contract or increases the contract amount by more than the Simplified Acquisition Threshold."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The non-Federal entity is exempt from the pre-procurement review in paragraph (b) of this section if the Federal awarding agency or pass-through entity determines that its procurement systems comply with the standards of this part."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The non-Federal entity may request that its procurement system be reviewed by the Federal awarding agency or pass-through entity to determine whether its system meets these standards in order for its system to be certified. Generally, these reviews must occur where there is continuous high-dollar funding, and third-party contracts are awarded on a regular basis;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The non-Federal entity may self-certify its procurement system. Such self-certification must not limit the Federal awarding agency's right to survey the system. Under a self-certification procedure, the Federal awarding agency may rely on written assurances from the non-Federal entity that it is complying with these standards. The non-Federal entity must cite specific policies, procedures, regulations, or standards as being in compliance with these requirements and have its system available for review."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Federal agency or pass-through entity review.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The Federal agency or pass-through entity may review the technical specifications of proposed procurements under the Federal award if the Federal agency or pass-through entity believes the review is needed to ensure that the item or service specified is the one being proposed for acquisition. The recipient or subrecipient must submit the technical specifications of proposed procurements when requested by the Federal agency or pass-through entity. This review should take place prior to the time the specifications are incorporated into a solicitation document. When the recipient or subrecipient desires to accomplish the review after a solicitation has been developed, the Federal agency or pass-through entity may still review the specifications. In those cases, the review should be limited to the technical aspects of the proposed purchase."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "When requested, the recipient or subrecipient must provide procurement documents (such as requests for proposals, invitations for bids, or independent cost estimates) to the Federal agency or pass-through entity for pre-procurement review. The Federal agency or pass-through entity may conduct a pre-procurement review when:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The recipient's or subrecipient's procurement procedures or operation fails to comply with the procurement standards in this part;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The procurement is expected to exceed the simplified acquisition threshold and is to be awarded without competition, or only one bid is expected to be received in response to a solicitation;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The procurement is expected to exceed the simplified acquisition threshold and specifies a “brand name” product;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "The procurement is expected to exceed the simplified acquisition threshold, and a sealed bid procurement is to be awarded to an entity other than the apparent low bidder; or"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "A proposed contract modification changes the scope of a contract or increases the contract amount by more than the simplified acquisition threshold."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The recipient or subrecipient is exempt from the pre-procurement review in paragraph (b) of this section if the Federal agency or pass-through entity determines that its procurement systems comply with the standards of this part."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The recipient or subrecipient may request that the Federal agency or pass-through entity review its procurement system to determine whether it meets these standards for its system to be certified. Generally, these reviews must occur where there is continuous high-dollar funding and third-party contracts are awarded regularly."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The recipient or subrecipient may self-certify its procurement system. However, self-certification does not limit the Federal agency's or pass-through entity's right to review the system. Under a self-certification procedure, the Federal agency or pass-through entity may rely on written assurances from the recipient or subrecipient that it is complying with the standards of this part. The recipient or subrecipient must cite specific policies, procedures, regulations, or standards as complying with these requirements and have its system available for review."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.472",
+      "before": {
+        "heading": "Termination costs.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Termination of a Federal award generally gives rise to the incurrence of costs, or the need for special treatment of costs, which would not have arisen had the Federal award not been terminated. Cost principles covering these items are set forth in this section. They are to be used in conjunction with the other provisions of this part in termination situations."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The cost of items reasonably usable on the non-Federal entity's other work must not be allowable unless the non-Federal entity submits evidence that it would not retain such items at cost without sustaining a loss. In deciding whether such items are reasonably usable on other work of the non-Federal entity, the Federal awarding agency should consider the non-Federal entity's plans and orders for current and scheduled activity. Contemporaneous purchases of common items by the non-Federal entity must be regarded as evidence that such items are reasonably usable on the non-Federal entity's other work. Any acceptance of common items as allocable to the terminated portion of the Federal award must be limited to the extent that the quantities of such items on hand, in transit, and on order are in excess of the reasonable quantitative requirements of other work."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "If in a particular case, despite all reasonable efforts by the non-Federal entity, certain costs cannot be discontinued immediately after the effective date of termination, such costs are generally allowable within the limitations set forth in this part, except that any such costs continuing after termination due to the negligent or willful failure of the non-Federal entity to discontinue such costs must be unallowable."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Loss of useful value of special tooling, machinery, and equipment is generally allowable if:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Such special tooling, special machinery, or equipment is not reasonably capable of use in the other work of the non-Federal entity,"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The interest of the Federal Government is protected by transfer of title or by other means deemed appropriate by the Federal awarding agency (see also § 200.313 (d)), and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The loss of useful value for any one terminated Federal award is limited to that portion of the acquisition cost which bears the same ratio to the total acquisition cost as the terminated portion of the Federal award bears to the entire terminated Federal award and other Federal awards for which the special tooling, machinery, or equipment was acquired."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Rental costs under unexpired leases are generally allowable where clearly shown to have been reasonably necessary for the performance of the terminated Federal award less the residual value of such leases, if:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The amount of such rental claimed does not exceed the reasonable use value of the property leased for the period of the Federal award and such further period as may be reasonable, and"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The non-Federal entity makes all reasonable efforts to terminate, assign, settle, or otherwise reduce the cost of such lease. There also may be included the cost of alterations of such leased property, provided such alterations were necessary for the performance of the Federal award, and of reasonable restoration required by the provisions of the lease."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Settlement expenses including the following are generally allowable:"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Accounting, legal, clerical, and similar costs reasonably necessary for:"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The preparation and presentation to the Federal awarding agency of settlement claims and supporting data with respect to the terminated portion of the Federal award, unless the termination is for cause (see subpart D, including §§ 200.339-200.343); and"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The termination and settlement of subawards."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Reasonable costs for the storage, transportation, protection, and disposition of property provided by the Federal Government or acquired or produced for the Federal award."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Claims under subawards, including the allocable portion of claims which are common to the Federal award and to other work of the non-Federal entity, are generally allowable. An appropriate share of the non-Federal entity's indirect costs may be allocated to the amount of settlements with contractors and/or subrecipients, provided that the amount allocated is otherwise consistent with the basic guidelines contained in § 200.414. The indirect costs so allocated must exclude the same and similar costs claimed directly or indirectly as settlement expenses."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Termination and standard closeout costs.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Termination Costs. Termination of a Federal award generally gives rise to the incurrence of costs or the need for special treatment of costs, which would not have arisen had the Federal award not been terminated. Cost principles covering these items are set forth in this section. They must be used in conjunction with the other termination requirements of this part."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The cost of items reasonably usable on the recipient's or subrecipient's other work is unallowable unless the recipient or subrecipient submits evidence that it would not retain such items without sustaining a loss. In deciding whether such items are reasonably usable on other work of the recipient or subrecipient, the Federal agency or pass-through entity should consider the recipient's or subrecipient's plans and orders for current and scheduled activity. Contemporaneous purchases of common items by the recipient or subrecipient must be considered evidence that the items are reasonably usable on the recipient's or subrecipient's other work. Any acceptance of common items as allocable to the terminated portion of the Federal award must be limited to the extent that the quantities of such items on hand, in transit, and on order do not exceed the reasonable quantitative requirements of other work."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "If the recipient or subrecipient cannot discontinue certain costs immediately after the effective termination date, despite making all reasonable efforts, then the costs are generally allowable within the limitations of this part. Any costs continuing after termination due to the negligent or willful failure of the recipient or subrecipient to immediately discontinue the costs are unallowable."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Loss of useful value of special tooling, machinery, and equipment is generally allowable if:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Such special tooling, special machinery, or equipment is not reasonably capable of use in the other work of the recipient or subrecipient;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The interest of the Federal Government is protected by transfer of title or by other means deemed appropriate by the Federal agency (see § 200.313 (d)); and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The loss of useful value for any one terminated Federal award is limited to the portion of the acquisition cost which bears the same ratio to the total acquisition cost as the terminated portion of the Federal award bears to the entire terminated Federal award and other Federal awards for which the special tooling, machinery, or equipment was acquired."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "If paragraph (a)(4)(i) and (ii) below are satisfied, rental costs under unexpired leases (less the residual value of such leases) are generally allowable where clearly shown to have been reasonably necessary for the performance of the terminated Federal award. These rental costs may include the cost of alterations of the leased property and the cost of reasonable restoration required by the lease, provided the alterations were necessary for the performance of the Federal award."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The amount of claimed rental costs does not exceed the reasonable use value of the property leased for the period of the Federal award and a further period as may be reasonable; and"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The recipient or subrecipient makes all reasonable efforts to terminate, assign, settle, or otherwise reduce the cost of the lease."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "The following settlement expenses are generally allowable."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Accounting, legal, clerical, and similar costs that are reasonably necessary for:"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "The preparation and presentation to the Federal agency or pass-through entity of settlement claims and supporting data with respect to the terminated portion of the Federal award, unless the termination is for cause (see §§ 200.339-200.343); and"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "The termination and settlement of subawards."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Reasonable costs for the storage, transportation, protection, and disposition of property provided by the Federal Government or acquired or produced for the Federal award."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "Claims under subawards, including the allocable portion of claims common to the Federal award and other work of the recipient or subrecipient, are generally allowable. An appropriate share of the recipient's or subrecipient's indirect costs may be allocated to the amount of settlements with contractors and subrecipients, provided that the amount allocated is consistent with the requirements of § 200.414. These allocated indirect costs must exclude the same and similar costs claimed directly or indirectly as settlement expenses."
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Closeout Costs. Administrative costs associated with the closeout activities of a Federal award are allowable. The recipient or subrecipient may charge the Federal award during the closeout for the necessary administrative costs of that Federal award (for example, salaries of personnel preparing final reports, publication and printing costs, costs associated with the disposition of equipment and property, and related indirect costs). These costs may be incurred until the due date of the final report(s). If incurred, these costs must be liquidated prior to the due date of the final report(s) and charged to the final budget period of the award unless otherwise specified by the Federal agency."
+          }
+        ]
+      }
+    }
+  ]
+}

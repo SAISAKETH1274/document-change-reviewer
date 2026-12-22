@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare versions of text-based PDFs and review changes with page citations.">
+  <title>Document Change Reviewer</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/review.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container topbar">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">≋</span> Document Change Reviewer</div>
+      <a href="/docs" class="api-link">API docs <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="container">
+    <div class="intro">
+      <h1>Compare document versions</h1>
+      <p>Find what changed and open the source pages to verify it.</p>
+    </div>
+    <div class="workspace">
+      <aside class="upload-panel" aria-labelledby="upload-title">
+        <h2 id="upload-title">Documents</h2>
+        <p class="muted">Text-based PDFs up to 8 MB and 40 pages each.</p>
+        <form id="upload-form">
+          <label class="file-picker" for="before">
+            <span class="file-label">Previous version</span>
+            <span class="file-name" id="before-name">Choose PDF</span>
+            <input id="before" name="before" type="file" accept=".pdf,application/pdf" required>
+          </label>
+          <label class="file-picker" for="after">
+            <span class="file-label">New version</span>
+            <span class="file-name" id="after-name">Choose PDF</span>
+            <input id="after" name="after" type="file" accept=".pdf,application/pdf" required>
+          </label>
+          <label class="checkbox" id="model-choice" hidden>
+            <input type="checkbox" name="explanations" value="true">
+            Include local model summaries
+          </label>
+          <button class="primary" id="compare" type="submit">Compare PDFs <span aria-hidden="true">→</span></button>
+          <button id="example" type="button" class="example-button">Load example</button>
+        </form>
+        <p id="feedback" role="status" class="feedback" hidden></p>
+      </aside>
+
+      <section class="review-panel" aria-labelledby="review-title" aria-busy="true" id="review">
+        <div class="review-header">
+          <div>
+            <h2 id="review-title">Change review</h2>
+            <p id="review-meta" class="muted"></p>
+            <p id="review-engine" class="muted"></p>
+          </div>
+          <button id="export" class="secondary" type="button" hidden>Export JSON</button>
+        </div>
+        <div id="filters" class="filters" role="group" aria-label="Filter changes" hidden></div>
+        <div id="notices" hidden></div>
+        <div id="results" class="results"><p class="empty">Loading the example comparison…</p></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

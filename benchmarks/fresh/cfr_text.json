@@ -1,0 +1,2240 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "patient_records",
+      "editions": {
+        "before": {
+          "edition": 2023,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol1.xml",
+          "source_sha256": "066280b90de7b2fd657d150dfef3afd3d00bd02047e482f430a47946fe71aa6d"
+        },
+        "after": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol1.xml",
+          "source_sha256": "31dfdb8eb32d5a93b754486d76a0a650dd16b1314480dc0668d78c27b83c579e"
+        }
+      }
+    },
+    {
+      "name": "financial_assistance",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+          "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+          "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "2.2",
+      "before": {
+        "heading": "Purpose and effect.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Purpose. Pursuant to 42 U.S.C. 290dd–2(g), the regulations in this part impose restrictions upon the disclosure and use of substance use disorder patient records which are maintained in connection with the performance of any part 2 program. The regulations in this part include the following subparts:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Subpart B of this part: General Provisions, including definitions, applicability, and general restrictions;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Subpart C of this part: Disclosures with Patient Consent, including disclosures which require patient consent and the consent form requirements;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Subpart D of this part: Disclosures without Patient Consent, including disclosures which do not require patient consent or an authorizing court order; and"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Subpart E of this part: Court Orders Authorizing Disclosure and Use, including disclosures and uses of patient records which may be made with an authorizing court order and the procedures and criteria for the entry and scope of those orders."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Effect. (1) The regulations in this part prohibit the disclosure and use of patient records unless certain circumstances exist. If any circumstance exists under which disclosure is permitted, that circumstance acts to remove the prohibition on disclosure but it does not compel disclosure. Thus, the regulations do not require disclosure under any circumstances."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The regulations in this part are not intended to direct the manner in which substantive functions such as research, treatment, and evaluation are carried out. They are intended to ensure that a patient receiving treatment for a substance use disorder in a part 2 program is not made more vulnerable by reason of the availability of their patient record than an individual with a substance use disorder who does not seek treatment."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Because there is a criminal penalty for violating the regulations, they are to be construed strictly in favor of the potential violator in the same manner as a criminal statute (see M. Kraus & Brothers v. United States, 327 U.S. 614, 621–22, 66 S. Ct. 705, 707–08 (1946))."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Purpose and effect.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.2",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Purpose. Pursuant to 42 U.S.C. 290dd-2(g), the regulations in this part impose restrictions upon the use and disclosure of substance use disorder patient records (“records,” as defined in this part) which are maintained in connection with the performance of any part 2 program. The regulations in this part include the following subparts:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Subpart B: General Provisions, including definitions, applicability, and general restrictions;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Subpart C: Uses and Disclosures With Patient Consent, including uses and disclosures that require patient consent and the consent form requirements;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Subpart D: Uses and Disclosures Without Patient Consent, including uses and disclosures which do not require patient consent or an authorizing court order; and"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Subpart E: Court Orders Authorizing Use and Disclosure, including uses and disclosures of records which may be made with an authorizing court order and the procedures and criteria for the entry and scope of those orders."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Effect. (1) The regulations in this part prohibit the use and disclosure of records unless certain circumstances exist. If any circumstance exists under which use or disclosure is permitted, that circumstance acts to remove the prohibition on use and disclosure but it does not compel the use or disclosure. Thus, the regulations in this part do not require use or disclosure under any circumstance other than when disclosure is required by the Secretary to investigate or determine a person's compliance with this part pursuant to § 2.3(c)."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The regulations in this part are not intended to direct the manner in which substantive functions such as research, treatment, and evaluation are carried out. They are intended to ensure that a patient receiving treatment for a substance use disorder in a part 2 program is not made more vulnerable by reason of the availability of their record than an individual with a substance use disorder who does not seek treatment."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The regulations in this part shall not be construed to limit:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "A patient's right, as described in 45 CFR 164.522, to request a restriction on the use or disclosure of a record for purposes of treatment, payment, or health care operations."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "A covered entity's choice, as described in 45 CFR 164.506, to obtain the consent of the patient to use or disclose a record to carry out treatment, payment, or health care operations."
+          }
+        ]
+      }
+    },
+    {
+      "section": "2.4",
+      "before": {
+        "heading": "Reports of violations.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The report of any violation of the regulations in this part may be directed to the United States Attorney for the judicial district in which the violation occurs."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The report of any violation of the regulations in this part by an opioid treatment program may be directed to the United States Attorney for the judicial district in which the violation occurs as well as to the Substance Abuse and Mental Health Services Administration (SAMHSA) office responsible for opioid treatment program oversight."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Complaints of noncompliance.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.4",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Receipt of complaints. A part 2 program must provide a process to receive complaints concerning the program's compliance with the requirements of this part."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Right to file a complaint. A person may file a complaint to the Secretary for a violation of this part by a part 2 program, covered entity, business associate, qualified service organization, or lawful holder in the same manner as a person may file a complaint under 45 CFR 160.306 for a violation of the administrative simplification provisions of the Health Insurance Portability and Accountability Act (HIPAA) of 1996."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Refraining from intimidating or retaliatory acts. A part 2 program may not intimidate, threaten, coerce, discriminate against, or take other retaliatory action against any patient for the exercise by the patient of any right established, or for participation in any process provided for, by this part, including the filing of a complaint under this section or § 2.3(c)."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Waiver of rights. A part 2 program may not require patients to waive their right to file a complaint under this section or § 2.3 as a condition of the provision of treatment, payment, enrollment, or eligibility for any program subject to this part."
+          }
+        ]
+      }
+    },
+    {
+      "section": "2.13",
+      "before": {
+        "heading": "Confidentiality restrictions and safeguards.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General. The patient records subject to the regulations in this part may be disclosed or used only as permitted by the regulations in this part and may not otherwise be disclosed or used in any civil, criminal, administrative, or legislative proceedings conducted by any federal, state, or local authority. Any disclosure made under the regulations in this part must be limited to that information which is necessary to carry out the purpose of the disclosure."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Unconditional compliance required. The restrictions on disclosure and use in the regulations in this part apply whether or not the part 2 program or other lawful holder of the patient identifying information believes that the person seeking the information already has it, has other means of obtaining it, is a law enforcement agency or official or other government official, has obtained a subpoena, or asserts any other justification for a disclosure or use which is not permitted by the regulations in this part."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Acknowledging the presence of patients: Responding to requests. (1) The presence of an identified patient in a health care facility or component of a health care facility which is publicly identified as a place where only substance use disorder diagnosis, treatment, or referral for treatment is provided may be acknowledged only if the patient's written consent is obtained in accordance with subpart C of this part or if an authorizing court order is entered in accordance with subpart E of this part. The regulations permit acknowledgement of the presence of an identified patient in a health care facility or part of a health care facility if the health care facility is not publicly identified as only a substance use disorder diagnosis, treatment, or referral for treatment facility, and if the acknowledgement does not reveal that the patient has a substance use disorder."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Any answer to a request for a disclosure of patient records which is not permissible under the regulations in this part must be made in a way that will not affirmatively reveal that an identified individual has been, or is being, diagnosed or treated for a substance use disorder. An inquiring party may be provided a copy of the regulations in this part and advised that they restrict the disclosure of substance use disorder patient records, but may not be told affirmatively that the regulations restrict the disclosure of the records of an identified patient."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "List of disclosures. Upon request, patients who have consented to disclose their patient identifying information using a general designation pursuant to § 2.31(a)(4)(ii)(B) must be provided a list of entities to which their information has been disclosed pursuant to the general designation."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Under this paragraph (d), patient requests:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Must be made in writing; and"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Are limited to disclosures made within the past two years;"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Under this paragraph (d), the entity named on the consent form that discloses information pursuant to a patient's general designation (the entity that serves as an intermediary, as described in § 2.31(a)(4)(ii)(B)) must:"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Respond in 30 or fewer days of receipt of the written request; and"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Provide, for each disclosure, the name(s) of the entity(-ies) to which the disclosure was made, the date of the disclosure, and a brief description of the patient identifying information disclosed."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The part 2 program is not responsible for compliance with this paragraph (d); the entity that serves as an intermediary, as described in § 2.31(a)(4)(ii)(B), is responsible for compliance with the requirement."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Confidentiality restrictions and safeguards.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.13",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General. The patient records subject to the regulations in this part may be used or disclosed only as permitted by the regulations in this part and may not otherwise be used or disclosed in any civil, criminal, administrative, or legislative proceedings conducted by any Federal, state, or local authority. Any use or disclosure made under the regulations in this part must be limited to that information which is necessary to carry out the purpose of the use or disclosure."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Unconditional compliance required. The restrictions on use and disclosure in the regulations in this part apply whether or not the part 2 program or other lawful holder of the patient identifying information believes that the person seeking the information already has it, has other means of obtaining it, is a law enforcement agency or official or other government official, has obtained a subpoena, or asserts any other justification for a use or disclosure which is not permitted by the regulations in this part."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Acknowledging the presence of patients: Responding to requests. (1) The presence of an identified patient in a health care facility or component of a health care facility that is publicly identified as a place where only substance use disorder diagnosis, treatment, or referral for treatment is provided may be acknowledged only if the patient's written consent is obtained in accordance with subpart C of this part or if an authorizing court order is entered in accordance with subpart E of this part. The regulations permit acknowledgment of the presence of an identified patient in a health care facility or part of a health care facility if the health care facility is not publicly identified as only a substance use disorder diagnosis, treatment, or referral for treatment facility, and if the acknowledgment does not reveal that the patient has a substance use disorder."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Any answer to a request for a disclosure of patient records which is not permissible under the regulations in this part must be made in a way that will not affirmatively reveal that an identified individual has been, or is being, diagnosed or treated for a substance use disorder. An inquiring party may be provided a copy of the regulations in this part and advised that they restrict the disclosure of substance use disorder patient records, but may not be told affirmatively that the regulations restrict the disclosure of the records of an identified patient."
+          }
+        ]
+      }
+    },
+    {
+      "section": "2.16",
+      "before": {
+        "heading": "Security for records.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The part 2 program or other lawful holder of patient identifying information must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information and to protect against reasonably anticipated threats or hazards to the security of patient identifying information. These formal policies and procedures must address:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Paper records, including:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Transferring and removing such records;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Destroying such records, including sanitizing the hard copy media associated with the paper printouts, to render the patient identifying information non-retrievable;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Maintaining such records in a secure room, locked file cabinet, safe, or other similar container, or storage facility when not in use;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Using and accessing workstations, secure rooms, locked file cabinets, safes, or other similar containers, and storage facilities that use or store such information; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(v)",
+            "heading": "",
+            "text": "Rendering patient identifying information non-identifiable in a manner that creates a very low risk of re-identification ( e.g., removing direct identifiers)."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Electronic records, including:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Creating, receiving, maintaining, and transmitting such records;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Destroying such records, including sanitizing the electronic media on which such records are stored, to render the patient identifying information non-retrievable;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Using and accessing electronic records or other electronic media containing patient identifying information; and"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Rendering the patient identifying information non-identifiable in a manner that creates a very low risk of re-identification ( e.g., removing direct identifiers)."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "[Reserved]"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Security for records and notification of breaches.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.16",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The part 2 program or other lawful holder of patient identifying information must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information and to protect against reasonably anticipated threats or hazards to the security of patient identifying information."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Requirements for formal policies and procedures. These policies and procedures must address all of the following:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Paper records, including:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "Transferring and removing such records;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "Destroying such records, including sanitizing the hard copy media associated with the paper printouts, to render the patient identifying information non-retrievable;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(C)",
+            "heading": "",
+            "text": "Maintaining such records in a secure room, locked file cabinet, safe, or other similar container, or storage facility when not in use;"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(D)",
+            "heading": "",
+            "text": "Using and accessing workstations, secure rooms, locked file cabinets, safes, or other similar containers, and storage facilities that use or store such information; and"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(E)",
+            "heading": "",
+            "text": "Rendering patient identifying information de-identified in accordance with the requirements of 45 CFR 164.514(b) such that there is no reasonable basis to believe that the information can be used to identify a particular patient."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Electronic records, including:"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "Creating, receiving, maintaining, and transmitting such records;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "Destroying such records, including sanitizing the electronic media on which such records are stored, to render the patient identifying information non-retrievable;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(C)",
+            "heading": "",
+            "text": "Using and accessing electronic records or other electronic media containing patient identifying information; and"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(D)",
+            "heading": "",
+            "text": "Rendering the patient identifying information de-identified in accordance with the requirements of 45 CFR 164.514(b) such that there is no reasonable basis to believe that the information can be used to identify a patient."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Exception for certain lawful holders. Family, friends, and other informal caregivers who are lawful holders as defined in this part are not required to comply with paragraph (a) of this section."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The provisions of 45 CFR part 160 and subpart D of 45 CFR part 164 shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity with respect to breaches of unsecured protected health information."
+          }
+        ]
+      }
+    },
+    {
+      "section": "2.32",
+      "before": {
+        "heading": "Prohibition on re-disclosure.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Notice to accompany disclosure. Each disclosure made with the patient's written consent must be accompanied by one of the following written statements:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "This record which has been disclosed to you is protected by federal confidentiality rules (42 CFR part 2). The federal rules prohibit you from making any further disclosure of this record unless further disclosure is expressly permitted by the written consent of the individual whose information is being disclosed in this record or, is otherwise permitted by 42 CFR part 2. A general authorization for the release of medical or other information is NOT sufficient for this purpose (see § 2.31). The federal rules restrict any use of the information to investigate or prosecute with regard to a crime any patient with a substance use disorder, except as provided at §§ 2.12(c)(5) and 2.65; or"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "42 CFR part 2 prohibits unauthorized disclosure of these records."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "[Reserved]"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Notice and copy of consent to accompany disclosure.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.32",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Each disclosure made with the patient's written consent must be accompanied by one of the following written statements ( i.e., paragraph (a)(1) or (2) of this section):"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Statement 1."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "This record which has been disclosed to you is protected by Federal confidentiality rules (42 CFR part 2). These rules prohibit you from using or disclosing this record, or testimony that describes the information contained in this record, in any civil, criminal, administrative, or legislative proceedings by any Federal, State, or local authority, against the patient, unless authorized by the consent of the patient, except as provided at 42 CFR 2.12(c)(5) or as authorized by a court in accordance with 42 CFR 2.64 or 2.65. In addition, the Federal rules prohibit you from making any other use or disclosure of this record unless at least one of the following applies:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Further use or disclosure is expressly permitted by the written consent of the individual whose information is being disclosed in this record or as otherwise permitted by 42 CFR part 2."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "You are a covered entity or business associate and have received the record for treatment, payment, or health care operations, or"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "You have received the record from a covered entity or business associate as permitted by 45 CFR part 164, subparts A and E."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "A general authorization for the release of medical or other information is NOT sufficient to meet the required elements of written consent to further use or redisclose the record (see 42 CFR 2.31)."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Statement 2. “42 CFR part 2 prohibits unauthorized use or disclosure of these records.”"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Each disclosure made with the patient's written consent must be accompanied by a copy of the consent or a clear explanation of the scope of the consent provided."
+          }
+        ]
+      }
+    },
+    {
+      "section": "2.33",
+      "before": {
+        "heading": "Disclosures permitted with written consent.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "If a patient consents to a disclosure of their records under § 2.31, a part 2 program may disclose those records in accordance with that consent to any person or category of persons identified or generally designated in the consent, except that disclosures to central registries and in connection with criminal justice referrals must meet the requirements of §§ 2.34 and 2.35, respectively."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "If a patient consents to a disclosure of their records under § 2.31 for payment or health care operations activities, a lawful holder who receives such records under the terms of the written consent may further disclose those records as may be necessary for its contractors, subcontractors, or legal representatives to carry out payment and/or health care operations on behalf of such lawful holder. In accordance with § 2.13(a), disclosures under this section must be limited to that information which is necessary to carry out the stated purpose of the disclosure. Examples of permissible payment or health care operations activities under this section include:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Billing, claims management, collections activities, obtaining payment under a contract for reinsurance, claims filing, and/or related health care data processing;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Clinical professional support services ( e.g., quality assessment and improvement initiatives; utilization review and management services);"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Patient safety activities;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Activities pertaining to:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The training of student trainees and health care professionals;"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The assessment of practitioner competencies;"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The assessment of provider or health plan performance; and/or"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Training of non-health care professionals;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Accreditation, certification, licensing, or credentialing activities;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "Underwriting, enrollment, premium rating, and other activities related to the creation, renewal, or replacement of a contract of health insurance or health benefits, and/or ceding, securing, or placing a contract for reinsurance of risk relating to claims for health care;"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(7)",
+            "heading": "",
+            "text": "Third-party liability coverage;"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(8)",
+            "heading": "",
+            "text": "Activities related to addressing fraud, waste and/or abuse;"
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(9)",
+            "heading": "",
+            "text": "Conducting or arranging for medical review, legal services, and/or auditing functions;"
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(10)",
+            "heading": "",
+            "text": "Business planning and development, such as conducting cost management and planning-related analyses related to managing and operating, including formulary development and administration, development or improvement of methods of payment or coverage policies;"
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(11)",
+            "heading": "",
+            "text": "Business management and general administrative activities, including management activities relating to implementation of and compliance with the requirements of this or other statutes or regulations;"
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(12)",
+            "heading": "",
+            "text": "Customer services, including the provision of data analyses for policy holders, plan sponsors, or other customers;"
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(13)",
+            "heading": "",
+            "text": "Resolution of internal grievances;"
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(14)",
+            "heading": "",
+            "text": "The sale, transfer, merger, consolidation, or dissolution of an organization;"
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(15)",
+            "heading": "",
+            "text": "Determinations of eligibility or coverage ( e.g., coordination of benefit services or the determination of cost sharing amounts), and adjudication or subrogation of health benefit claims;"
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 22,
+            "xml_segment": 1,
+            "marker": "(16)",
+            "heading": "",
+            "text": "Risk adjusting amounts due based on enrollee health status and demographic characteristics;"
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(17)",
+            "heading": "",
+            "text": "Review of health care services with respect to medical necessity, coverage under a health plan, appropriateness of care, or justification of charges;"
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(18)",
+            "heading": "",
+            "text": "Care coordination and/or case management services in support of payment or health care operations; and/or"
+          },
+          {
+            "id": 25,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(19)",
+            "heading": "",
+            "text": "Other payment/health care operations activities not expressly prohibited in this provision."
+          },
+          {
+            "id": 26,
+            "xml_paragraph": 26,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Lawful holders who wish to disclose patient identifying information pursuant to paragraph (b) of this section must have in place a written contract or comparable legal instrument with the contractor or voluntary legal representative, which provides that the contractor, subcontractor, or voluntary legal representative is fully bound by the provisions of part 2 upon receipt of the patient identifying information. In making any such disclosures, the lawful holder must furnish such recipients with the notice required under § 2.32; require such recipients to implement appropriate safeguards to prevent unauthorized uses and disclosures; and require such recipients to report any unauthorized uses, disclosures, or breaches of patient identifying information to the lawful holder. The lawful holder may only disclose information to the contractor or subcontractor or voluntary legal representative that is necessary for the contractor or subcontractor or voluntary legal representative to perform its duties under the contract or comparable legal instrument. Contracts may not permit a contractor or subcontractor or voluntary legal representative to re-disclose information to a third party unless that third party is a contract agent of the contractor or subcontractor, helping them provide services described in the contract, and only as long as the agent only further discloses the information back to the contractor or lawful holder from which the information originated."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Uses and disclosures permitted with written consent.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.33",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "If a patient consents to a use or disclosure of their records consistent with § 2.31, the following uses and disclosures are permitted, as applicable:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "A part 2 program may use and disclose those records in accordance with that consent to any person or category of persons identified or generally designated in the consent, except that disclosures to central registries and in connection with criminal justice referrals must meet the requirements of §§ 2.34 and 2.35, respectively."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "When the consent provided is a single consent for all future uses and disclosures for treatment, payment, and health care operations, a part 2 program, covered entity, or business associate may use and disclose those records for treatment, payment, and health care operations as permitted by the HIPAA regulations, until such time as the patient revokes such consent in writing."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "If a patient consents to a use or disclosure of their records consistent with § 2.31, the recipient may further disclose such records as provided in subpart E of this part, and as follows:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "When disclosed for treatment, payment, and health care operations activities to a covered entity or business associate, such recipient may further disclose those records in accordance with the HIPAA regulations, except for uses and disclosures for civil, criminal, administrative, and legislative proceedings against the patient."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "When disclosed with consent given once for all future treatment, payment, and health care operations activities to a part 2 program that is not a covered entity or business associate, the recipient may further disclose those records consistent with the consent."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "When disclosed for payment or health care operations activities to a lawful holder that is not a covered entity or business associate, the recipient may further disclose those records as may be necessary for its contractors, subcontractors, or legal representatives to carry out the payment or health care operations specified in the consent on behalf of such lawful holders."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Lawful holders, other than covered entities and business associates, who wish to redisclose patient identifying information pursuant to paragraph (b)(3) of this section must have in place a written contract or comparable legal instrument with the contractor or voluntary legal representative, which provides that the contractor, subcontractor, or voluntary legal representative is fully bound by the provisions of this part upon receipt of the patient identifying information. In making any such redisclosures, the lawful holder must furnish such recipients with the notice required under § 2.32; require such recipients to implement appropriate safeguards to prevent unauthorized uses and disclosures; and require such recipients to report any unauthorized uses, disclosures, or breaches of patient identifying information to the lawful holder. The lawful holder may only redisclose information to the contractor or subcontractor or voluntary legal representative that is necessary for the contractor, subcontractor, or voluntary legal representative to perform its duties under the contract or comparable legal instrument. Contracts may not permit a contractor, subcontractor, or voluntary legal representative to redisclose information to a third party unless that third party is a contract agent of the contractor or subcontractor, helping them provide services described in the contract, and only as long as the agent only further discloses the information back to the contractor or lawful holder from which the information originated."
+          }
+        ]
+      }
+    },
+    {
+      "section": "2.35",
+      "before": {
+        "heading": "Disclosures to elements of the criminal justice system which have referred patients.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "A part 2 program may disclose information about a patient to those individuals within the criminal justice system who have made participation in the part 2 program a condition of the disposition of any criminal proceedings against the patient or of the patient's parole or other release from custody if:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The disclosure is made only to those individuals within the criminal justice system who have a need for the information in connection with their duty to monitor the patient's progress ( e.g., a prosecuting attorney who is withholding charges against the patient, a court granting pretrial or post-trial release, probation or parole officers responsible for supervision of the patient); and"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The patient has signed a written consent meeting the requirements of § 2.31 (except paragraph (a)(6) of this section which is inconsistent with the revocation provisions of paragraph (c) of this section) and the requirements of paragraphs (b) and (c) of this section."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Duration of consent. The written consent must state the period during which it remains in effect. This period must be reasonable, taking into account:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The anticipated length of the treatment;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The type of criminal proceeding involved, the need for the information in connection with the final disposition of that proceeding, and when the final disposition will occur; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Such other factors as the part 2 program, the patient, and the individual(s) within the criminal justice system who will receive the disclosure consider pertinent."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Revocation of consent. The written consent must state that it is revocable upon the passage of a specified amount of time or the occurrence of a specified, ascertainable event. The time or occurrence upon which consent becomes revocable may be no later than the final disposition of the conditional release or other action in connection with which consent was given."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Restrictions on re-disclosure and use. An individual within the criminal justice system who receives patient information under this section may re-disclose and use it only to carry out that individual's official duties with regard to the patient's conditional release or other action in connection with which the consent was given."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Disclosures to elements of the criminal justice system which have referred patients.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.35",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Consent for criminal justice referrals. A part 2 program may disclose information from a record about a patient to those persons within the criminal justice system who have made participation in the part 2 program a condition of the disposition of any criminal proceedings against the patient or of the patient's parole or other release from custody if:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The disclosure is made only to those persons within the criminal justice system who have a need for the information in connection with their duty to monitor the patient's progress ( e.g., a prosecuting attorney who is withholding charges against the patient, a court granting pretrial or post-trial release, probation or parole officers responsible for supervision of the patient); and"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The patient has signed a written consent meeting the requirements of § 2.31 (except paragraph (a)(6) of this section which is inconsistent with the revocation provisions of paragraph (c) of this section) and the requirements of paragraphs (b) and (c) of this section."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Duration of consent. The written consent must state the period during which it remains in effect. This period must be reasonable, taking into account:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The anticipated length of the treatment;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The type of criminal proceeding involved, the need for the information in connection with the final disposition of that proceeding, and when the final disposition will occur; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Such other factors as the part 2 program, the patient, and the person(s) within the criminal justice system who will receive the disclosure consider pertinent."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Revocation of consent. The written consent must state that it is revocable upon the passage of a specified amount of time or the occurrence of a specified, ascertainable event. The time or occurrence upon which consent becomes revocable may be no later than the final disposition of the conditional release or other action in connection with which consent was given."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Restrictions on use and redisclosure. Any persons within the criminal justice system who receive patient information under this section may use and redisclose it only to carry out official duties with regard to the patient's conditional release or other action in connection with which the consent was given."
+          }
+        ]
+      }
+    },
+    {
+      "section": "2.66",
+      "before": {
+        "heading": "Procedures and criteria for orders authorizing disclosure and use of records to investigate or prosecute a part 2 program or the person holding the records.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol1/html/CFR-2023-title42-vol1.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Application. (1) An order authorizing the disclosure or use of patient records to investigate or prosecute a part 2 program or the person holding the records (or employees or agents of that part 2 program or person holding the records) in connection with a criminal or administrative matter may be applied for by any administrative, regulatory, supervisory, investigative, law enforcement, or prosecutorial agency having jurisdiction over the program's or person's activities."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The application may be filed separately or as part of a pending civil or criminal action against a part 2 program or the person holding the records (or agents or employees of the part 2 program or person holding the records) in which the applicant asserts that the patient records are needed to provide material evidence. The application must use a fictitious name, such as John Doe, to refer to any patient and may not contain or otherwise disclose any patient identifying information unless the court has ordered the record of the proceeding sealed from public scrutiny or the patient has provided written consent (meeting the requirements of § 2.31) to that disclosure."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Notice not required. An application under this section may, in the discretion of the court, be granted without notice. Although no express notice is required to the part 2 program, to the person holding the records, or to any patient whose records are to be disclosed, upon implementation of an order so granted any of the above persons must be afforded an opportunity to seek revocation or amendment of that order, limited to the presentation of evidence on the statutory and regulatory criteria for the issuance of the court order in accordance with § 2.66(c)."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Requirements for order. An order under this section must be entered in accordance with, and comply with the requirements of, paragraphs (d) and (e) of § 2.64."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Limitations on disclosure and use of patient identifying information. (1) An order entered under this section must require the deletion of patient identifying information from any documents made available to the public."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "No information obtained under this section may be used to conduct any investigation or prosecution of a patient in connection with a criminal matter, or be used as the basis for an application for an order under § 2.65."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Procedures and criteria for orders authorizing use and disclosure of records to investigate or prosecute a part 2 program or the person holding the records.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol1/xhtml/CFR-2024-title42-vol1-part2.html#seqnum2.66",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Application. (1) An order authorizing the use or disclosure of patient records subject to this part to investigate or prosecute a part 2 program or the person holding the records (or employees or agents of that part 2 program or person holding the records) in connection with a criminal or administrative matter may be applied for by any investigative agency having jurisdiction over the program's or person's activities."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The application may be filed separately or as part of a pending civil or criminal action against a part 2 program or the person holding the records (or agents or employees of the part 2 program or person holding the records) in which the applicant asserts that the patient records are needed to provide material evidence. The application must use a fictitious name, such as John Doe, to refer to any patient and may not contain or otherwise disclose any patient identifying information unless the court has ordered the record of the proceeding sealed from public scrutiny or the patient has provided written consent (meeting the requirements of § 2.31) to that disclosure."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Upon discovering in good faith that it received records under this part in the course of investigating or prosecuting a part 2 program or the person holding the records (or employees or agents of that part 2 program or person holding the records), an investigative agency must do the following:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Secure the records in accordance with § 2.16; and"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Immediately cease using and disclosing the records until the investigative agency obtains a court order consistent with paragraph (c) of this section authorizing the use and disclosure of the records and any records later obtained. The application for the court order must occur within a reasonable period of time, but not more than 120 days after discovering it received records under this part; or"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "If the agency does not seek a court order in accordance with paragraph (a)(3)(ii) of this section, the agency must either return the records to the part 2 program or person holding the records, if it is legally permissible to do so, within a reasonable period of time, but not more than 120 days after discovering it received records under this part; or"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "If the agency does not seek a court order or return the records, the agency must destroy the records in a manner that renders the patient identifying information non-retrievable, within a reasonable period of time, but not more than 120 days after discovering it received records under this part."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(v)",
+            "heading": "",
+            "text": "If the agency's application for a court order is rejected by the court and no longer subject to appeal, the agency must return the records to the part 2 program or person holding the records, if it is legally permissible to do so, or destroy the records immediately after notice from the court."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Notice not required. An application under this section may, in the discretion of the court, be granted without notice. Although no express notice is required to the part 2 program, to the person holding the records, or to any patient whose records are to be disclosed, upon implementation of an order so granted any of those persons must be afforded an opportunity to seek revocation or amendment of that order, limited to the presentation of evidence on the statutory and regulatory criteria for the issuance of the court order in accordance with paragraph (c) of this section. If a court finds that individualized contact is impractical under the circumstances, patients may be informed of the opportunity through a substitute form of notice that the court determines is reasonably calculated to reach the patients, such as conspicuous notice in major print or broadcast media in geographic areas where the affected patients likely reside."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Requirements for order. An order under this section must be entered in accordance with, and comply with the requirements of § 2.64(e). In addition, an order under this section may be entered only if the court determines that good cause exists. To make such good cause determination, the court must find that:"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Other ways of obtaining the information are not available, would not be effective, or would yield incomplete information;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The public interest and need for the use or disclosure outweigh the potential injury to the patient, the physician-patient relationship, and the treatment services; and"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "For an application being submitted pursuant to paragraph (a)(3)(ii) of this section, the investigative agency has satisfied the conditions at § 2.3(b). Information from records obtained in violation of this part, including § 2.12(d), cannot be used in an application for a court order to obtain such records."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Limitations on use and disclosure of patient identifying information. (1) An order entered under this section must require the deletion or removal of patient identifying information from any documents or oral testimony made available to the public."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "No information obtained under this section may be used or disclosed to conduct any investigation or prosecution of a patient in connection with a criminal matter, or be used or disclosed as the basis for an application for an order under § 2.65."
+          }
+        ]
+      }
+    },
+    {
+      "section": "25.110",
+      "before": {
+        "heading": "Exceptions to this part.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part25.html#seqnum25.110",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General. Through a Federal awarding agency's implementation of the guidance in this part, this part applies to all applicants and recipients of Federal awards, other than those exempted by statute or exempted in paragraphs (b) and (c) of this section that apply for or receive agency awards."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Exceptions for individuals. None of the requirements in this part apply to an individual who applies for or receives Federal financial assistance as a natural person ( i.e., unrelated to any business or nonprofit organization he or she may own or operate in his or her name)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Other exceptions. (1) Under a condition identified in paragraph (c)(2) of this section, a Federal awarding agency may exempt an applicant or recipient from an applicable requirement to obtain a unique entity identifier and register in the SAM, or both."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "In that case, the Federal awarding agency must use a generic unique entity identifier in data it reports to USAspending.gov if reporting for a prime award to the recipient is required by the Federal Funding Accountability and Transparency Act (Pub. L. 109-282, hereafter cited as “Transparency Act”)."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Federal awarding agency use of a generic unique entity identifier should be used rarely for prime award reporting because it prevents prime awardees from being able to fulfill the subaward or executive compensation reporting required by the Transparency Act."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The conditions under which a Federal awarding agency may exempt an applicant or recipient are—"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "For any applicant or recipient, if the Federal awarding agency determines that it must protect information about the entity from disclosure if it is in the national security or foreign policy interests of the United States, or to avoid jeopardizing the personal safety of the applicant or recipient's staff or clients."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "For a foreign organization or foreign public entity applying for or receiving a Federal award or subaward for a project or program performed outside the United States valued at less than $25,000, if the Federal awarding agency deems it to be impractical for the entity to comply with the requirement(s). This exemption must be determined by the Federal awarding agency on a case-by-case basis while utilizing a risk-based approach and does not apply if subawards are anticipated."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "For an applicant, if the Federal awarding agency makes a determination that there are exigent circumstances that prohibit the applicant from receiving a unique entity identifier and completing SAM registration prior to receiving a Federal award. In these instances, Federal awarding agencies must require the recipient to obtain a unique entity identifier and complete SAM registration within 30 days of the Federal award date."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Federal awarding agencies' use of generic unique entity identifier, as described in paragraphs (c)(1) and (2) of this section, should be rare. Having a generic unique entity identifier limits a recipient's ability to use Governmentwide systems that are needed to comply with some reporting requirements."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Class exceptions. OMB may allow exceptions for classes of Federal awards, applicants, and recipients subject to the requirements of this part when exceptions are not prohibited by statute."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Exceptions to this part.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part25.html#seqnum25.110",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General exceptions. (1) Under a condition identified in paragraph (a)(2) of this section, a Federal agency may exempt an applicant or recipient of Federal financial assistance from the requirement to obtain a UEI, register in SAM.gov , or both."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "If a Federal agency grants an exception under paragraph (a)(2) of this section, the Federal agency must use a generic entity identifier in the data it reports to USAspending.gov if reporting for a prime award of Federal financial assistance to the recipient is required by the Federal Funding Accountability and Transparency Act (Pub. L. 109-282, as amended, hereafter cited as “Transparency Act”). Granting an exception under paragraph (a)(2) of this section does not impact a Federal agency's responsibility for reporting under the Transparency Act, except that it may use a generic entity identifier in the circumstances described."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Federal agencies should use generic entity identifiers rarely as it prevents recipients from fulfilling reporting requirements such as subaward or executive compensation reporting required by the Transparency Act."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A Federal agency may exempt an applicant, recipient, or subrecipient when:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The Federal agency determines that it must protect information about the entity from disclosure in the national security or foreign policy interests of the United States or to avoid jeopardizing the personal safety of the entity's staff, partners, beneficiaries, and participants;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(ii)(A)",
+            "heading": "",
+            "text": "All of the following conditions are met:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "( 1 ) The entity is a foreign organization or foreign public entity;"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "( 2 ) The Federal award or subaward will be performed outside the United States;"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "( 3 ) The Federal award or subaward will be less than $25,000; and"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "( 4 ) The Federal agency deems it to be impractical for the entity to comply with the requirements of this part."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "The Federal agency must determine this exemption on a case-by-case basis while utilizing a risk-based approach;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "For applicants or recipients, the Federal agency may exempt foreign organizations or foreign public entities from completing full registration in SAM.gov for a Federal award less than $500,000 that will be performed outside the United States. Foreign organizations or foreign public entities exempted from registering in SAM.gov under this provision must still obtain a UEI. The Federal agency must determine this exemption on a case-by-case basis while utilizing a risk-based approach; or"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "For applicants, the Federal agency determines that there are exigent circumstances that prohibit the applicant from receiving a UEI and registering in SAM.gov before receiving a Federal award. In these instances, Federal agencies must require the recipient to obtain a UEI and complete registration in SAM.gov within 30 days of the Federal award date."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Class exceptions. OMB may approve additional exceptions for classes of Federal awards, applicants, or recipients subject to the requirements of this part when exceptions are not prohibited by statute."
+          }
+        ]
+      }
+    },
+    {
+      "section": "25.200",
+      "before": {
+        "heading": "Requirements for notice of funding opportunities, regulations, and application instructions.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part25.html#seqnum25.200",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Each Federal awarding agency that awards the types of Federal financial assistance defined in § 25.406 must include the requirements described in paragraph (b) of this section in each notice of funding opportunity, regulation, or other issuance containing instructions for applicants that is issued on or after August 13, 2020."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The notice of funding opportunity, regulation, or other issuance must require each applicant that applies and does not have an exemption under § 25.110 to:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Be registered in the SAM prior to submitting an application or plan;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Maintain an active SAM registration with current information, including information on a recipient's immediate and highest level owner and subsidiaries, as well as on all predecessors that have been awarded a Federal contract or grant within the last three years, if applicable, at all times during which it has an active Federal award or an application or plan under consideration by a Federal awarding agency; and"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Provide its unique entity identifier in each application or plan it submits to the Federal awarding agency."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "For purposes of this policy:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The applicant meets the Federal awarding agency's eligibility criteria and has the legal authority to apply and to receive the Federal award. For example, if a consortium applies for a Federal award to be made to the consortium as the recipient, the consortium must have a unique entity identifier. If a consortium is eligible to receive funding under a Federal awarding agency program but the agency's policy is to make the Federal award to a lead entity for the consortium, the unique entity identifier of the lead applicant will be used."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A notice of funding opportunity is any paper or electronic issuance that an agency uses to announce a funding opportunity, whether it is called a “program announcement,” “notice of funding availability,” “broad agency announcement,” “research announcement,” “solicitation,” or some other term."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "To remain registered in the SAM database after the initial registration, the applicant is required to review and update its information in the SAM database on an annual basis from the date of initial registration or subsequent updates to ensure it is current, accurate and complete."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Requirements for notice of funding opportunities, regulations, and application instructions.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part25.html#seqnum25.200",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "A Federal agency that issues Federal financial assistance (see § 25.400) must include the requirements of paragraph (b) of this section in each notice of funding opportunity, regulation, or other issuance containing instructions for applicants that is issued on or after the effective date of this guidance. A notice of funding opportunity is any paper or electronic issuance that a Federal agency uses to announce a funding opportunity, whether it is called a “program announcement,” “notice of funding availability,” “broad agency announcement,” “research announcement,” “solicitation,” or any other term."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The notice of funding opportunity, regulation, or other issuance must require each applicant that does not have an exemption under § 25.110 to:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Be registered in SAM.gov before submitting an application;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Maintain a current and active registration in SAM.gov at all times during which it has an active Federal award as a recipient or an application under consideration by a Federal agency. The applicant or recipient must review and update its information in SAM.gov annually from the date of initial registration or subsequent updates to ensure it is current, accurate, and complete. If applicable, this includes identifying the applicant's or recipient's immediate and highest-level owner and subsidiaries, as well as providing information on all predecessors that have received a Federal award or contract within the last three years; and"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Include its UEI in each application it submits to the Federal agency."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "For the purposes of this policy, the applicant must meet the Federal agency's eligibility criteria and have the legal authority to apply for and receive the Federal award. For example, if a consortium applies for a Federal award to be made to the consortium as the recipient, the consortium must have a UEI. If a consortium is eligible to receive funding under a Federal agency program, but the agency's policy is to make the Federal award to a lead entity for the consortium, the UEI of the lead applicant must be used."
+          }
+        ]
+      }
+    },
+    {
+      "section": "25.205",
+      "before": {
+        "heading": "Effect of noncompliance with a requirement to obtain a unique entity identifier or register in the SAM.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part25.html#seqnum25.205",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "A Federal awarding agency may not make a Federal award or financial modification to an existing Federal award to an applicant or recipient until the entity has complied with the requirements described in § 25.200 to provide a valid unique entity identifier and maintain an active SAM registration with current information (other than any requirement that is not applicable because the entity is exempted under § 25.110)."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "At the time a Federal awarding agency is ready to make a Federal award, if the intended recipient has not complied with an applicable requirement to provide a unique entity identifier or maintain an active SAM registration with current information, the Federal awarding agency:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "May determine that the applicant is not qualified to receive a Federal award; and"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "May use that determination as a basis for making a Federal award to another applicant."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Effect of noncompliance with a requirement to obtain a UEI or register in",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part25.html#seqnum25.205",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Unless an entity is exempt under § 25.110, a Federal agency may not issue a Federal award or amend an existing Federal award to provide additional Federal funds if the entity is not in compliance with the requirements of this part. This does not apply to amendments to terminate or close out a Federal award."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "At the time a Federal agency is ready to make a Federal award, if the intended recipient has not complied with the requirements to obtain a UEI and maintain an active registration in SAM.gov with current information, the Federal agency may make a Federal award to another applicant."
+          }
+        ]
+      }
+    },
+    {
+      "section": "180.715",
+      "before": {
+        "heading": "What notice does the suspending official give me if I am suspended?",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part180.html#seqnum180.715",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "After deciding to suspend you, the suspending official promptly sends you a Notice of Suspension advising you—"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "That you have been suspended;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "That your suspension is based on—"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "An indictment;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A conviction;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Other adequate evidence that you have committed irregularities which seriously reflect on the propriety of further Federal Government dealings with you; or"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Conduct of another person that has been imputed to you, or your affiliation with a suspended or debarred person;"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Of any other irregularities in terms sufficient to put you on notice without disclosing the Federal Government's evidence;"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Of the cause(s) upon which the suspending official relied under § 180.700 for imposing suspension;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "That your suspension is for a temporary period pending the completion of an investigation or resulting legal or debarment proceedings;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Of the applicable provisions of this subpart, subpart F of this part, and any other agency procedures governing suspension decisionmaking; and"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Of the governmentwide effect of your suspension from procurement and nonprocurement programs and activities."
+          }
+        ]
+      },
+      "after": {
+        "heading": "What notice does the suspending official give me if I am suspended?",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part180.html#seqnum180.715",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "After deciding to suspend you, the suspending official promptly sends you a Notice of Suspension advising you:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "That you have been suspended;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "That your suspension is based on:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "An indictment;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A criminal information;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "A conviction;"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "A civil judgment;"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Other adequate evidence that you have committed irregularities that seriously reflect on the propriety of further Federal Government dealings with you; or"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "Conduct of another person that has been imputed to you or your affiliation with a suspended or debarred person;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Of any other irregularities supporting your suspension in terms sufficient to put you on notice without disclosing certain evidence in the Federal Government's pending or contemplated legal proceedings;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Of the cause(s) upon which the suspending official relied under § 180.700 for imposing suspension;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "That your suspension is for a temporary period pending the completion of an investigation or resulting legal or debarment proceedings;"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Of the applicable provisions of this subpart, subpart F of this part, and any other Federal agency procedures governing suspension decision-making; and"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Of the government-wide effect of your suspension from procurement and nonprocurement programs and activities."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.329",
+      "before": {
+        "heading": "Monitoring and reporting program performance.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.329",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Monitoring by the non-Federal entity. The non-Federal entity is responsible for oversight of the operations of the Federal award supported activities. The non-Federal entity must monitor its activities under Federal awards to assure compliance with applicable Federal requirements and performance expectations are being achieved. Monitoring by the non-Federal entity must cover each program, function or activity. See also § 200.332."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Reporting program performance. The Federal awarding agency must use OMB-approved common information collections, as applicable, when providing financial and performance reporting information. As appropriate and in accordance with above mentioned information collections, the Federal awarding agency must require the recipient to relate financial data and accomplishments to performance goals and objectives of the Federal award. Also, in accordance with above mentioned common information collections, and when required by the terms and conditions of the Federal award, recipients must provide cost information to demonstrate cost effective practices ( e.g., through unit cost data). In some instances ( e.g., discretionary research awards), this will be limited to the requirement to submit technical performance reports (to be evaluated in accordance with Federal awarding agency policy). Reporting requirements must be clearly articulated such that, where appropriate, performance during the execution of the Federal award has a standard against which non-Federal entity performance can be measured."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Non-construction performance reports. The Federal awarding agency must use standard, governmentwide OMB-approved data elements for collection of performance information including performance progress reports, Research Performance Progress Reports."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The non-Federal entity must submit performance reports at the interval required by the Federal awarding agency or pass-through entity to best inform improvements in program outcomes and productivity. Intervals must be no less frequent than annually nor more frequent than quarterly except in unusual circumstances, for example where more frequent reporting is necessary for the effective monitoring of the Federal award or could significantly affect program outcomes. Reports submitted annually by the non-Federal entity and/or pass-through entity must be due no later than 90 calendar days after the reporting period. Reports submitted quarterly or semiannually must be due no later than 30 calendar days after the reporting period. Alternatively, the Federal awarding agency or pass-through entity may require annual reports before the anniversary dates of multiple year Federal awards. The final performance report submitted by the non-Federal entity and/or pass-through entity must be due no later than 120 calendar days after the period of performance end date. A subrecipient must submit to the pass-through entity, no later than 90 calendar days after the period of performance end date, all final performance reports as required by the terms and conditions of the Federal award. See also § 200.344. If a justified request is submitted by a non-Federal entity, the Federal agency may extend the due date for any performance report."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "As appropriate in accordance with above mentioned performance reporting, these reports will contain, for each Federal award, brief information on the following unless other data elements are approved by OMB in the agency information collection request:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "A comparison of actual accomplishments to the objectives of the Federal award established for the period. Where the accomplishments of the Federal award can be quantified, a computation of the cost (for example, related to units of accomplishment) may be required if that information will be useful. Where performance trend data and analysis would be informative to the Federal awarding agency program, the Federal awarding agency should include this as a performance reporting requirement."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The reasons why established goals were not met, if appropriate."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Additional pertinent information including, when appropriate, analysis and explanation of cost overruns or high unit costs."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Construction performance reports. For the most part, onsite technical inspections and certified percentage of completion data are relied on heavily by Federal awarding agencies and pass-through entities to monitor progress under Federal awards and subawards for construction. The Federal awarding agency may require additional performance reports only when considered necessary."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Significant developments. Events may occur between the scheduled performance reporting dates that have significant impact upon the supported activity. In such cases, the non-Federal entity must inform the Federal awarding agency or pass-through entity as soon as the following types of conditions become known:"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Problems, delays, or adverse conditions which will materially impair the ability to meet the objective of the Federal award. This disclosure must include a statement of the action taken, or contemplated, and any assistance needed to resolve the situation."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Favorable developments which enable meeting time schedules and objectives sooner or at less cost than anticipated or producing more or different beneficial results than originally planned."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Site visits. The Federal awarding agency may make site visits as warranted by program needs."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Performance report requirement waiver. The Federal awarding agency may waive any performance report required by this part if not needed."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Monitoring and reporting program performance.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.329",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Monitoring by the recipient and subrecipient. The recipient and subrecipient are responsible for the oversight of the Federal award. The recipient and subrecipient must monitor their activities under Federal awards to ensure they are compliant with all requirements and meeting performance expectations. Monitoring by the recipient and subrecipient must cover each program, function, or activity. See also § 200.332."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Reporting program performance. The Federal agency must use OMB-approved common information collections (for example, Research Performance Progress Reports) when requesting performance reporting information. The Federal agency or pass-through entity may not collect performance reports more frequently than quarterly unless a specific condition has been implemented in accordance with § 200.208. To the extent practicable, the Federal agency or pass-through entity should align the due dates of performance reports and financial reports. When reporting program performance, the recipient or subrecipient must relate financial data and project or program accomplishments to the performance goals and objectives of the Federal award. Also, the recipient or subrecipient must provide cost information to demonstrate cost-effective practices (for example, through unit cost data) when required by the terms and conditions of the Federal award. In some instances (for example, discretionary research awards), this may be limited to the requirement to submit technical performance reports. Reporting requirements must clearly indicate a standard against which the recipient's or subrecipient's performance can be measured. Reporting requirements should not solicit information from the recipient or subrecipient that is not necessary for the effective monitoring or evaluation of the Federal award. Federal agencies should consult monitoring framework documents such as the agency's Evaluation Plan to make that determination. As noted in OMB Circular A-11, Part 6, Section 280, measures of customer experience are of co-equal importance as traditional measures of financial and operational performance."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Submitting performance reports. (1) The recipient or subrecipient must submit performance reports as required by the Federal award. Intervals must be no less frequent than annually nor more frequent than quarterly except if specific conditions are applied (See § 200.208). Reports submitted annually by the recipient or subrecipient must be due no later than 90 calendar days after the reporting period. Reports submitted quarterly or semiannually must be due no later than 30 calendar days after the reporting period. Alternatively, the Federal agency or pass-through entity may require annual reports before the anniversary dates of multiple-year Federal awards. The final performance report submitted by the recipient must be due no later than 120 calendar days after the period of performance. A subrecipient must submit a final performance report to a pass-through entity no later than 90 calendar days after the conclusion of the period of performance. See also § 200.344. The Federal agency or pass-through entity may extend the due date for any performance report with justification from the recipient or subrecipient."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "As applicable, performance reports should contain information on the following:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "A comparison of accomplishments to the objectives of the Federal award established for the reporting period (for example, comparing costs to units of accomplishment). Where performance trend data and analysis would be informative to the Federal agency program, the Federal agency should include this as a performance reporting requirement."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Explanations on why established goals or objectives were not met; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Additional information, analysis, and explanation of cost overruns or higher-than-expected unit costs."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Construction performance reports. Federal agencies or pass-through entities rely on on-site technical inspections and certified percentage of completion data to monitor progress under Federal awards for construction. Therefore, the Federal agency or pass-through entity may require additional performance reports when necessary to ensure the goals and objectives of Federal awards are met."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Significant developments. When a significant development that could impact the Federal award occurs between performance reporting due dates, the recipient or subrecipient must notify the Federal agency or pass-through entity. Significant developments include events that enable meeting milestones and objectives sooner or at less cost than anticipated or that produce different beneficial results than originally planned. Significant developments also include problems, delays, or adverse conditions which will impact the recipient's or subrecipient's ability to meet milestones or the objectives of the Federal award. When significant developments occur that negatively impact the Federal Award, the recipient or subrecipient must include information on their plan for corrective action and any assistance needed to resolve the situation."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Site visits. The Federal agency or pass-through entity may conduct in-person or virtual site visits as warranted."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Performance report requirement waiver. The Federal agency may waive any performance report that is not necessary to ensure the goals and objectives of the Federal award are being achieved."
+          }
+        ]
+      }
+    }
+  ]
+}

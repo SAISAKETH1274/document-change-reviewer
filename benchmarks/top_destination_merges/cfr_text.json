@@ -1,0 +1,1309 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "FAA fractional ownership operations proposal and final rule",
+      "editions": {
+        "before": {
+          "edition": "2001-07-18",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-07-18/html/01-17503.htm",
+          "source_sha256": "2555e7e1c70dcf9d3c273f90206bed0083510cd2c7919815a2194e7d21fdf5aa"
+        },
+        "after": {
+          "edition": "2003-09-17",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2003-09-17/html/03-23021.htm",
+          "source_sha256": "cdfe6bbbb7b241d443a75d5f05a40478c0c4a59109b8a1503fc8c4d98ca6416e"
+        }
+      }
+    },
+    {
+      "name": "USDA Market Access Program proposal and final rule",
+      "editions": {
+        "before": {
+          "edition": "2009-09-08",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2009-09-08/html/E9-21552.htm",
+          "source_sha256": "1914a4a9e1ffdccbe89010a85f01cb4d3f3499440612291f9e742914eae4e200"
+        },
+        "after": {
+          "edition": "2012-05-17",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2012-05-17/html/2012-11601.htm",
+          "source_sha256": "ce817df5aac276ad8971c9608355fd8b34fd069dbe305529a4069155c6d4bf61"
+        }
+      }
+    },
+    {
+      "name": "CEQ environmental review regulations, annual CFR editions",
+      "editions": {
+        "before": {
+          "edition": 2019,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+          "source_sha256": "01f7402471e7c3a96b06241c4b3bb6d41dd175b6c62a44b16c6d6d9746fb027a"
+        },
+        "after": {
+          "edition": 2021,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+          "source_sha256": "9f56b1c589b0337c7c35a6fe8b69688e7da22ec4265f9b02a0e6c497d17ebc91"
+        }
+      }
+    },
+    {
+      "name": "NRC medical-use proposal and final rule",
+      "editions": {
+        "before": {
+          "edition": "1998-08-13",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+          "source_sha256": "b4eb79a9092f745c733b7bab37e428861c74067b5ee7353d81cb8e5549e0755b"
+        },
+        "after": {
+          "edition": "2002-04-24",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+          "source_sha256": "955ad9382a6f08e5c341d56ff24c8e488be2d1a2a9836141974e8b7b4cbd88f0"
+        }
+      }
+    },
+    {
+      "name": "Farm Credit Administration liquidity reserve proposal and final rule",
+      "editions": {
+        "before": {
+          "edition": "2011-12-27",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2011-12-27/html/2011-32698.htm",
+          "source_sha256": "c395c8d53a27968f35095d590aaf5afe1a1802115415ed8bd748d913c916895e"
+        },
+        "after": {
+          "edition": "2013-04-18",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2013-04-18/html/2013-09166.htm",
+          "source_sha256": "83d3e346f27effdd240c0db42b8071cc7d031ca6ea54d6418fa75a75e0f973b5"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "91.1003",
+      "before": {
+        "heading": "Sec. 91.1003 Management contract between owner and program manager.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2001-07-18/html/01-17503.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "",
+            "text": "Each owner shall have a contract with the program manager that--",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(a)",
+            "text": "Requires the program manager to ensure that the program conforms to all applicable requirements of this chapter.",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(b)",
+            "text": "Provides the owner the right to inspect, or have a designee of the owner inspect, the records of the program manager pertaining to the operational safety of the program, including all program log books and maintenance records.",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(c)",
+            "text": "Provides the owner the reasonable right to audit, or have a designee of the owner audit, the operational safety aspects of the program, including all program log books and maintenance records.",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(d)",
+            "text": "Designates the program manager as the owner's agent solely to receive service of notices pertaining to the program that the FAA seeks to provide to owners and authorizes the FAA to send such notices to the program manager solely in its capacity as the agent of the owner for such service.",
+            "source_section": "91.1003"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 91.1003 Management contract between owner and program manager.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2003-09-17/html/03-23021.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "",
+            "text": "Each owner must have a contract with the program manager that--",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(a)",
+            "text": "Requires the program manager to ensure that the program conforms to all applicable requirements of this chapter.",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(b)",
+            "text": "Provides the owner the right to inspect and to audit, or have a designee of the owner inspect and audit, the records of the program manager pertaining to the operational safety of the program and those records required to show compliance with the management specifications and all applicable regulations. These records include, but are not limited to, the management specifications, authorizations, approvals, manuals, log books, and maintenance records maintained by the program manager.",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(c)",
+            "text": "Designates the program manager as the owner's agent to receive service of notices pertaining to the program that the FAA seeks to provide to owners and authorizes the FAA to send such notices to the program manager in its capacity as the agent of the owner for such service.",
+            "source_section": "91.1003"
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(d)",
+            "text": "Acknowledges the FAA's right to contact the owner directly if the Administrator determines that direct contact is necessary.",
+            "source_section": "91.1003"
+          }
+        ]
+      }
+    },
+    {
+      "section": "91.1005",
+      "before": {
+        "heading": "Sec. 91.1005 Owner's use of program aircraft.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2001-07-18/html/01-17503.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(a)",
+            "text": "Except as provided in paragraph (b) of this section, no owner may engage in the carriage of persons or property as a common carrier for compensation or hire using program aircraft unless the owner possesses an appropriate FAA air carrier or operating certificate and appropriate economic authority from the Department of Transportation, and such operations are conducted under part 121 or 135 of this Title, as applicable.",
+            "source_section": "91.1005"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(b)",
+            "text": "Notwithstanding any other requirement of this subpart, an owner may receive compensation as is permitted by Sec. 91.321 or Sec. 91.501 for the owner's operation of a program aircraft.",
+            "source_section": "91.1005"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(c)",
+            "text": "During the term of the multi-year program agreements under which a fractional owner has obtained a minimum fractional ownership interest in a program aircraft, the flight hours used during that term by the owner on program aircraft shall not exceed the total hours associated with the fractional owner's share of ownership.",
+            "source_section": "91.1005"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 91.1005 Prohibitions and limitations.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2003-09-17/html/03-23021.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(a)",
+            "text": "Except as provided in Sec. 91.321 or Sec. 91.501, no owner may carry persons or property for compensation or hire on a program flight.",
+            "source_section": "91.1005"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(b)",
+            "text": "During the term of the multi-year program agreements under which a fractional owner has obtained a minimum fractional ownership interest in a program aircraft, the flight hours used during that term by the owner on program aircraft must not exceed the total hours associated with the fractional owner's share of ownership.",
+            "source_section": "91.1005"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(c)",
+            "text": "No person may sell or lease an aircraft interest in a fractional ownership program that is smaller than that prescribed in the definition of ``minimum fractional ownership interest'' in Sec. 91.1001(b)(10) unless flights associated with that interest are operated under part 121 or 135 of this chapter and are conducted by an air carrier or commercial operator certificated under part 119 of this chapter.",
+            "source_section": "91.1005"
+          }
+        ]
+      }
+    },
+    {
+      "section": "1485.13",
+      "before": {
+        "heading": "Strategic plan within the Market Access Program application",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2009-09-08/html/E9-21552.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Proposed program's strategic plan.",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(i)",
+            "text": "All applications shall include a strategic plan that contains:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(A)",
+            "text": "A description of overall long term strategic goals to be advanced by the proposed activities for the ensuing 3-5 years;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(B)",
+            "text": "An explanation of the organization's strategic planning process and identification of priority target markets, including a summary of proposed budgets by country and commodity aggregate code;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(C)",
+            "text": "A description of the world market situation for the exported U.S. agricultural commodity(s);",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(D)",
+            "text": "A description of competition from other exporters;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 7,
+            "heading": "",
+            "marker": "(E)",
+            "text": "A statement of goals and the applicant's plans for monitoring and evaluating performance towards achieving these goals;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 8,
+            "heading": "",
+            "marker": "(F)",
+            "text": "For each country, 5 years or as many years as are available of:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 9,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Historical U.S. export data;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 10,
+            "heading": "",
+            "marker": "(2)",
+            "text": "U.S. market share; and",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 11,
+            "heading": "",
+            "marker": "(3)",
+            "text": "MAP funds received by the applicant;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 12,
+            "heading": "",
+            "marker": "(G)",
+            "text": "For each target country, 3 years of projected U.S. export data and U.S. market share;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 13,
+            "heading": "",
+            "marker": "(H)",
+            "text": "Country strategy, including market constraint(s) impeding U.S. exports (e.g., trade barriers) or opportunities present and the strategy proposed to overcome constraints or take advantage of the opportunities, previous activities in the country, and the projected impact of the proposed program on U.S. exports;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 14,
+            "heading": "",
+            "marker": "(I)",
+            "text": "A justification for any proposed overseas office, including a staffing plan listing job titles, position descriptions, salary ranges, any request for approval of supergrade salaries, and an itemized administrative budget;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 15,
+            "heading": "",
+            "marker": "(J)",
+            "text": "A description of any demonstration projects, if applicable;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 16,
+            "heading": "",
+            "marker": "(K)",
+            "text": "Data summarizing the applicant's historical and projected exports, market share, and MAP budgets of the promoted U.S. agricultural commodity(s);",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 17,
+            "heading": "",
+            "marker": "(L)",
+            "text": "A written presentation of all proposed activities including:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 18,
+            "heading": "",
+            "marker": "(1)",
+            "text": "A short description of the relevant market constraint or opportunity;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 19,
+            "heading": "",
+            "marker": "(2)",
+            "text": "A budget for each proposed activity, identifying the source of funds; and",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 20,
+            "heading": "",
+            "marker": "(M)",
+            "text": "An evaluation plan setting forth specific goals and benchmarks set at regular intervals to be used to identify results against identified constraints and opportunities and to measure progress made in the target market. Evaluation of a proposed MAP program's effectiveness will depend on a clear statement by the applicant of goals, method of achievement, and expected results of programming at regular intervals. The overall goal of the MAP and of individual participants' programming is to achieve or maintain sales that would not have occurred in the absence of MAP funding. A MAP participant may modify and resubmit this plan for re-approval at any time during the program year.",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 21,
+            "heading": "",
+            "marker": "(ii)",
+            "text": "Applications for brand promotion assistance shall also include in their strategic plans:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 22,
+            "heading": "",
+            "marker": "(A)",
+            "text": "A description of how the brand promotion program will be publicized to U.S. industry; and",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 23,
+            "heading": "",
+            "marker": "(B)",
+            "text": "The criteria that will be used to allocate funds to U.S. for- profit entities.",
+            "source_section": "1485.13"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Strategic plan within the Market Access Program application",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2012-05-17/html/2012-11601.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Proposed program's strategic plan.",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(i)",
+            "text": "All applications shall include a strategic plan that contains:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(A)",
+            "text": "A description of overall long term strategic goals to be advanced by the proposed activities for the ensuing 3-5 years;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(B)",
+            "text": "An explanation of the organization's strategic planning process and identification of priority target markets, including a summary of proposed budgets by country and commodity aggregate code;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(C)",
+            "text": "A description of the world market situation for the exported U.S. agricultural commodity(s);",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(D)",
+            "text": "A description of competition from other exporters;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 7,
+            "heading": "",
+            "marker": "(E)",
+            "text": "An evaluation plan describing the applicant's goals and the applicant's plans for monitoring and evaluating performance towards achieving these goals. This evaluation plan should set forth specific goals and benchmarks set at regular intervals to be used to identify results against identified constraints and opportunities and to measure progress made in the target market. Evaluation of a proposed MAP program's effectiveness will depend on a clear statement by the applicant of goals, method of achievement, and expected results of programming at regular intervals. The overall goal of the MAP and of individual Participants' programming is to achieve or maintain sales that would not have occurred in the absence of MAP funding. A MAP Participant may modify and resubmit this plan for re-approval at any time during the program year.",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 8,
+            "heading": "",
+            "marker": "(F)",
+            "text": "For each target country, 5 years or as many years as are available of:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 9,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Historical U.S. export data;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 10,
+            "heading": "",
+            "marker": "(2)",
+            "text": "U.S. market share; and",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 11,
+            "heading": "",
+            "marker": "(3)",
+            "text": "MAP funds received by the applicant;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 12,
+            "heading": "",
+            "marker": "(G)",
+            "text": "For each target country, 3 years of projected U.S. export data and U.S. market share;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 13,
+            "heading": "",
+            "marker": "(H)",
+            "text": "Country strategy, including market constraint(s) impeding U.S. exports (e.g., trade barriers) or opportunities present and the strategy proposed to overcome constraints or take advantage of the opportunities, previous activities in the country, and the projected impact of the proposed program on U.S. exports;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 14,
+            "heading": "",
+            "marker": "(I)",
+            "text": "A justification for any proposed overseas office, including a staffing plan listing job titles, position descriptions, salary ranges, any request for approval of supergrade salaries, and an itemized administrative budget;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 15,
+            "heading": "",
+            "marker": "(J)",
+            "text": "A description of any demonstration projects, if applicable;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 16,
+            "heading": "",
+            "marker": "(K)",
+            "text": "Data summarizing the applicant's historical and projected exports, market share, and MAP budgets of the promoted U.S. agricultural commodity(s);",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 17,
+            "heading": "",
+            "marker": "(L)",
+            "text": "A written presentation of all proposed activities including:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 18,
+            "heading": "",
+            "marker": "(1)",
+            "text": "A short description of the relevant market constraint or opportunity;",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 19,
+            "heading": "",
+            "marker": "(2)",
+            "text": "A budget for each proposed activity, identifying the source of funds.",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 20,
+            "heading": "",
+            "marker": "(ii)",
+            "text": "Applications for brand promotion assistance shall also include in their strategic plans:",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 21,
+            "heading": "",
+            "marker": "(A)",
+            "text": "A description of how the brand promotion program will be publicized to U.S. industry; and",
+            "source_section": "1485.13"
+          },
+          {
+            "id": 22,
+            "heading": "",
+            "marker": "(B)",
+            "text": "The criteria that will be used to allocate funds to U.S. for- profit entities and U.S. agricultural cooperatives.",
+            "source_section": "1485.13"
+          }
+        ]
+      }
+    },
+    {
+      "section": "1506.1",
+      "before": {
+        "heading": "Limitations on actions during NEPA process.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Until an agency issues a record of decision as provided in § 1505.2 (except as provided in paragraph (c) of this section), no action concerning the proposal shall be taken which would:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Have an adverse environmental impact; or"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Limit the choice of reasonable alternatives."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "If any agency is considering an application from a non-Federal entity, and is aware that the applicant is about to take an action within the agency's jurisdiction that would meet either of the criteria in paragraph (a) of this section, then the agency shall promptly notify the applicant that the agency will take appropriate action to insure that the objectives and procedures of NEPA are achieved."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "While work on a required program environmental impact statement is in progress and the action is not covered by an existing program statement, agencies shall not undertake in the interim any major Federal action covered by the program which may significantly affect the quality of the human environment unless such action:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Is justified independently of the program;"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Is itself accompanied by an adequate environmental impact statement; and"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Will not prejudice the ultimate decision on the program. Interim action prejudices the ultimate decision on the program when it tends to determine subsequent development or limit alternatives."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "This section does not preclude development by applicants of plans or designs or performance of other work necessary to support an application for Federal, State or local permits or assistance. Nothing in this section shall preclude Rural Electrification Administration approval of minimal expenditures not affecting the environment (e.g. long leadtime equipment and purchase options) made by non-governmental entities seeking loan guarantees from the Administration."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Limitations on actions during NEPA process.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Except as provided in paragraphs (b) and (c) of this section, until an agency issues a finding of no significant impact, as provided in § 1501.6 of this chapter, or record of decision, as provided in § 1505.2 of this chapter, no action concerning the proposal may be taken that would:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Have an adverse environmental impact; or"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Limit the choice of reasonable alternatives."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "If any agency is considering an application from a non-Federal entity and is aware that the applicant is about to take an action within the agency's jurisdiction that would meet either of the criteria in paragraph (a) of this section, then the agency shall promptly notify the applicant that the agency will take appropriate action to ensure that the objectives and procedures of NEPA are achieved. This section does not preclude development by applicants of plans or designs or performance of other activities necessary to support an application for Federal, State, Tribal, or local permits or assistance. An agency considering a proposed action for Federal funding may authorize such activities, including, but not limited to, acquisition of interests in land ( e.g., fee simple, rights-of-way, and conservation easements), purchase of long lead-time equipment, and purchase options made by applicants."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "While work on a required programmatic environmental review is in progress and the action is not covered by an existing programmatic review, agencies shall not undertake in the interim any major Federal action covered by the program that may significantly affect the quality of the human environment unless such action:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Is justified independently of the program;"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Is itself accompanied by an adequate environmental review; and"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Will not prejudice the ultimate decision on the program. Interim action prejudices the ultimate decision on the program when it tends to determine subsequent development or limit alternatives."
+          }
+        ]
+      }
+    },
+    {
+      "section": "1506.2",
+      "before": {
+        "heading": "Elimination of duplication with State and local procedures.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Agencies authorized by law to cooperate with State agencies of statewide jurisdiction pursuant to section 102(2)(D) of the Act may do so."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Agencies shall cooperate with State and local agencies to the fullest extent possible to reduce duplication between NEPA and State and local requirements, unless the agencies are specifically barred from doing so by some other law. Except for cases covered by paragraph (a) of this section, such cooperation shall to the fullest extent possible include:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Joint planning processes."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Joint environmental research and studies."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Joint public hearings (except where otherwise provided by statute)."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Joint environmental assessments."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Agencies shall cooperate with State and local agencies to the fullest extent possible to reduce duplication between NEPA and comparable State and local requirements, unless the agencies are specifically barred from doing so by some other law. Except for cases covered by paragraph (a) of this section, such cooperation shall to the fullest extent possible include joint environmental impact statements. In such cases one or more Federal agencies and one or more State or local agencies shall be joint lead agencies. Where State laws or local ordinances have environmental impact statement requirements in addition to but not in conflict with those in NEPA, Federal agencies shall cooperate in fulfilling these requirements as well as those of Federal laws so that one document will comply with all applicable laws."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "To better integrate environmental impact statements into State or local planning processes, statements shall discuss any inconsistency of a proposed action with any approved State or local plan and laws (whether or not federally sanctioned). Where an inconsistency exists, the statement should describe the extent to which the agency would reconcile its proposed action with the plan or law."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Elimination of duplication with State, Tribal, and local procedures.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Federal agencies are authorized to cooperate with State, Tribal, and local agencies that are responsible for preparing environmental documents, including those prepared pursuant to section 102(2)(D) of NEPA."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "To the fullest extent practicable unless specifically prohibited by law, agencies shall cooperate with State, Tribal, and local agencies to reduce duplication between NEPA and State, Tribal, and local requirements, including through use of studies, analysis, and decisions developed by State, Tribal, or local agencies. Except for cases covered by paragraph (a) of this section, such cooperation shall include, to the fullest extent practicable:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Joint planning processes."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Joint environmental research and studies."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Joint public hearings (except where otherwise provided by statute)."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Joint environmental assessments."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "To the fullest extent practicable unless specifically prohibited by law, agencies shall cooperate with State, Tribal, and local agencies to reduce duplication between NEPA and comparable State, Tribal, and local requirements. Such cooperation shall include, to the fullest extent practicable, joint environmental impact statements. In such cases, one or more Federal agencies and one or more State, Tribal, or local agencies shall be joint lead agencies. Where State or Tribal laws or local ordinances have environmental impact statement or similar requirements in addition to but not in conflict with those in NEPA, Federal agencies may cooperate in fulfilling these requirements, as well as those of Federal laws, so that one document will comply with all applicable laws."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "To better integrate environmental impact statements into State, Tribal, or local planning processes, environmental impact statements shall discuss any inconsistency of a proposed action with any approved State, Tribal, or local plan or law (whether or not federally sanctioned). Where an inconsistency exists, the statement should describe the extent to which the agency would reconcile its proposed action with the plan or law. While the statement should discuss any inconsistencies, NEPA does not require reconciliation."
+          }
+        ]
+      }
+    },
+    {
+      "section": "35.643",
+      "before": {
+        "heading": "Proposed spot-check requirements for separate remote afterloader types",
+        "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(a)",
+            "text": "A licensee authorized to use high dose-rate or pulsed dose-rate remote afterloaders for medical use shall perform spot-checks on each unit:",
+            "source_section": "35.643"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(1)",
+            "text": "At the beginning of each week of use;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(2)",
+            "text": "At the beginning of each day of use; and",
+            "source_section": "35.643"
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(3)",
+            "text": "After each source installation.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(b)",
+            "text": "The licensee shall have the authorized medical physicist:",
+            "source_section": "35.643"
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Establish written procedures for performing the spot-checks required in paragraph (a) of this section; and",
+            "source_section": "35.643"
+          },
+          {
+            "id": 7,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Review the results of each spot-check required by paragraph (a)(1) of this section within 15 days of the check. The authorized medical physicist need not actually perform the spot-check measurements.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 8,
+            "heading": "",
+            "marker": "(c)",
+            "text": "To satisfy the requirements of paragraphs (a)(1) of this section, spot-checks must, at a minimum--",
+            "source_section": "35.643"
+          },
+          {
+            "id": 9,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Verify source positioning accuracy;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 10,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Determine output with the dosimetry system described in Sec. 35.630(b); and",
+            "source_section": "35.643"
+          },
+          {
+            "id": 11,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Calculate the difference between the measurement made in paragraph (c)(2) of this section and the anticipated output, expressed as a percentage of the anticipated output (i.e., the value obtained at last full calibration mathematically corrected for physical decay).",
+            "source_section": "35.643"
+          },
+          {
+            "id": 12,
+            "heading": "",
+            "marker": "(d)",
+            "text": "To satisfy the requirements of paragraphs (a)(2) and (a)(3) of this section, spot-checks must, at a minimum, assure proper operation of--",
+            "source_section": "35.643"
+          },
+          {
+            "id": 13,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Electrical interlocks at each remote afterloader room entrance;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 14,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Source exposure indicator lights on the remote afterloader unit, on the control console, and in the facility;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 15,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Viewing and intercom systems;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 16,
+            "heading": "",
+            "marker": "(4)",
+            "text": "Emergency response equipment;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 17,
+            "heading": "",
+            "marker": "(5)",
+            "text": "Radiation monitors used to indicate the source position;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 18,
+            "heading": "",
+            "marker": "(6)",
+            "text": "Timer constancy; and",
+            "source_section": "35.643"
+          },
+          {
+            "id": 19,
+            "heading": "",
+            "marker": "(7)",
+            "text": "Clock (date and time) in the unit's computer.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 20,
+            "heading": "",
+            "marker": "(e)",
+            "text": "In addition to the requirements for spot checks in paragraph (d) of this section, a licensee shall ensure overall proper operation of the unit by conducting a simulated cycle of treatment as part of the spot-checks.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 21,
+            "heading": "",
+            "marker": "(f)",
+            "text": "A licensee shall arrange for prompt repair of any system identified in paragraph (c) of this section that is not operating.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 22,
+            "heading": "",
+            "marker": "(g)",
+            "text": "If the results of the checks required in paragraph (d) of this section indicate the malfunction of any system, a licensee shall lock the control console in the off position and not use the unit except as may be necessary to repair, replace, or check the malfunctioning system.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 23,
+            "heading": "",
+            "marker": "(h)",
+            "text": "A licensee shall retain a record of each check required by paragraphs (c) and (d) of this section in accordance with Sec. 35.2643.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 24,
+            "heading": "",
+            "marker": "(a)",
+            "text": "A licensee authorized to use low dose-rate remote afterloaders for medical use shall perform spot-checks on each unit prior to each patient treatment and after each source installation that include proper operation of--",
+            "source_section": "35.644"
+          },
+          {
+            "id": 25,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Electrical interlocks at each remote afterloader room entrance;",
+            "source_section": "35.644"
+          },
+          {
+            "id": 26,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Source exposure indicator lights on the remote afterloader unit, on the control console, and in the facility;",
+            "source_section": "35.644"
+          },
+          {
+            "id": 27,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Emergency response equipment;",
+            "source_section": "35.644"
+          },
+          {
+            "id": 28,
+            "heading": "",
+            "marker": "(4)",
+            "text": "Radiation monitors used to indicate the source position;",
+            "source_section": "35.644"
+          },
+          {
+            "id": 29,
+            "heading": "",
+            "marker": "(5)",
+            "text": "Timer constancy; and",
+            "source_section": "35.644"
+          },
+          {
+            "id": 30,
+            "heading": "",
+            "marker": "(6)",
+            "text": "Clock (date and time) in the unit's computer.",
+            "source_section": "35.644"
+          },
+          {
+            "id": 31,
+            "heading": "",
+            "marker": "(b)",
+            "text": "In addition to the requirements for spot checks in paragraph (a) of this section, a licensee shall ensure overall proper operation of the unit by conducting a simulated cycle of treatment as part of the spot-checks.",
+            "source_section": "35.644"
+          },
+          {
+            "id": 32,
+            "heading": "",
+            "marker": "(c)",
+            "text": "The licensee shall have the authorized medical physicist--",
+            "source_section": "35.644"
+          },
+          {
+            "id": 33,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Establish written procedures for performing the spot-checks required in paragraph (a) of this section; and",
+            "source_section": "35.644"
+          },
+          {
+            "id": 34,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Review the results of each spot-check required by paragraph (a) of this section within 15 days of the check. The authorized medical physicist need not actually perform the spot-check measurements.",
+            "source_section": "35.644"
+          },
+          {
+            "id": 35,
+            "heading": "",
+            "marker": "(d)",
+            "text": "If the results of the checks required in paragraph (a) of this section indicate the malfunction of any system, a licensee shall lock the control console in the off position and not use the unit except as may be necessary to repair, replace, or check the malfunctioning system.",
+            "source_section": "35.644"
+          },
+          {
+            "id": 36,
+            "heading": "",
+            "marker": "(e)",
+            "text": "A licensee shall retain a record of each check required by paragraph (a) of this section in accordance with Sec. 35.2643.",
+            "source_section": "35.644"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 35.643 Periodic spot-checks for remote afterloader units.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(a)",
+            "text": "A licensee authorized to use a remote afterloader unit for medical use shall perform spot-checks of each remote afterloader facility and on each unit--",
+            "source_section": "35.643"
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Before the first use of a high dose-rate, medium dose-rate, or pulsed dose-rate remote afterloader unit on a given day;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Before each patient treatment with a low dose-rate remote afterloader unit; and",
+            "source_section": "35.643"
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(3)",
+            "text": "After each source installation.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(b)",
+            "text": "A licensee shall perform the measurements required by paragraph (a) of this section in accordance with written procedures established by the authorized medical physicist. That individual need not actually perform the spot check measurements.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(c)",
+            "text": "A licensee shall have the authorized medical physicist review the results of each spot-check within 15 days. The authorized medical physicist shall notify the licensee as soon as possible in writing of the results of each spot-check.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 7,
+            "heading": "",
+            "marker": "(d)",
+            "text": "To satisfy the requirements of paragraph (a) of this section, spot-checks must, at a minimum, assure proper operation of--",
+            "source_section": "35.643"
+          },
+          {
+            "id": 8,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Electrical interlocks at each remote afterloader unit room entrance;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 9,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Source exposure indicator lights on the remote afterloader unit, on the control console, and in the facility;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 10,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Viewing and intercom systems in each high dose-rate, medium dose-rate, and pulsed dose-rate remote afterloader facility;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 11,
+            "heading": "",
+            "marker": "(4)",
+            "text": "Emergency response equipment;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 12,
+            "heading": "",
+            "marker": "(5)",
+            "text": "Radiation monitors used to indicate the source position;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 13,
+            "heading": "",
+            "marker": "(6)",
+            "text": "Timer accuracy;",
+            "source_section": "35.643"
+          },
+          {
+            "id": 14,
+            "heading": "",
+            "marker": "(7)",
+            "text": "Clock (date and time) in the unit's computer; and",
+            "source_section": "35.643"
+          },
+          {
+            "id": 15,
+            "heading": "",
+            "marker": "(8)",
+            "text": "Decayed source(s) activity in the unit's computer.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 16,
+            "heading": "",
+            "marker": "(e)",
+            "text": "If the results of the checks required in paragraph (d) of this section indicate the malfunction of any system, a licensee shall lock the control console in the off position and not use the unit except as may be necessary to repair, replace, or check the malfunctioning system.",
+            "source_section": "35.643"
+          },
+          {
+            "id": 17,
+            "heading": "",
+            "marker": "(f)",
+            "text": "A licensee shall retain a record of each check required by paragraph (d) of this section and a copy of the procedures required by paragraph (b) of this section in accordance with Sec. 35.2643.",
+            "source_section": "35.643"
+          }
+        ]
+      }
+    },
+    {
+      "section": "615.5134",
+      "before": {
+        "heading": "Liquidity reserve and supporting definitions",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2011-12-27/html/2011-32698.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(b)",
+            "text": "Liquidity reserve requirement. Each Farm Credit bank must maintain a liquidity reserve, in accordance with paragraph (e) of this section, sufficient to fund at least 90 days of the principal portion of maturing obligations and other borrowings of the bank at all times. Each Farm Credit bank must also maintain a supplemental liquidity buffer in accordance with paragraph (f) of this section. Each Farm Credit bank must discount the liquid assets in its liquidity reserve and its supplemental liquidity buffer in accordance with paragraph (g) of this section. The liquidity reserve must be comprised only of cash, including cash due from traded but not yet settled debt, and qualified eligible investments under Sec. 615.5140 of this part that are unencumbered and marketable under paragraphs (c) and (d) of this section, respectively."
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(c)",
+            "text": "Unencumbered. All investments that a Farm Credit bank holds in its liquidity reserve in accordance with this section must be unencumbered. For the purpose of this section, an investment is unencumbered if it is free of lien, and it is not explicitly or implicitly pledged to secure, collateralize, or enhance the credit of any transaction. Additionally, an unencumbered investment held in the liquidity reserve cannot be used as a hedge against interest rate risk if liquidation of that particular investment would expose the bank to a material risk of loss."
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(d)",
+            "text": "Marketable. All investments that a Farm Credit bank holds in its liquidity reserve in accordance with this section must be marketable. For the purposes of this section, an investment is marketable if it: (1) Can be easily and immediately converted into cash with little or no loss in value; (2) Exhibits low credit and market risks; (3) Has ease and certainty of valuation; and (4) Except for money market instruments, is listed on a developed and recognized exchange market, and can be sold or converted to cash through repurchase agreements in active and sizable markets."
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(e)",
+            "text": "Composition of liquidity reserve. Each Farm Credit bank must continuously hold cash and the investments in the table below to meet the 90-day minimum liquidity reserve requirement in paragraph (b) of this section. A Farm Credit bank must apply the discounts in paragraph (g) of this section to all cash and investments in its liquidity reserve: Level 1 Instruments: • Cash; Each Farm Credit bank must • Treasury securities; sequentially apply Level 1 • Other marketable instruments to fund obligations obligations that are that mature starting on day 1 explicitly backed by the full through day 30. faith and credit of the United States; Cash and instruments with a final • Mortgage-backed remaining maturity of 3 years or securities issued by the less must comprise at least 15 Government National Mortgage days of the liquidity reserve at Association; Level 1. • Government-sponsored Agency senior debt securities that mature within 60 days, excluding senior debt securities of the Farm Credit System; and • Diversified investment Funds that are comprised exclusively of Level 1 instruments. Level 2 Instruments: • Additional amounts of Level 1 instruments; Each Farm Credit bank must • Government-sponsored sequentially apply Level 2 Agency senior debt securities instruments to fund obligations with maturities that exceed 60 that mature starting on day 31 days, excluding senior debt through day 90. securities of the Farm Credit System; • Government-sponsored Agency mortgage-backed securities; • Money market instruments maturing within 90 days; and • Diversified Investment Funds that are comprised exclusively of Levels 1 and 2 instruments."
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(f)",
+            "text": "Supplemental liquidity buffer. Each Farm Credit bank must hold supplemental liquid assets in excess of the 90-day minimum liquidity reserve. The supplemental liquidity buffer must be comprised of cash and qualified eligible investments listed in Sec. 615.5140 of this part. A Farm Credit bank must be able to liquidate any qualified eligible investment in its supplemental liquidity buffer within the liquidity policy timeframe established in the bank's liquidity policy at no less than 80 percent of its book value. A Farm Credit bank must remove from its supplemental liquidity buffer any investment that has, at any time, a market value that is less than 80 percent of its book value. The amount of supplemental liquidity that each Farm Credit bank holds, at minimum, must meet the requirements of its board's liquidity policy, provide excess liquidity beyond the days covered by the liquidity reserve, and satisfy the applicable portions of the bank's CFP in accordance with paragraph (h) of this section."
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(g)",
+            "text": "Discounts. Each Farm Credit bank must discount the liquid assets in its liquidity reserve under paragraph (d) of this section and in its supplemental liquidity buffer under paragraph (e) of this section as follows: (1) Multiply cash and overnight investments by 100 percent. (2) Multiply Treasury securities by 97 percent of the market value. (3) Multiply all other Level 1 instruments by 95 percent of their market value, even if the bank holds them in Level 2 to fund obligations maturing starting on day 31 through day 90. (4) Multiply all Level 2 instruments by 93 percent of the market value. (5) Multiply all other qualified investments held for meeting the bank's liquidity policy and contingency plans by 85 percent of market value unless they merit Level 1 or Level 2 instrument discounts."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Liquidity reserve and supporting definitions",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2013-04-18/html/2013-09166.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(b)",
+            "text": "Liquidity reserve requirement. Each Farm Credit bank must maintain at all times a liquidity reserve sufficient to fund at least 90 days of the principal portion of maturing obligations and other borrowings of the bank. At a minimum, each Farm Credit Bank must hold instruments in its liquidity reserve listed and discounted in the Table below that are sufficient to cover: (1) Days 1 through 15 only with Level 1 instruments; (2) Days 16 through 30 only with Level 1 and Level 2 instruments; and (3) Days 31 through 90 with Level 1, Level 2, and Level 3 instruments. Discount (multiply Liquidity level Instruments by) Level 1.................. • Cash, including 100 percent. cash due from traded but not yet settled debt. • Overnight money 100 percent. market investments. • Obligations of 97 percent. the United States with a final remaining maturity of 3 years or less. • Government- 95 percent. sponsored agency senior debt securities that mature within 60 days, excluding securities issued by the Farm Credit System. • Diversified 95 percent investment funds comprised exclusively of Level 1 instruments. Level 2.................. • Additional Discount for each Level 1 investments. Level 1 investment applies. • Obligations of 97 percent. the United States with a final remaining maturity of more than 3 years. • Mortgage-backed 95 percent. securities that are explicitly backed by the full faith and credit of the United States as to the timely repayment of principal and interest. • Diversified 95 percent. investment funds comprised exclusively of Levels 1 and 2 instruments. Level 3.................. • Additional Discount for each Level 1 or Level 2 Level 1 or Level 2 investments. investment applies. • Government- 93 percent for all sponsored agency senior instruments in debt securities with Level 3. maturities exceeding 60 days, excluding senior debt securities of the Farm Credit System. • Government- sponsored agency mortgage-backed securities that the timely repayment of principal and interest are not explicitly backed by the full faith and credit of the United States. • Money market instruments maturing within 90 days. • Diversified investment funds comprised exclusively of levels 1, 2, and 3 instruments."
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(c)",
+            "text": "Unencumbered. All investments that a Farm Credit bank holds in its liquidity reserve and supplemental liquidity buffer in accordance with this section must be unencumbered. For the purpose of this section, an investment is unencumbered if it is free of lien, and it is not explicitly or implicitly pledged to secure, collateralize, or enhance the credit of any transaction. Additionally, an unencumbered investment held in the liquidity reserve cannot be used as a hedge against interest rate risk if liquidation of that particular investment would expose the bank to a material risk of loss."
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(d)",
+            "text": "Marketable. All investments that a Farm Credit bank holds in its liquidity reserve in accordance with this section must be readily marketable. For the purposes of this section, an investment is marketable if it: (1) Can be easily and quickly converted into cash with little or no loss in value; (2) Exhibits low credit and market risks; (3) Has ease and certainty of valuation; and (4) Except for money market instruments, can be easily bought and sold in active and sizeable markets without significantly affecting prices."
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(e)",
+            "text": "Supplemental liquidity buffer. Each Farm Credit bank must hold supplemental liquid assets in excess of the 90-day minimum liquidity reserve. The supplemental liquidity buffer must be comprised of cash and qualified eligible investments authorized by Sec. 615.5140 of this part. A Farm Credit bank must be able to liquidate any qualified eligible investment in its supplemental liquidity buffer within the liquidity policy timeframe established in the bank's liquidity policy at no less than 80 percent of its book value. A Farm Credit bank must remove from its supplemental liquidity buffer any investment that has, at any time, a market value that is less than 80 percent of its book value. Each investment in the supplemental liquidity buffer that has a market value of at least 80 percent of its book value, but does not qualify for Levels 1, 2, or 3 of the liquidity reserve, must be discounted to (multiplied by) 90 percent of its book value. The amount of supplemental liquidity that each Farm Credit bank holds, at minimum, must meet the requirements of its board's liquidity policy, provide excess liquidity beyond the days covered by the liquidity reserve, and satisfy the applicable portions of the bank's CFP in accordance with paragraph (f)."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "annotation": "One source-only label pass using official edits and preambles, frozen before inference. Each source and target passage has one disjoint label.",
+  "cases": {
+    "91.1003": {
+      "matches": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "removed": [],
+      "added": [
+        5
+      ],
+      "rewritten": [],
+      "notes": "The FAA expressly combined the rights to inspect and audit in final paragraph (b). Direct contact by the Administrator is new."
+    },
+    "91.1005": {
+      "matches": [
+        [
+          [
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "removed": [],
+      "added": [
+        3
+      ],
+      "rewritten": [],
+      "notes": "The final carriage restriction combines the restriction and the exceptions into a single paragraph. The small-interest restriction is new."
+    },
+    "1485.13": {
+      "matches": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          [
+            7,
+            20
+          ],
+          7
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          23,
+          22
+        ]
+      ],
+      "removed": [],
+      "added": [],
+      "rewritten": [],
+      "notes": "The final preamble specifically documents moving proposed subparagraph (M) into proposed subparagraph (E), retaining both the goals and monitoring requirement and evaluation-plan details. Only the strategic-plan subsection is compared."
+    },
+    "1506.1": {
+      "matches": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          [
+            4,
+            9
+          ],
+          4
+        ]
+      ],
+      "removed": [],
+      "added": [],
+      "rewritten": [],
+      "notes": "The CEQ preamble identifies consolidation of old paragraphs (b) and (d), including the described applicant work exception and the notice duty."
+    },
+    "1506.2": {
+      "matches": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "removed": [],
+      "added": [],
+      "rewritten": [],
+      "notes": "Structural control. The new language expands agency cooperation but retains the separate clauses."
+    },
+    "35.643": {
+      "matches": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          [
+            6,
+            33
+          ],
+          5
+        ],
+        [
+          [
+            7,
+            34
+          ],
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          [
+            13,
+            25
+          ],
+          8
+        ],
+        [
+          [
+            14,
+            26
+          ],
+          9
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          [
+            16,
+            27
+          ],
+          11
+        ],
+        [
+          [
+            17,
+            28
+          ],
+          12
+        ],
+        [
+          [
+            18,
+            29
+          ],
+          13
+        ],
+        [
+          [
+            19,
+            30
+          ],
+          14
+        ],
+        [
+          [
+            22,
+            35
+          ],
+          16
+        ],
+        [
+          [
+            23,
+            36
+          ],
+          17
+        ]
+      ],
+      "removed": [
+        2,
+        5,
+        8,
+        9,
+        10,
+        11,
+        20,
+        21,
+        31,
+        32
+      ],
+      "added": [
+        15
+      ],
+      "rewritten": [],
+      "notes": "The NRC preamble documents merging requirements for two kinds of afterloaders. Each retained spot check maps to its specific counterpart across both proposed sections. Where an old paragraph includes more than one requirement, the primary operative counterpart is used to keep the annotation disjoint."
+    },
+    "615.5134": {
+      "matches": [
+        [
+          [
+            1,
+            4,
+            6
+          ],
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "removed": [],
+      "added": [],
+      "rewritten": [],
+      "notes": "The FCA preamble explicitly identifies old (b), (e), and (g) as the three contributors to final (b). The benchmark uses complete top-level paragraphs for this targeted reserve scope. Primary alignment of proposed (g) is to the final reserve, even though supplemental discounts also appear in final (e)."
+    }
+  }
+}

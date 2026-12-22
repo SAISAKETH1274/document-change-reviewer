@@ -1,0 +1,5978 @@
+{
+  "dataset": {
+    "sources": [
+      {
+        "name": "Annual CFR Title 42, volume 4",
+        "editions": {
+          "before": {
+            "edition": 2023,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+            "source_sha256": "d77ed9c74909e769c7bfe1dc1e9bd28ac3c09ed025415a85ab795091d6e4d1fa"
+          },
+          "after": {
+            "edition": 2024,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+            "source_sha256": "aeff76198371f60470dceef686ecabe1995f8e217634fb631347a19232e61c95"
+          }
+        }
+      },
+      {
+        "name": "Annual CFR Title 2, volume 1",
+        "editions": {
+          "before": {
+            "edition": 2024,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+            "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+          },
+          "after": {
+            "edition": 2025,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+            "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+          }
+        }
+      },
+      {
+        "name": "NRC Medical Use of Byproduct Material proposal and final rule",
+        "editions": {
+          "before": {
+            "edition": "1998-08-13",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+            "source_sha256": "b4eb79a9092f745c733b7bab37e428861c74067b5ee7353d81cb8e5549e0755b"
+          },
+          "after": {
+            "edition": "2002-04-24",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+            "source_sha256": "955ad9382a6f08e5c341d56ff24c8e488be2d1a2a9836141974e8b7b4cbd88f0"
+          }
+        }
+      },
+      {
+        "name": "Annual CFR Title 40, volume 37",
+        "editions": {
+          "before": {
+            "edition": 2019,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+            "source_sha256": "01f7402471e7c3a96b06241c4b3bb6d41dd175b6c62a44b16c6d6d9746fb027a"
+          },
+          "after": {
+            "edition": 2021,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+            "source_sha256": "9f56b1c589b0337c7c35a6fe8b69688e7da22ec4265f9b02a0e6c497d17ebc91"
+          }
+        }
+      }
+    ],
+    "text_sha256": "be217171a1c989a5b6c727ec339b266878bc54711f3b1303a8b92cd0bc0c36f9",
+    "gold_sha256": "e10150c19014457c92462eaa4297f95dec2f25fa18b6bf1a0f8b892ce64d304f",
+    "sections": 8,
+    "old_passages": 121,
+    "new_passages": 145
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "model2vec": "0.13.0",
+    "onnxruntime": "1.32.0"
+  },
+  "checkpoints": {
+    "embedding_sha256": "f65d0f325faadc1e121c319e2faa41170d3fa07d8c89abd48ca5358d9a223de2",
+    "cross_encoder_sha256": "5d3e70fd0c9ff14b9b5169a51e957b7a9c74897afd0a35ce4bd318150c1d4d4a"
+  },
+  "versions": {
+    "clause": {
+      "lexical": {
+        "correct": 111,
+        "false": 9,
+        "missed": 15,
+        "precision": 0.925,
+        "recall": 0.8809523809523809,
+        "f1": 0.9024390243902439,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 92,
+            "false": 0,
+            "missed": 8,
+            "precision": 1.0,
+            "recall": 0.92,
+            "f1": 0.9583333333333334
+          },
+          "split": {
+            "correct": 4,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.8,
+            "recall": 0.5,
+            "f1": 0.6153846153846154
+          },
+          "merge": {
+            "correct": 1,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333
+          },
+          "addition": {
+            "correct": 11,
+            "false": 2,
+            "missed": 0,
+            "precision": 0.8461538461538461,
+            "recall": 1.0,
+            "f1": 0.9166666666666666
+          },
+          "removal": {
+            "correct": 3,
+            "false": 5,
+            "missed": 0,
+            "precision": 0.375,
+            "recall": 1.0,
+            "f1": 0.5454545454545454
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 90,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 35,
+        "passages": 266,
+        "missed_flagged": 12,
+        "median_ms_per_section": 4.79,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 3,
+            "false": [],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 9,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  8
+                ],
+                "after": [
+                  7
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  8
+                ],
+                "after": [
+                  7
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 13,
+            "false": [],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 22,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 6,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  5
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  4
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  4
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 2,
+            "missed": 7,
+            "precision": 0.7142857142857143,
+            "recall": 0.4166666666666667,
+            "f1": 0.5263157894736842,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 1,
+            "missed": 5,
+            "precision": 0.75,
+            "recall": 0.375,
+            "f1": 0.5,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 2,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 1,
+            "false": 0,
+            "missed": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 4,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.8,
+            "recall": 0.5,
+            "f1": 0.6153846153846154,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 1,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      },
+      "lexical_plus_embeddings": {
+        "correct": 111,
+        "false": 10,
+        "missed": 15,
+        "precision": 0.9173553719008265,
+        "recall": 0.8809523809523809,
+        "f1": 0.8987854251012146,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 95,
+            "false": 2,
+            "missed": 5,
+            "precision": 0.979381443298969,
+            "recall": 0.95,
+            "f1": 0.9644670050761421
+          },
+          "split": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143
+          },
+          "merge": {
+            "correct": 0,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "addition": {
+            "correct": 10,
+            "false": 2,
+            "missed": 1,
+            "precision": 0.8333333333333334,
+            "recall": 0.9090909090909091,
+            "f1": 0.8695652173913043
+          },
+          "removal": {
+            "correct": 1,
+            "false": 4,
+            "missed": 2,
+            "precision": 0.2,
+            "recall": 0.3333333333333333,
+            "f1": 0.25
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 147,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 28,
+        "passages": 266,
+        "missed_flagged": 10,
+        "median_ms_per_section": 5.6,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 4,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 10,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 13,
+            "false": [],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 18,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  17
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  19
+                ],
+                "after": []
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  16,
+                  17
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  15
+                ],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  19
+                ],
+                "after": []
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 8,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 2,
+            "missed": 7,
+            "precision": 0.7142857142857143,
+            "recall": 0.4166666666666667,
+            "f1": 0.5263157894736842,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 1,
+            "missed": 5,
+            "precision": 0.75,
+            "recall": 0.375,
+            "f1": 0.5,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 3,
+            "false": 1,
+            "missed": 2,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666665,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 2,
+            "false": 0,
+            "missed": 1,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 0,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      },
+      "hybrid_plus_cross_encoder": {
+        "correct": 115,
+        "false": 12,
+        "missed": 11,
+        "precision": 0.905511811023622,
+        "recall": 0.9126984126984127,
+        "f1": 0.909090909090909,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 98,
+            "false": 3,
+            "missed": 2,
+            "precision": 0.9702970297029703,
+            "recall": 0.98,
+            "f1": 0.9751243781094527
+          },
+          "split": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143
+          },
+          "merge": {
+            "correct": 0,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "addition": {
+            "correct": 10,
+            "false": 2,
+            "missed": 1,
+            "precision": 0.8333333333333334,
+            "recall": 0.9090909090909091,
+            "f1": 0.8695652173913043
+          },
+          "removal": {
+            "correct": 2,
+            "false": 4,
+            "missed": 1,
+            "precision": 0.3333333333333333,
+            "recall": 0.6666666666666666,
+            "f1": 0.4444444444444444
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 147,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 15,
+        "passages": 266,
+        "missed_flagged": 4,
+        "median_ms_per_section": 321.07,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 4,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 12,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 14,
+            "false": [],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  15
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 19,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  16,
+                  17
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  17
+                ],
+                "after": []
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  15
+                ],
+                "after": [
+                  14
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 8,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 3,
+            "missed": 7,
+            "precision": 0.625,
+            "recall": 0.4166666666666667,
+            "f1": 0.5,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 2,
+            "missed": 5,
+            "precision": 0.6,
+            "recall": 0.375,
+            "f1": 0.4615384615384615,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 3,
+            "false": 2,
+            "missed": 2,
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 2,
+            "false": 1,
+            "missed": 1,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 0,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      }
+    },
+    "clause_plus_sentence": {
+      "lexical": {
+        "correct": 111,
+        "false": 9,
+        "missed": 15,
+        "precision": 0.925,
+        "recall": 0.8809523809523809,
+        "f1": 0.9024390243902439,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 92,
+            "false": 0,
+            "missed": 8,
+            "precision": 1.0,
+            "recall": 0.92,
+            "f1": 0.9583333333333334
+          },
+          "split": {
+            "correct": 4,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.8,
+            "recall": 0.5,
+            "f1": 0.6153846153846154
+          },
+          "merge": {
+            "correct": 1,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333
+          },
+          "addition": {
+            "correct": 11,
+            "false": 2,
+            "missed": 0,
+            "precision": 0.8461538461538461,
+            "recall": 1.0,
+            "f1": 0.9166666666666666
+          },
+          "removal": {
+            "correct": 3,
+            "false": 5,
+            "missed": 0,
+            "precision": 0.375,
+            "recall": 1.0,
+            "f1": 0.5454545454545454
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 96,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 35,
+        "passages": 266,
+        "missed_flagged": 12,
+        "median_ms_per_section": 9.35,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 3,
+            "false": [],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 9,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  8
+                ],
+                "after": [
+                  7
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  8
+                ],
+                "after": [
+                  7
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 13,
+            "false": [],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 22,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 6,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  5
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  4
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  4
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 2,
+            "missed": 7,
+            "precision": 0.7142857142857143,
+            "recall": 0.4166666666666667,
+            "f1": 0.5263157894736842,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 1,
+            "missed": 5,
+            "precision": 0.75,
+            "recall": 0.375,
+            "f1": 0.5,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 2,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 1,
+            "false": 0,
+            "missed": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 4,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.8,
+            "recall": 0.5,
+            "f1": 0.6153846153846154,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 1,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      },
+      "lexical_plus_embeddings": {
+        "correct": 111,
+        "false": 10,
+        "missed": 15,
+        "precision": 0.9173553719008265,
+        "recall": 0.8809523809523809,
+        "f1": 0.8987854251012146,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 95,
+            "false": 2,
+            "missed": 5,
+            "precision": 0.979381443298969,
+            "recall": 0.95,
+            "f1": 0.9644670050761421
+          },
+          "split": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143
+          },
+          "merge": {
+            "correct": 0,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "addition": {
+            "correct": 10,
+            "false": 2,
+            "missed": 1,
+            "precision": 0.8333333333333334,
+            "recall": 0.9090909090909091,
+            "f1": 0.8695652173913043
+          },
+          "removal": {
+            "correct": 1,
+            "false": 4,
+            "missed": 2,
+            "precision": 0.2,
+            "recall": 0.3333333333333333,
+            "f1": 0.25
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 153,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 28,
+        "passages": 266,
+        "missed_flagged": 10,
+        "median_ms_per_section": 10.49,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 4,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 10,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 13,
+            "false": [],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 18,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  17
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  19
+                ],
+                "after": []
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  16,
+                  17
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  15
+                ],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  19
+                ],
+                "after": []
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 8,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 2,
+            "missed": 7,
+            "precision": 0.7142857142857143,
+            "recall": 0.4166666666666667,
+            "f1": 0.5263157894736842,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 1,
+            "missed": 5,
+            "precision": 0.75,
+            "recall": 0.375,
+            "f1": 0.5,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 3,
+            "false": 1,
+            "missed": 2,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666665,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 2,
+            "false": 0,
+            "missed": 1,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 0,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      },
+      "hybrid_plus_cross_encoder": {
+        "correct": 115,
+        "false": 12,
+        "missed": 11,
+        "precision": 0.905511811023622,
+        "recall": 0.9126984126984127,
+        "f1": 0.909090909090909,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 98,
+            "false": 3,
+            "missed": 2,
+            "precision": 0.9702970297029703,
+            "recall": 0.98,
+            "f1": 0.9751243781094527
+          },
+          "split": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143
+          },
+          "merge": {
+            "correct": 0,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "addition": {
+            "correct": 10,
+            "false": 2,
+            "missed": 1,
+            "precision": 0.8333333333333334,
+            "recall": 0.9090909090909091,
+            "f1": 0.8695652173913043
+          },
+          "removal": {
+            "correct": 2,
+            "false": 4,
+            "missed": 1,
+            "precision": 0.3333333333333333,
+            "recall": 0.6666666666666666,
+            "f1": 0.4444444444444444
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 153,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 15,
+        "passages": 266,
+        "missed_flagged": 4,
+        "median_ms_per_section": 375.79,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 4,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 12,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 14,
+            "false": [],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  15
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 19,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  16,
+                  17
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  17
+                ],
+                "after": []
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  15
+                ],
+                "after": [
+                  14
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 8,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 3,
+            "missed": 7,
+            "precision": 0.625,
+            "recall": 0.4166666666666667,
+            "f1": 0.5,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 2,
+            "missed": 5,
+            "precision": 0.6,
+            "recall": 0.375,
+            "f1": 0.4615384615384615,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 3,
+            "false": 2,
+            "missed": 2,
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 2,
+            "false": 1,
+            "missed": 1,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 5,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 0,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      }
+    },
+    "clause_plus_sentence_and_phrase": {
+      "lexical": {
+        "correct": 110,
+        "false": 11,
+        "missed": 16,
+        "precision": 0.9090909090909091,
+        "recall": 0.873015873015873,
+        "f1": 0.8906882591093116,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 91,
+            "false": 0,
+            "missed": 9,
+            "precision": 1.0,
+            "recall": 0.91,
+            "f1": 0.9528795811518325
+          },
+          "split": {
+            "correct": 4,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285715
+          },
+          "merge": {
+            "correct": 1,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333
+          },
+          "addition": {
+            "correct": 11,
+            "false": 2,
+            "missed": 0,
+            "precision": 0.8461538461538461,
+            "recall": 1.0,
+            "f1": 0.9166666666666666
+          },
+          "removal": {
+            "correct": 3,
+            "false": 6,
+            "missed": 0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 111,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 33,
+        "passages": 266,
+        "missed_flagged": 11,
+        "median_ms_per_section": 9.39,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 3,
+            "false": [],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 9,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  8
+                ],
+                "after": [
+                  7
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  8
+                ],
+                "after": [
+                  7
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 12,
+            "false": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  23
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  14
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  14
+                ],
+                "after": [
+                  23
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 22,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 6,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  5
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  4
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  4
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 3,
+            "missed": 7,
+            "precision": 0.625,
+            "recall": 0.4166666666666667,
+            "f1": 0.5,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 1,
+            "missed": 5,
+            "precision": 0.75,
+            "recall": 0.375,
+            "f1": 0.5,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 2,
+            "false": 2,
+            "missed": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444445,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 1,
+            "false": 0,
+            "missed": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 4,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285715,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 1,
+            "false": 1,
+            "missed": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      },
+      "lexical_plus_embeddings": {
+        "correct": 111,
+        "false": 13,
+        "missed": 15,
+        "precision": 0.8951612903225806,
+        "recall": 0.8809523809523809,
+        "f1": 0.8880000000000001,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 95,
+            "false": 2,
+            "missed": 5,
+            "precision": 0.979381443298969,
+            "recall": 0.95,
+            "f1": 0.9644670050761421
+          },
+          "split": {
+            "correct": 5,
+            "false": 3,
+            "missed": 3,
+            "precision": 0.625,
+            "recall": 0.625,
+            "f1": 0.625
+          },
+          "merge": {
+            "correct": 0,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "addition": {
+            "correct": 10,
+            "false": 3,
+            "missed": 1,
+            "precision": 0.7692307692307693,
+            "recall": 0.9090909090909091,
+            "f1": 0.8333333333333333
+          },
+          "removal": {
+            "correct": 1,
+            "false": 4,
+            "missed": 2,
+            "precision": 0.2,
+            "recall": 0.3333333333333333,
+            "f1": 0.25
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 168,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 20,
+        "passages": 266,
+        "missed_flagged": 8,
+        "median_ms_per_section": 10.78,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 4,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 10,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  9
+                ],
+                "after": [
+                  8
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  11
+                ]
+              }
+            ],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 13,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  11
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  12,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 18,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  17
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  19
+                ],
+                "after": []
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  16,
+                  17
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  15
+                ],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  19
+                ],
+                "after": []
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 8,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 4,
+            "missed": 7,
+            "precision": 0.5555555555555556,
+            "recall": 0.4166666666666667,
+            "f1": 0.4761904761904762,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 2,
+            "missed": 5,
+            "precision": 0.6,
+            "recall": 0.375,
+            "f1": 0.4615384615384615,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 3,
+            "false": 3,
+            "missed": 2,
+            "precision": 0.5,
+            "recall": 0.6,
+            "f1": 0.5454545454545454,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 2,
+            "false": 1,
+            "missed": 1,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 5,
+            "false": 3,
+            "missed": 3,
+            "precision": 0.625,
+            "recall": 0.625,
+            "f1": 0.625,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 0,
+            "false": 1,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      },
+      "hybrid_plus_cross_encoder": {
+        "correct": 114,
+        "false": 15,
+        "missed": 12,
+        "precision": 0.8837209302325582,
+        "recall": 0.9047619047619048,
+        "f1": 0.8941176470588236,
+        "by_relation": {
+          "one_to_one": {
+            "correct": 97,
+            "false": 3,
+            "missed": 3,
+            "precision": 0.97,
+            "recall": 0.97,
+            "f1": 0.97
+          },
+          "split": {
+            "correct": 5,
+            "false": 3,
+            "missed": 3,
+            "precision": 0.625,
+            "recall": 0.625,
+            "f1": 0.625
+          },
+          "merge": {
+            "correct": 0,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "addition": {
+            "correct": 10,
+            "false": 3,
+            "missed": 1,
+            "precision": 0.7692307692307693,
+            "recall": 0.9090909090909091,
+            "f1": 0.8333333333333333
+          },
+          "removal": {
+            "correct": 2,
+            "false": 4,
+            "missed": 1,
+            "precision": 0.3333333333333333,
+            "recall": 0.6666666666666666,
+            "f1": 0.4444444444444444
+          }
+        },
+        "candidate_recall": 0.9642857142857143,
+        "candidate_hits": 108,
+        "candidate_total": 112,
+        "candidate_count": 168,
+        "structural_candidates": {
+          "split_total": 8,
+          "split_hits": 7,
+          "merge_total": 4,
+          "merge_hits": 1
+        },
+        "rewrite_hits": 0,
+        "rewrite_total": 0,
+        "deferred_passages": 9,
+        "passages": 266,
+        "missed_flagged": 3,
+        "median_ms_per_section": 450.59,
+        "section_results": [
+          {
+            "section": "431.201",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 11,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "438.354",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 24,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "linear assignment"
+          },
+          {
+            "section": "457.1230",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 4,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "457.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2023-title42-vol4/html/CFR-2023-title42-vol4.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/html/CFR-2024-title42-vol4.htm"
+            },
+            "correct": 23,
+            "false": [],
+            "missed": [],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  19
+                ],
+                "after": [
+                  21,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.340",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 12,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  3
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  6
+                ],
+                "after": []
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  3,
+                  6
+                ],
+                "after": [
+                  5
+                ]
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  7
+                ],
+                "after": [
+                  6
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "200.512",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/html/CFR-2024-title2-vol1.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/html/CFR-2025-title2-vol1.htm"
+            },
+            "correct": 13,
+            "false": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  11
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  12,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  4
+                ],
+                "after": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "kind": "split",
+                "before": [
+                  6
+                ],
+                "after": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "35.3047",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+              "after": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm"
+            },
+            "correct": 19,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  11
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  16,
+                  17
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "addition",
+                "before": [],
+                "after": [
+                  14
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  11,
+                  12
+                ],
+                "after": [
+                  13
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  17
+                ],
+                "after": []
+              }
+            ],
+            "deferred": [
+              {
+                "kind": "one_to_one",
+                "before": [
+                  15
+                ],
+                "after": [
+                  14
+                ]
+              }
+            ],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  2
+                ],
+                "after": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "kind": "merge",
+                "before": [
+                  14,
+                  15,
+                  16
+                ],
+                "after": [
+                  16
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          },
+          {
+            "section": "1502.16",
+            "sources": {
+              "before": "https://www.govinfo.gov/content/pkg/CFR-2019-title40-vol37/html/CFR-2019-title40-vol37.htm",
+              "after": "https://www.govinfo.gov/content/pkg/CFR-2021-title40-vol37/html/CFR-2021-title40-vol37.htm"
+            },
+            "correct": 8,
+            "false": [
+              {
+                "kind": "removal",
+                "before": [
+                  2
+                ],
+                "after": []
+              },
+              {
+                "kind": "removal",
+                "before": [
+                  3
+                ],
+                "after": []
+              },
+              {
+                "kind": "one_to_one",
+                "before": [
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "missed": [
+              {
+                "kind": "merge",
+                "before": [
+                  2,
+                  3,
+                  5
+                ],
+                "after": [
+                  2
+                ]
+              }
+            ],
+            "deferred": [],
+            "structural_candidates_found": [
+              {
+                "kind": "split",
+                "before": [
+                  1
+                ],
+                "after": [
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "optimizer": "mixed-integer optimization"
+          }
+        ],
+        "structural_slices": {
+          "all_structural": {
+            "correct": 5,
+            "false": 5,
+            "missed": 7,
+            "precision": 0.5,
+            "recall": 0.4166666666666667,
+            "f1": 0.45454545454545453,
+            "gold": 12,
+            "candidate_hits": 8
+          },
+          "larger_than_two": {
+            "correct": 3,
+            "false": 3,
+            "missed": 5,
+            "precision": 0.5,
+            "recall": 0.375,
+            "f1": 0.42857142857142855,
+            "gold": 8,
+            "candidate_hits": 6
+          },
+          "nonadjacent": {
+            "correct": 3,
+            "false": 4,
+            "missed": 2,
+            "precision": 0.42857142857142855,
+            "recall": 0.6,
+            "f1": 0.5,
+            "gold": 5,
+            "candidate_hits": 3
+          },
+          "larger_and_nonadjacent": {
+            "correct": 2,
+            "false": 2,
+            "missed": 1,
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1": 0.5714285714285715,
+            "gold": 3,
+            "candidate_hits": 2
+          },
+          "splits": {
+            "correct": 5,
+            "false": 3,
+            "missed": 3,
+            "precision": 0.625,
+            "recall": 0.625,
+            "f1": 0.625,
+            "gold": 8,
+            "candidate_hits": 7
+          },
+          "merges": {
+            "correct": 0,
+            "false": 2,
+            "missed": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0,
+            "gold": 4,
+            "candidate_hits": 1
+          }
+        }
+      }
+    }
+  }
+}

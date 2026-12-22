@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "BLM land-use planning regulations and published proposal",
+      "editions": {
+        "before": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-43/CFR-2025-title43-vol2.xml",
+          "source_sha256": "572900ff266abbbdaf3fed52f728ed011430caf8397a2b400b60651a6456fca3"
+        },
+        "after": {
+          "edition": "2026-11-10",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22860.htm",
+          "source_sha256": "fdbe4180a5b5ace66b4ad3e83329575b9014c15a3d5cd003b69bc0db29ece6bf"
+        }
+      }
+    },
+    {
+      "name": "NRC medical-use proposal and final rule",
+      "editions": {
+        "before": {
+          "edition": "1998-08-13",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+          "source_sha256": "b4eb79a9092f745c733b7bab37e428861c74067b5ee7353d81cb8e5549e0755b"
+        },
+        "after": {
+          "edition": "2002-04-24",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+          "source_sha256": "955ad9382a6f08e5c341d56ff24c8e488be2d1a2a9836141974e8b7b4cbd88f0"
+        }
+      }
+    },
+    {
+      "name": "FCC environmental application amendments",
+      "editions": {
+        "before": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-47/CFR-2025-title47-vol1.xml",
+          "source_sha256": "d549a74d16ec7afd471be68e87e6bc6274bf3495ed68fcbe7e18773c24327479"
+        },
+        "after": {
+          "edition": "2026-11-17",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23385.htm",
+          "source_sha256": "8e107b38d4f6a3eea07bbc7d89b0418d33dfc1788e26f380fb03992473e17924"
+        }
+      }
+    },
+    {
+      "name": "OMB guidance for federal financial assistance",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+          "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+          "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "1610.55",
+      "before": {
+        "heading": "Conformance definition, monitoring and conformity provisions",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-43/CFR-2025-title43-vol2.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Conformity or conformance means that a resource management action shall be specifically provided for in the plan, or if not specifically mentioned, shall be clearly consistent with the terms, conditions, and decisions of the approved plan or plan amendment.",
+            "source_section": "1601.0-5"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "The proposed plan shall establish intervals and standards, as appropriate, for monitoring and evaluation of the plan. Such intervals and standards shall be based on the sensitivity of the resource to the decisions involved and shall provide for evaluation to determine whether mitigation measures are satisfactory, whether there has been significant change in the related plans of other Federal agencies, State or local governments, or Indian tribes, or whether there is new data of significance to the plan. The Field Manager shall be responsible for monitoring and evaluating the plan in accordance with the established intervals and standards and at other times as appropriate to determine whether there is sufficient cause to warrant amendment or revision of the plan.",
+            "source_section": "1610.4-9"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "All future resource management authorizations and actions, as well as budget or other action proposals to higher levels in the Bureau of Land Management and Department, and subsequent more detailed or specific planning, shall conform to the approved plan.",
+            "source_section": "1610.5-3"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "After a plan is approved or amended, and if otherwise authorized by law, regulation, contract, permit, cooperative agreement or other instrument of occupancy and use, the Field Manager shall take appropriate measures, subject to valid existing rights, to make operations and activities under existing permits, contracts, cooperative agreements or other instruments for occupancy and use, conform to the approved plan or amendment within a reasonable period of time. Any person adversely affected by a specific action being proposed to implement some portion of a resource management plan or amendment may appeal such action pursuant to 43 CFR 4.400 at the time the action is proposed for implementation.",
+            "source_section": "1610.5-3"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "If a proposed action is not in conformance, and warrants further consideration before a plan revision is scheduled, such consideration shall be through a plan amendment in accordance with the provisions of § 1610.5-5 of this title.",
+            "source_section": "1610.5-3"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "More detailed and site specific plans for coal, oil shale and tar sand resources shall be prepared in accordance with specific regulations for those resources: Group 3400 of this title for coal; Group 3900 of this title for oil shale; and part 3140 of this title for tar sand. These activity plans shall be in conformance with land use plans prepared and approved under the provisions of this part.",
+            "source_section": "1610.5-3"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 1610.55 Conformity and implementation.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22860.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "text": "All future authorizations and actions shall conform to the Bureau of Land Management's approved plan. Conformance means that the use, authorization, or action is provided for by the land use plan or, if not provided for, shall be consistent with the decisions of the approved land use plan, unless specifically authorized otherwise by law.",
+            "heading": "",
+            "source_section": "1610.55"
+          },
+          {
+            "id": 2,
+            "marker": "(b)",
+            "text": "If a proposed action is not in conformance and warrants further consideration before a plan revision is scheduled, such consideration shall be through a plan amendment in accordance with the provisions of Sec. 1610.57.",
+            "heading": "",
+            "source_section": "1610.55"
+          },
+          {
+            "id": 3,
+            "marker": "(c)",
+            "text": "The Bureau of Land Management shall be responsible for monitoring and evaluating its approved land use plans in accordance with the established intervals and standards and at other times as appropriate to determine whether there is sufficient cause to warrant amendment or revision of the plan based on new data, new or revised policy, or a change in circumstances.",
+            "heading": "",
+            "source_section": "1610.55"
+          }
+        ]
+      }
+    },
+    {
+      "section": "1610.56",
+      "before": {
+        "heading": "Maintenance.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-43/CFR-2025-title43-vol2.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Resource management plans and supporting components shall be maintained as necessary to reflect minor changes in data. Such maintenance is limited to further refining or documenting a previously approved decision incorporated in the plan. Maintenance shall not result in expansion in the scope of resource uses or restrictions, or change the terms, conditions, and decisions of the approved plan. Maintenance is not considered a plan amendment and shall not require the formal public involvement and interagency coordination process described under §§ 1610.2 and 1610.3 of this title or the preparation of an environmental assessment or environmental impact statement. Maintenance shall be documented in plans and supporting records."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 1610.56 Maintenance.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22860.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "text": "In circumstances when the President or Congress establishes land uses or restrictions of land uses on public lands either through proclamation or law, the Bureau of Land Management will document maintenance to update applicable land use plans to reflect the decision of the higher-level authority. Any other changes to established land use planning decisions other than those expressly made by the proclamation or law must be reviewed through planning procedures for amendment or revision pursuant to Sec. Sec. 1610.57 and 1610.58.",
+            "heading": "",
+            "source_section": "1610.56"
+          },
+          {
+            "id": 2,
+            "marker": "(b)",
+            "text": "The Bureau of Land Management may document maintenance to correct errors and is limited to further refining the documentation of a decision of the approved plan. Maintenance shall not result in expansion in the scope of resource uses or restrictions, or change the decisions of the approved plan.",
+            "heading": "",
+            "source_section": "1610.56"
+          },
+          {
+            "id": 3,
+            "marker": "(c)",
+            "text": "Maintenance is not considered a plan amendment and shall not require the formal public involvement and interagency coordination process described under Sec. Sec. 1610.20 and 1610.30 or environmental review.",
+            "heading": "",
+            "source_section": "1610.56"
+          },
+          {
+            "id": 4,
+            "marker": "(d)",
+            "text": "Maintenance shall be documented in plans and supporting records.",
+            "heading": "",
+            "source_section": "1610.56"
+          }
+        ]
+      }
+    },
+    {
+      "section": "1610.80",
+      "before": {
+        "heading": "Transition period.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-43/CFR-2025-title43-vol2.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Until superseded by resource management plans, management framework plans may be the basis for considering proposed actions as follows:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The management framework plan shall be in compliance with the principle of multiple use and sustained yield and shall have been developed with public participation and governmental coordination, but not necessarily precisely as prescribed in §§ 1610.2 and 1610.3 of this title."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "No sooner than 30 days after the Environmental Protection Agency publishes a notice of the filing of a final court-ordered environmental impact statement—which is based on a management framework plan—proposed actions may be initiated without any further analysis or processes included in this subpart."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "For proposed actions other than those described in paragraph (a)(2) of this section, determination shall be made by the Field Manager whether the proposed action is in conformance with the management framework plan. Such determination shall be in writing and shall explain the reasons for the determination."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "If the proposed action is in conformance, it may be further considered for decision under procedures applicable to that type of action, including requirements of regulations for implementing the procedural provisions of the National Environmental Policy Act in 40 CFR parts 1500-1508."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "If the proposed action is not in conformance with the management framework plan, and if the proposed action warrants further favorable consideration before a resource management plan is scheduled for preparation, such consideration shall be through a management framework plan amendment using the provisions of § 1610.5-5 of this title."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(b)(1)",
+            "heading": "",
+            "text": "If an action is proposed where public lands are not covered by a management framework plan or a resource management plan, an environmental assessment and an environmental impact statement, if necessary, plus any other data and analysis necessary to make an informed decision, shall be used to assess the impacts of the proposal and to provide a basis for a decision on the proposal."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A land disposal action may be considered before a resource management plan is scheduled for preparation, through a planning analysis, using the process described in § 1610.5-5 of this title for amending a plan."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 1610.80 Transition period.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22860.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "text": "Proposed management actions must conform to approved management framework plans until such time as those plans are superseded by land use plans or amended under Sec. 1610.57.",
+            "heading": "",
+            "source_section": "1610.80"
+          },
+          {
+            "id": 2,
+            "marker": "(b)",
+            "text": "The Bureau of Land Management is not required to initiate land use planning in areas with no land use plan or a management framework plan, except to consider the sale of lands consistent with section 203 of the Federal Land Policy and Management Act. The Bureau of Land Management will consider proposed actions on unplanned public lands consistent with applicable Federal statutes and procedures.",
+            "heading": "",
+            "source_section": "1610.80"
+          }
+        ]
+      }
+    },
+    {
+      "section": "35.3045",
+      "before": {
+        "heading": "Sec. 35.3045 Reports of medical events.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "text": "A licensee shall report any administration, except for administrations resulting from a direct intervention of a patient or human research subject that could not have been reasonably prevented by the licensee, that results in either--",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 2,
+            "marker": "(1)",
+            "text": "A dose that differs from the prescribed dose by more than 0.05 Sv (5 rem) effective dose equivalent, 0.5 Sv (50 rem) to an organ or tissue, or 0.5 Sv (50 rem) shallow dose equivalent to the skin; and",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 3,
+            "marker": "(i)",
+            "text": "The total dose or dosage delivered differs from the prescribed dose or dosage by 20 percent or more; or",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 4,
+            "marker": "(ii)",
+            "text": "The fractionated dose delivered differs from the prescribed dose, for a single fraction, by 50 percent or more.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 5,
+            "marker": "(2)",
+            "text": "A dose that exceeds 0.05 Sv (5 rem) effective dose equivalent, 0.5 Sv (50 rem) to an organ or tissue, or 0.5 Sv (50 rem) shallow dose equivalent to the skin from any of the following--",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 6,
+            "marker": "(i)",
+            "text": "An administration of a wrong pharmaceutical;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 7,
+            "marker": "(ii)",
+            "text": "An administration of a radiopharmaceutical by the wrong route of administration;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 8,
+            "marker": "(iii)",
+            "text": "An administration of a dose or dosage to the wrong individual or human research subject;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 9,
+            "marker": "(iv)",
+            "text": "An administration of a dose or dosage delivered by the wrong treatment mode; or",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 10,
+            "marker": "(v)",
+            "text": "A leaking sealed source.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 11,
+            "marker": "(3)",
+            "text": "A dose to the skin or an organ or tissue other than the treatment site that exceeds by 0.5 Sv (50 rem) to an organ or tissue and 20 percent the dose expected from the administration defined in the written directive.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 12,
+            "marker": "(b)",
+            "text": "The licensee shall notify by telephone the NRC Operations Center (301-951-0550) no later than the next calendar day after discovery of the medical event.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 13,
+            "marker": "(c)",
+            "text": "The licensee shall submit a written report to the appropriate NRC Regional Office listed in Sec. 30.6 of this chapter within 15 days after discovery of the medical event.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 14,
+            "marker": "(1)",
+            "text": "The written report must include--",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 15,
+            "marker": "(i)",
+            "text": "The licensee's name;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 16,
+            "marker": "(ii)",
+            "text": "The name of the prescribing physician;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 17,
+            "marker": "(iii)",
+            "text": "A brief description of the event;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 18,
+            "marker": "(iv)",
+            "text": "Why the event occurred;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 19,
+            "marker": "(v)",
+            "text": "The effect on the individual(s) who received the administration;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 20,
+            "marker": "(vi)",
+            "text": "What improvements are needed to prevent recurrence;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 21,
+            "marker": "(vii)",
+            "text": "Actions taken to prevent recurrence;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 22,
+            "marker": "(viii)",
+            "text": "Whether the licensee notified the individual (or the individual's responsible relative or guardian), and if not, why not; and",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 23,
+            "marker": "(ix)",
+            "text": "If there was notification, what information was provided.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 24,
+            "marker": "(2)",
+            "text": "The report must not contain the individual's name or any other information that could lead to identification of the individual.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 25,
+            "marker": "(d)",
+            "text": "The licensee shall notify the referring physician and also notify the individual affected by the medical event no later than 24 hours after its discovery, unless the referring physician personally informs the licensee either that he or she will inform the individual or that, based on medical judgement, telling the individual would be harmful. The licensee is not required to notify the individual without first consulting the referring physician. If the referring physician or the affected individual cannot be reached within 24 hours, the licensee shall notify the individual as soon as possible thereafter. The licensee may not delay any appropriate medical care for the individual, including any necessary remedial care as a result of the medical event, because of any delay in notification. To meet the requirements of this section, the notification of the individual receiving the medical event may be made instead to that individual's responsible relative or guardian, when appropriate.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 26,
+            "marker": "(e)",
+            "text": "If the individual was notified pursuant to paragraph (d) of this section, the licensee shall also furnish, within 15 days after discovery of the medical event, a written report to the individual by sending either--",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 27,
+            "marker": "(1)",
+            "text": "A copy of the report that was submitted to the NRC; or",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 28,
+            "marker": "(2)",
+            "text": "A brief description of both the event and the consequences as they may affect the individual.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 29,
+            "marker": "(f)",
+            "text": "Aside from the notification requirement, nothing in this section affects any rights or duties of licensees and physicians in relation to each other, to individuals affected by the medical event, or to that individual's responsible relatives or guardians.",
+            "heading": "",
+            "source_section": "35.3045"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 35.3045 Report and notification of a medical event.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "(a)",
+            "text": "A licensee shall report any event, except for an event that results from patient intervention, in which the administration of byproduct material or radiation from byproduct material results in--",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 2,
+            "marker": "(1)",
+            "text": "A dose that differs from the prescribed dose or dose that would have resulted from the prescribed dosage by more than 0.05 Sv (5 rem) effective dose equivalent, 0.5 Sv (50 rem) to an organ or tissue, or 0.5 Sv (50 rem) shallow dose equivalent to the skin; and",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 3,
+            "marker": "(i)",
+            "text": "The total dose delivered differs from the prescribed dose by 20 percent or more;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 4,
+            "marker": "(ii)",
+            "text": "The total dosage delivered differs from the prescribed dosage by 20 percent or more or falls outside the prescribed dosage range; or",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 5,
+            "marker": "(iii)",
+            "text": "The fractionated dose delivered differs from the prescribed dose, for a single fraction, by 50 percent or more.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 6,
+            "marker": "(2)",
+            "text": "A dose that exceeds 0.05 Sv (5 rem) effective dose equivalent, 0.5 Sv (50 rem) to an organ or tissue, or 0.5 Sv (50 rem) shallow dose equivalent to the skin from any of the following--",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 7,
+            "marker": "(i)",
+            "text": "An administration of a wrong radioactive drug containing byproduct material;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 8,
+            "marker": "(ii)",
+            "text": "An administration of a radioactive drug containing byproduct material by the wrong route of administration;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 9,
+            "marker": "(iii)",
+            "text": "An administration of a dose or dosage to the wrong individual or human research subject;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 10,
+            "marker": "(iv)",
+            "text": "An administration of a dose or dosage delivered by the wrong mode of treatment; or",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 11,
+            "marker": "(v)",
+            "text": "A leaking sealed source.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 12,
+            "marker": "(3)",
+            "text": "A dose to the skin or an organ or tissue other than the treatment site that exceeds by 0.5 Sv (50 rem) to an organ or tissue and 50 percent or more of the dose expected from the administration defined in the written directive (excluding, for permanent implants, seeds that were implanted in the correct site but migrated outside the treatment site).",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 13,
+            "marker": "(b)",
+            "text": "A licensee shall report any event resulting from intervention of a patient or human research subject in which the administration of byproduct material or radiation from byproduct material results or will result in unintended permanent functional damage to an organ or a physiological system, as determined by a physician.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 14,
+            "marker": "(c)",
+            "text": "The licensee shall notify by telephone the NRC Operations Center no later than the next calendar day after discovery of the medical event.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 15,
+            "marker": "(d)",
+            "text": "The licensee shall submit a written report to the appropriate NRC Regional Office listed in Sec. 30.6 of this chapter within 15 days after discovery of the medical event.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 16,
+            "marker": "(1)",
+            "text": "The written report must include--",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 17,
+            "marker": "(i)",
+            "text": "The licensee's name;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 18,
+            "marker": "(ii)",
+            "text": "The name of the prescribing physician;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 19,
+            "marker": "(iii)",
+            "text": "A brief description of the event;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 20,
+            "marker": "(iv)",
+            "text": "Why the event occurred;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 21,
+            "marker": "(v)",
+            "text": "The effect, if any, on the individual(s) who received the administration;",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 22,
+            "marker": "(vi)",
+            "text": "What actions, if any, have been taken or are planned to prevent recurrence; and",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 23,
+            "marker": "(vii)",
+            "text": "Certification that the licensee notified the individual (or the individual's responsible relative or guardian), and if not, why not.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 24,
+            "marker": "(2)",
+            "text": "The report may not contain the individual's name or any other information that could lead to identification of the individual.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 25,
+            "marker": "(e)",
+            "text": "The licensee shall provide notification of the event to the referring physician and also notify the individual who is the subject of the medical event no later than 24 hours after its discovery, unless the referring physician personally informs the licensee either that he or she will inform the individual or that, based on medical judgment, telling the individual would be harmful. The licensee is not required to notify the individual without first consulting the referring physician. If the referring physician or the affected individual cannot be reached within 24 hours, the licensee shall notify the individual as soon as possible thereafter. The licensee may not delay any appropriate medical care for the individual, including any necessary remedial care as a result of the medical event, because of any delay in notification. To meet the requirements of this paragraph, the notification of the individual who is the subject of the medical event may be made instead to that individual's responsible relative or guardian. If a verbal notification is made, the licensee shall inform the individual, or appropriate responsible relative or guardian, that a written description of the event can be obtained from the licensee upon request. The licensee shall provide such a written description if requested.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 26,
+            "marker": "(f)",
+            "text": "Aside from the notification requirement, nothing in this section affects any rights or duties of licensees and physicians in relation to each other, to individuals affected by the medical event, or to that individual's responsible relatives or guardians.",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 27,
+            "marker": "(g)",
+            "text": "A licensee shall:",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 28,
+            "marker": "(1)",
+            "text": "Annotate a copy of the report provided to the NRC with the:",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 29,
+            "marker": "(i)",
+            "text": "Name of the individual who is the subject of the event; and",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 30,
+            "marker": "(ii)",
+            "text": "Social security number or other identification number, if one has been assigned, of the individual who is the subject of the event; and",
+            "heading": "",
+            "source_section": "35.3045"
+          },
+          {
+            "id": 31,
+            "marker": "(2)",
+            "text": "Provide a copy of the annotated report to the referring physician, if other than the licensee, no later than 15 days after the discovery of the event.",
+            "heading": "",
+            "source_section": "35.3045"
+          }
+        ]
+      }
+    },
+    {
+      "section": "35.3067",
+      "before": {
+        "heading": "Sec. 35.3067 Reports of leaking sources.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-1998-08-13/html/98-21459.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "",
+            "text": "A licensee shall file a report within 5 days if a leakage test required by Sec. 35.67 reveals the presence of 185 Bq ( 0.005 <greek-m>Ci) or more of removable contamination. The report must be filed with the appropriate NRC Regional Office listed in Sec. 30.6 of this chapter, with a copy to the Director, Office of Nuclear Material Safety and Safeguards, U.S. Nuclear Regulatory Commission, Washington, DC 20555-0001. The written report must include the model number and serial number if assigned, of the leaking source; the radionuclide and its estimated activity; the measured activity of each test sample expressed in microcuries; a description of the method used to measure each test sample; the date of the test; and the action taken.",
+            "heading": "",
+            "source_section": "35.3067"
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 35.3067 Report of a leaking source.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2002-04-24/html/02-9663.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "",
+            "text": "A licensee shall file a report within 5 days if a leak test required by Sec. 35.67 reveals the presence of 185 Bq ( 0.005 <greek-m>Ci) or more of removable contamination. The report must be filed with the appropriate NRC Regional Office listed in Sec. 30.6 of this chapter, with a copy to the Director, Office of Nuclear Material Safety and Safeguards, U.S. Nuclear Regulatory Commission, Washington, DC 20555-0001. The written report must include the model number and serial number if assigned, of the leaking source; the radionuclide and its estimated activity; the results of the test; the date of the test; and the action taken.",
+            "heading": "",
+            "source_section": "35.3067"
+          }
+        ]
+      }
+    },
+    {
+      "section": "1.1309",
+      "before": {
+        "heading": "Application amendments.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-47/CFR-2025-title47-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Applicants are permitted to amend their applications to reduce, minimize, or eliminate potential environmental problems. Amendments shall be made electronically. As a routine matter, an applicant will be permitted to amend its application within thirty (30) days after the Commission or the Bureau informs the applicant that the proposal will have a significant impact upon the quality of the human environment ( see § 1.1308(c)). The period of thirty (30) days may be extended upon a showing of good cause."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 1.1309 Application amendments.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23385.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "marker": "",
+            "text": "Applicants are permitted to amend their applications to reduce, minimize, or eliminate reasonably foreseeable significant environmental effects. Amendments shall be made electronically. As a routine matter, an applicant will be permitted to amend its application within 30 days after the Commission or the Bureau informs the applicant that the proposal will have a reasonably foreseeable significant effect on the quality of the human environment. The period of 30 days may be extended upon a showing of good cause.",
+            "heading": "",
+            "source_section": "1.1309"
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.201",
+      "before": {
+        "heading": "Use of grant agreements (including fixed amount awards), cooperative agreements, and contracts.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Federal award instrument. The Federal awarding agency or pass-through entity must decide on the appropriate instrument for the Federal award ( i.e., grant agreement, cooperative agreement, or contract) in accordance with the Federal Grant and Cooperative Agreement Act (31 U.S.C. 6301-08)."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Fixed amount awards. In addition to the options described in paragraph (a) of this section, Federal awarding agencies, or pass-through entities as permitted in § 200.333, may use fixed amount awards (see Fixed amount awards in § 200.1) to which the following conditions apply:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The Federal award amount is negotiated using the cost principles (or other pricing information) as a guide. The Federal awarding agency or pass-through entity may use fixed amount awards if the project scope has measurable goals and objectives and if adequate cost, historical, or unit pricing data is available to establish a fixed amount award based on a reasonable estimate of actual cost. Payments are based on meeting specific requirements of the Federal award. Accountability is based on performance and results. Except in the case of termination before completion of the Federal award, there is no governmental review of the actual costs incurred by the non-Federal entity in performance of the award. Some of the ways in which the Federal award may be paid include, but are not limited to:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "In several partial payments, the amount of each agreed upon in advance, and the “milestone” or event triggering the payment also agreed upon in advance, and set forth in the Federal award;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "On a unit price basis, for a defined unit or units, at a defined price or prices, agreed to in advance of performance of the Federal award and set forth in the Federal award; or,"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "In one payment at Federal award completion."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A fixed amount award cannot be used in programs which require mandatory cost sharing or match."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The non-Federal entity must certify in writing to the Federal awarding agency or pass-through entity at the end of the Federal award that the project or activity was completed or the level of effort was expended. If the required level of activity or effort was not carried out, the amount of the Federal award must be adjusted."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Periodic reports may be established for each Federal award."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Changes in principal investigator, project leader, project partner, or scope of effort must receive the prior written approval of the Federal awarding agency or pass-through entity."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Use of grants, cooperative agreements, fixed amount awards, and contracts.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Federal awards. The Federal agency or pass-through entity must decide on the appropriate type of agreement for a Federal award (for example, a grant, cooperative agreement, subaward, or contract) in accordance with this guidance. See the Federal Grant and Cooperative Agreement Act (31 U.S.C. 6301-6309)."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Fixed amount awards. The Federal agency or pass-through entity (see § 200.333) may use fixed amount awards (see the definition of fixed amount awards in § 200.1) for which the following conditions apply:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The Federal award amount is negotiated using the cost principles (or other pricing information) as a guide. See § 200.101(b)(4)(ii) for further information on which provisions in subpart E (cost principles) apply to fixed amount awards. The Federal agency or pass-through entity may use fixed amount awards if the project scope has measurable goals and objectives and if accurate cost, historical, or unit pricing data is available to establish a fixed budget based on a reasonable estimate of actual costs. Budgets for fixed amount awards are negotiated with the recipient or subrecipient and the total amount of Federal funding is determined in accordance with the recipient's or subrecipient's proposal, available pricing data, and subpart E. Accountability must be based on performance and results, which can be communicated in performance reports or through routine monitoring. There is no expected routine monitoring of the actual costs incurred by the recipient or subrecipient under the Federal award. Therefore, no financial reporting is required. This does not absolve the recipient or subrecipient from the record retention requirements contained in §§ 200.334 through 200.338; nor does it absolve the recipient or subrecipient of the responsibilities of making records available for review during an audit. See § 200.101(b)(5)(i). Payments must be based on meeting specific requirements of the Federal award. Some of the ways in which the Federal award may be paid include, but are not limited to:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "In several partial payments. The amount of each payment as well as the “milestone” or event triggering the payment, should be agreed to in advance and included in the Federal award;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "On a unit price basis. The defined unit(s) or price(s) should be agreed to in advance and included in the Federal award; or"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "In one payment at the completion of the Federal award."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "A fixed amount award must not be used in programs that require cost sharing."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "A fixed amount award may generate and use program income in accordance with the terms and conditions of the Federal award; however, the requirements of § 200.307 do not apply."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "At the end of a fixed amount award, the recipient or subrecipient must certify in writing to the Federal agency or pass-through entity that the project was completed as agreed to in the Federal award, or identify those activities that were not completed, and that all expenditures were incurred in accordance with § 200.403. When the required activities were not carried out, including fixed amount awards paid on a unit price basis under 200.201(b)(1)(ii), the amount of the Federal award must be reduced by the amount that reflects the activities that were not completed in accordance with the Federal award. When the required activities were completed in accordance with the terms and conditions of the Federal award, the recipient or subrecipient is entitled to any unexpended funds."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Periodic reports may be established for fixed amount awards."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "Prior approval requirements that apply to fixed amount awards are § 200.308(f) (paragraphs 1 through 3, 6 through 8, and 10) and § 200.333."
+          }
+        ]
+      }
+    }
+  ]
+}

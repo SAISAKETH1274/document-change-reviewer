@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "HHS",
+      "editions": {
+        "before": {
+          "edition": 2023,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+          "source_sha256": "d77ed9c74909e769c7bfe1dc1e9bd28ac3c09ed025415a85ab795091d6e4d1fa"
+        },
+        "after": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+          "source_sha256": "aeff76198371f60470dceef686ecabe1995f8e217634fb631347a19232e61c95"
+        }
+      }
+    },
+    {
+      "name": "OMB",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+          "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+          "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+        }
+      }
+    },
+    {
+      "name": "CEQ",
+      "editions": {
+        "before": {
+          "edition": 2019,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+          "source_sha256": "01f7402471e7c3a96b06241c4b3bb6d41dd175b6c62a44b16c6d6d9746fb027a"
+        },
+        "after": {
+          "edition": 2021,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+          "source_sha256": "9f56b1c589b0337c7c35a6fe8b69688e7da22ec4265f9b02a0e6c497d17ebc91"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "430.3",
+      "before": {
+        "heading": "Appeals under Medicaid.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Three distinct types of disputes may arise under Medicaid."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Compliance with Federal requirements. Disputes that pertain to whether a State's plan or proposed plan amendments, or its practice under the plan meet or continue to meet Federal requirements are subject to the hearing provisions of subpart D of this part."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "FFP in Medicaid expenditures. Disputes that pertain to disallowances of FFP in Medicaid expenditures (mandatory grants) are heard by the Departmental Appeals Board (the Board) in accordance with procedures set forth in 45 CFR part 16."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Discretionary grants disputes. Disputes pertaining to discretionary grants, such as grants for special demonstration projects under sections 1110 and 1115 of the Act, which may be awarded to a Medicaid agency, are also heard by the Board. 45 CFR part 16, appendix A, lists all the types of disputes that the Board hears."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Appeals under Medicaid.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Four distinct types of disputes may arise under Medicaid."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Compliance with Federal requirements. Disputes that pertain to whether a State's plan or proposed plan amendments, or its practice under the plan meet or continue to meet Federal requirements are subject to the hearing provisions of subpart D of this part."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "FFP in Medicaid expenditures. Disputes that pertain to disallowances of FFP in Medicaid expenditures (mandatory grants) are heard by the Departmental Appeals Board (the Board) in accordance with procedures set forth in 45 CFR part 16."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Discretionary grants disputes. Disputes pertaining to discretionary grants, such as grants for special demonstration projects under sections 1110 and 1115 of the Act, which may be awarded to a Medicaid agency, are also heard by the Board. 45 CFR part 16, appendix A, lists all the types of disputes that the Board hears."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Imposition of suspensions of procedural disenrollments and civil money penalties under section 430.49 of this part. Disputes that pertain to CMS' imposition of suspensions of procedural disenrollments and civil money penalties under § 430.49(c) of this part are heard by the Board in accordance with procedures set forth in 45 CFR part 16."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Disputes that pertain to disapproval of written approval by CMS of State directed payments under 42 CFR 438.6(c)(2)(i) are also heard by the Board in accordance with procedures set forth in 45 CFR part 16. 45 CFR part 16, appendix A, lists all the types of disputes that the Board hears."
+          }
+        ]
+      }
+    },
+    {
+      "section": "435.916",
+      "before": {
+        "heading": "Periodic renewal of Medicaid eligibility.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 22,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Determination of ineligibility and transmission of data pertaining to individuals no longer eligible for Medicaid."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Prior to making a determination of ineligibility, the agency must consider all bases of eligibility, consistent with § 435.911 of this part."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "For individuals determined ineligible for Medicaid, the agency must determine potential eligibility for other insurance affordability programs and comply with the procedures set forth in § 435.1200(e) of this part."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Any renewal form or notice must be accessible to persons who are limited English proficient and persons with disabilities, consistent with § 435.905(b) of this subpart."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Regularly scheduled renewals of Medicaid eligibility.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Determination of ineligibility and transmission of data pertaining to individuals no longer eligible for Medicaid. (1) Prior to making a determination of ineligibility, the agency must consider all bases of eligibility, consistent with § 435.911."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Prior to terminating coverage for individuals determined ineligible for Medicaid, the agency must determine eligibility or potential eligibility for other insurance affordability programs and comply with the procedures set forth in § 435.1200(e)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Accessibility of renewal forms and notices. Any renewal form or notice must be accessible to persons who are limited English proficient and persons with disabilities, consistent with § 435.905(b)."
+          }
+        ]
+      }
+    },
+    {
+      "section": "460.71",
+      "before": {
+        "heading": "Oversight of direct participant care.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The PACE organization must ensure that all employees and contracted staff furnishing care directly to participants demonstrate the skills necessary for performance of their position."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The PACE organization must provide each employee and all contracted staff with an orientation that includes, at a minimum, the organization's mission, philosophy, policies on participant rights, emergency plan, ethics, the PACE benefit, and any policies related to the job duties of specific staff."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The PACE organization must develop a competency evaluation program that identifies those skills, knowledge, and abilities that must be demonstrated by direct participant care staff (employees and contractors)."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The competency program must be evidenced as completed before performing participant care and on an ongoing basis by qualified professionals."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "The PACE organization must designate a staff member to oversee these activities for employees and work with the PACE contractor liaison to ensure compliance by contracted staff."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The PACE organization must develop a program to ensure that all staff furnishing direct participant care services meet the following requirements:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Comply with any State or Federal requirements for direct patient care staff in their respective settings."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Comply with the requirements of § 460.68(a) regarding persons with criminal convictions."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Have verified current certifications or licenses for their respective positions."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Be medically cleared for communicable diseases and have all immunizations up-to-date before engaging in direct participant contact as required under § 460.64(a)(5)."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Have been oriented to the PACE program."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "Agree to abide by the philosophy, practices, and protocols of the PACE organization."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The PACE organization must develop a training program for each personal care attendant to establish the individual's competency in furnishing personal care services and specialized skills associated with specific care needs of individual participants."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Personal care attendants must exhibit competency before performing personal care services independently."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Oversight of direct participant care.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The PACE organization must ensure that all employees and contracted staff furnishing care directly to participants demonstrate the skills necessary for performance of their position."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The PACE organization must provide each employee and all contracted staff with an orientation that includes, at a minimum, the organization's mission, philosophy, policies on participant rights, emergency plan, ethics, the PACE benefit, and any policies related to the job duties of specific staff."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The PACE organization must develop a competency evaluation program that identifies those skills, knowledge, and abilities that must be demonstrated by direct participant care staff (employees and contractors)."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The competency program must be evidenced as completed before performing participant care and on an ongoing basis by qualified professionals."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "The PACE organization must designate a staff member to oversee these activities for employees and work with the PACE contractor liaison to ensure compliance by contracted staff."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The PACE organization must develop a program to ensure that all staff furnishing direct participant care services meet the following requirements:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Comply with any State or Federal requirements for direct patient care staff in their respective settings."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Comply with the requirements of § 460.68(a) regarding persons with criminal convictions."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Have verified current certifications or licenses for their respective positions."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Be medically cleared for communicable diseases before engaging in direct participant contact as required under § 460.64(a)(5)."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Have all immunizations up to date before engaging in direct participant contact."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "Have been oriented to the PACE program."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(7)",
+            "heading": "",
+            "text": "Agree to abide by the philosophy, practices, and protocols of the PACE organization."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The PACE organization must develop a training program for each personal care attendant to establish the individual's competency in furnishing personal care services and specialized skills associated with specific care needs of individual participants."
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Personal care attendants must exhibit competency before performing personal care services independently."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.434",
+      "before": {
+        "heading": "Contributions and donations.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Costs of contributions and donations, including cash, property, and services, from the non-Federal entity to other entities, are unallowable."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The value of services and property donated to the non-Federal entity may not be charged to the Federal award either as a direct or indirect (F&A) cost. The value of donated services and property may be used to meet cost sharing or matching requirements (see § 200.306). Depreciation on donated assets is permitted in accordance with § 200.436, as long as the donated property is not counted towards cost sharing or matching requirements."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Services donated or volunteered to the non-Federal entity may be furnished to a non-Federal entity by professional and technical personnel, consultants, and other skilled and unskilled labor. The value of these services may not be charged to the Federal award either as a direct or indirect cost. However, the value of donated services may be used to meet cost sharing or matching requirements in accordance with the provisions of § 200.306."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "To the extent feasible, services donated to the non-Federal entity will be supported by the same methods used to support the allocability of regular personnel services."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The following provisions apply to nonprofit organizations. The value of services donated to the nonprofit organization utilized in the performance of a direct cost activity must be considered in the determination of the non-Federal entity's indirect cost rate(s) and, accordingly, must be allocated a proportionate share of applicable indirect costs when the following circumstances exist:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The aggregate value of the services is material;"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The services are supported by a significant amount of the indirect costs incurred by the non-Federal entity;"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "In those instances where there is no basis for determining the fair market value of the services rendered, the non-Federal entity and the cognizant agency for indirect costs must negotiate an appropriate allocation of indirect cost to the services."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Where donated services directly benefit a project supported by the Federal award, the indirect costs allocated to the services will be considered as a part of the total costs of the project. Such indirect costs may be reimbursed under the Federal award or used to meet cost sharing or matching requirements."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Fair market value of donated services must be computed as described in § 200.306."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Personal Property and Use of Space."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Donated personal property and use of space may be furnished to a non-Federal entity. The value of the personal property and space may not be charged to the Federal award either as a direct or indirect cost."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The value of the donations may be used to meet cost sharing or matching share requirements under the conditions described in § 200.300 of this part. The value of the donations must be determined in accordance with § 200.300. Where donations are treated as indirect costs, indirect cost rates will separate the value of the donations so that reimbursement will not be made."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Contributions and donations.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Costs of contributions and donations, including cash, property, and services, from the recipient or subrecipient to other entities are unallowable."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The value of services and property donated (that is, in-kind donations) to the recipient or subrecipient may not be charged to the Federal award either as a direct or indirect cost. The value of donated services and property may be used to meet cost sharing requirements (see § 200.306). Depreciation on donated assets is permitted so long as the donated property is not counted towards meeting cost sharing requirements (see § 200.436)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Services donated or volunteered to the recipient or subrecipient may be provided by professional and technical personnel, consultants, and other skilled and unskilled labor. The value of these services may not be charged to the Federal award as a direct or indirect cost. However, the value of donated services may be used to meet cost sharing requirements in accordance with the provisions of § 200.306."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "To the extent feasible, services donated to the recipient or subrecipient will be supported by the same methods used to support the allocability of regular personnel services."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The following provisions apply to nonprofit organizations. The value of services donated to a nonprofit organization and used in the performance of a direct cost activity must be considered in the determination of the recipient's or subrecipient's indirect cost rate(s) and, accordingly, must be allocated a proportionate share of applicable indirect costs when the following circumstances exist:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The aggregate value of the services is material;"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The services are supported by a significant amount of the indirect costs incurred by the recipient or subrecipient;"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "In those instances where there is no basis for determining the fair market value of the services rendered, the recipient or subrecipient and the cognizant agency for indirect costs must negotiate an appropriate allocation of indirect cost to the services."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Where donated services directly benefit a project supported by the Federal award, the indirect costs allocated to the services will be considered as a part of the project's total costs. Such indirect costs may be reimbursed under the Federal award or used to meet cost sharing requirements."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Fair market value of donated services must be computed as described in § 200.306."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Personal property and use of space."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Donated personal property and use of space may be furnished to a recipient or subrecipient. The value of the personal property and space may not be charged to the Federal award either as a direct or indirect cost."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The value of the donations of personal property and use of space may be used to meet cost sharing requirements described in § 200.300. The recipient or subrecipient must value the donations in accordance with § 200.300. Where the recipient or subrecipient treats donations as indirect costs, indirect cost rates must separate the value of the donations so that reimbursement is not made."
+          }
+        ]
+      }
+    },
+    {
+      "section": "1502.3",
+      "before": {
+        "heading": "Statutory requirements for statements.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "As required by sec. 102(2)(C) of NEPA environmental impact statements (§ 1508.11) are to be included in every recommendation or report."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "On proposals (§ 1508.23)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "For legislation and (§ 1508.17)."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Other major Federal actions (§ 1508.18)."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Significantly (§ 1508.27)."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "Affecting (§§ 1508.3, 1508.8)."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "The quality of the human environment (§ 1508.14)."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Statutory requirements for statements.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "As required by section 102(2)(C) of NEPA, environmental impact statements are to be included in every Federal agency recommendation or report on proposals for legislation and other major Federal actions significantly affecting the quality of the human environment."
+          }
+        ]
+      }
+    }
+  ]
+}

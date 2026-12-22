@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "Occupational Safety and Health Administration",
+      "editions": {
+        "before": {
+          "edition": 2016,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-29/CFR-2016-title29-vol5.xml",
+          "source_sha256": "ab6df2379fc227bac565ce27493e5b37f67bcbe8a8991e0b4e713022a2f4006d"
+        },
+        "after": {
+          "edition": 2017,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2017/title-29/CFR-2017-title29-vol5.xml",
+          "source_sha256": "753c0c8026fd82e1dcd8543a1ea9a887bf9566c1279f6044ce980cd9146a4874"
+        }
+      },
+      "final_rule": "https://www.govinfo.gov/content/pkg/FR-2016-11-18/html/2016-24557.htm"
+    },
+    {
+      "name": "National Park Service",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+          "source_sha256": "d600b99597718e4a5b1a2acd458f20d1e071905f98dae895665f9b02142bd52c"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml",
+          "source_sha256": "89fb332279d0fdc37521310dcfc35d93b1da0549e267b60c9fe391a63c2f9db0"
+        }
+      },
+      "final_rule": "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28348.htm"
+    }
+  ],
+  "cases": [
+    {
+      "section": "1910.23",
+      "before": {
+        "heading": "General ladder provisions and nearby controls",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-29/CFR-2016-title29-vol5.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Materials—(1) Requirements applicable to all wood parts. (i) All wood parts shall be free from sharp edges and splinters; sound and free from accepted visual inspection from shake, wane, compression failures, decay, or other irregularities. Low density wood shall not be used.",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 2
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "A uniform step spacing shall be employed which shall be not more than 12 inches. Steps shall be parallel and level when the ladder is in position for use.",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 8
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "A metal spreader or locking device of sufficient size and strength to securely hold the front and back sections in open positions shall be a component of each stepladder. The spreader shall have all sharp points covered or removed to protect the user. For Type III ladder, the pail shelf and spreader may be combined in one unit (the so-called shelf-lock ladder).",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 11
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 34,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Frayed or badly worn rope shall be replaced.",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 34
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 35,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Safety feet and other auxiliary equipment shall be kept in good condition to insure proper performance.",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 35
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 37,
+            "xml_segment": 1,
+            "marker": "(x)",
+            "heading": "",
+            "text": "Ladders shall be inspected frequently and those which have developed defects shall be withdrawn from service for repair or destruction and tagged or marked as “Dangerous, Do Not Use.”",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 37
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 38,
+            "xml_segment": 1,
+            "marker": "(xi)",
+            "heading": "",
+            "text": "Rungs should be kept free of grease and oil.",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 38
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 41,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Ladders for which dimensions are specified should not be used by more than one man at a time nor with ladder jacks and scaffold planks where use by more than one man is anticipated. In such cases, specially designed ladders with larger dimensions of the parts should be procured;",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 41
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 44,
+            "xml_segment": 1,
+            "marker": "(v)",
+            "heading": "",
+            "text": "Ladders shall not be placed on boxes, barrels, or other unstable bases to obtain additional height;",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 44
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 46,
+            "xml_segment": 1,
+            "marker": "(viii)",
+            "heading": "",
+            "text": "Ladders with broken or missing steps, rungs, or cleats, broken side rails, or other faulty equipment shall not be used; improvised repairs shall not be made;",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 46
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 47,
+            "xml_segment": 1,
+            "marker": "(ix)",
+            "heading": "",
+            "text": "Short ladders shall not be spliced together to provide long sections;",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 47
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 48,
+            "xml_segment": 1,
+            "marker": "(x)",
+            "heading": "",
+            "text": "Ladders made by fastening cleats across a single rail shall not be used;",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 48
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 49,
+            "xml_segment": 1,
+            "marker": "(xi)",
+            "heading": "",
+            "text": "Ladders shall not be used as guys, braces, or skids, or for other than their intended purposes;",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 49
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 50,
+            "xml_segment": 1,
+            "marker": "(xii)",
+            "heading": "",
+            "text": "Tops of the ordinary types of stepladders shall not be used as steps;",
+            "source_section": "1910.25",
+            "source_section_title": "Portable wood ladders.",
+            "source_passage": 50
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Requirements—(1) General. Specific design and construction requirements are not part of this section because of the wide variety of metals and design possibilities. However, the design shall be such as to produce a ladder without structural defects or accident hazards such as sharp edges, burrs, etc. The metal selected shall be of sufficient strength to meet the test requirements, and shall be protected against corrosion unless inherently corrosion-resistant.",
+            "source_section": "1910.26",
+            "source_section_title": "Portable metal ladders.",
+            "source_passage": 1
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(viii)",
+            "heading": "",
+            "text": "A metal spreader or locking device of sufficient size and strength to securely hold the front and back sections in the open position shall be a component of each stepladder. The spreader shall have all sharp points or edges covered or removed to protect the user.",
+            "source_section": "1910.26",
+            "source_section_title": "Portable metal ladders.",
+            "source_passage": 15
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Ladders must be maintained in good usable condition at all times.",
+            "source_section": "1910.26",
+            "source_section_title": "Portable metal ladders.",
+            "source_passage": 25
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 31,
+            "xml_segment": 1,
+            "marker": "(vii)",
+            "heading": "",
+            "text": "Ladders having defects are to be marked and taken out of service until repaired by either maintenance department or the manufacturer.",
+            "source_section": "1910.26",
+            "source_section_title": "Portable metal ladders.",
+            "source_passage": 31
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 36,
+            "xml_segment": 1,
+            "marker": "(v)",
+            "heading": "",
+            "text": "When ascending or descending, the climber must face the ladder.",
+            "source_section": "1910.26",
+            "source_section_title": "Portable metal ladders.",
+            "source_passage": 36
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 37,
+            "xml_segment": 1,
+            "marker": "(vi)",
+            "heading": "",
+            "text": "Ladders must not be tied or fastened together to provide longer sections. They must be equipped with the hardware fittings necessary if the manufacturer endorses extended uses.",
+            "source_section": "1910.26",
+            "source_section_title": "Portable metal ladders.",
+            "source_passage": 37
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 38,
+            "xml_segment": 1,
+            "marker": "(vii)",
+            "heading": "",
+            "text": "Ladders should not be used as a brace, skid, guy or gin pole, gangway, or for other uses than that for which they were intended, unless specifically recommended for use by the manufacturer.",
+            "source_section": "1910.26",
+            "source_section_title": "Portable metal ladders.",
+            "source_passage": 38
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "Rungs, cleats, and steps shall be free of splinters, sharp edges, burrs, or projections which may be a hazard.",
+            "source_section": "1910.27",
+            "source_section_title": "Fixed ladders.",
+            "source_passage": 10
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(v)",
+            "heading": "",
+            "text": "The rungs of an individual-rung ladder shall be so designed that the foot cannot slide off the end. A suggested design is shown in figure D-1.",
+            "source_section": "1910.27",
+            "source_section_title": "Fixed ladders.",
+            "source_passage": 11
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Side rails. Side rails which might be used as a climbing aid shall be of such cross sections as to afford adequate gripping surface without sharp edges, splinters, or burrs.",
+            "source_section": "1910.27",
+            "source_section_title": "Fixed ladders.",
+            "source_passage": 12
+          }
+        ]
+      },
+      "after": {
+        "heading": "General ladder provisions and nearby controls",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2017/title-29/CFR-2017-title29-vol5.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Ladder rungs, steps, and cleats are parallel, level, and uniformly spaced when the ladder is in position for use;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 5
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(7)",
+            "heading": "",
+            "text": "Ladder surfaces are free of puncture and laceration hazards;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 17
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(8)",
+            "heading": "",
+            "text": "Ladders are used only for the purposes for which they were designed;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 18
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(10)",
+            "heading": "",
+            "text": "Any ladder with structural or other defects is immediately tagged “Dangerous: Do Not Use” or with similar language in accordance with § 1910.145 and removed from service until repaired in accordance with § 1910.22(d), or replaced;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 20
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(11)",
+            "heading": "",
+            "text": "Each employee faces the ladder when climbing up or down it;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 21
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 29,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "No portable single rail ladders are used;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 29
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 34,
+            "xml_segment": 1,
+            "marker": "(8)",
+            "heading": "",
+            "text": "The cap (if equipped) and top step of a stepladder are not used as steps;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 34
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 38,
+            "xml_segment": 1,
+            "marker": "(12)",
+            "heading": "",
+            "text": "Ladders and ladder sections are not tied or fastened together to provide added length unless they are specifically designed for such use;",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 38
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 39,
+            "xml_segment": 1,
+            "marker": "(13)",
+            "heading": "",
+            "text": "Ladders are not placed on boxes, barrels, or other unstable bases to obtain additional height.",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 39
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 54,
+            "xml_segment": 1,
+            "marker": "(10)",
+            "heading": "",
+            "text": "Individual-rung ladders are constructed to prevent the employee's feet from sliding off the ends of the rungs (see Figure D-4 of this section);",
+            "source_section": "1910.23",
+            "source_section_title": "Ladders.",
+            "source_passage": 54
+          }
+        ]
+      }
+    },
+    {
+      "section": "14.9",
+      "before": {
+        "heading": "Resource impact and adjacent permit terms",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "No interest granted by the regulations in this part shall give the holder thereof any estate of any kind in fee in the lands. The interest granted shall consist of an easement, license, or permit in accordance with the terms of the applicable statute; no interest shall be greater than a permit revocable at the discretion of the authorized officer unless the applicable statute provides otherwise. Unless a specific statute or regulation provides otherwise, no interest granted shall give the grantee any right whatever to take from the public lands or reservations any material, earth, or stone for construction or other purpose, but stone and earth necessarily removed from the right-of-way in the construction of a project may be used elsewhere along the same right-of-way in the construction of the same project.",
+            "source_section": "14.6",
+            "source_section_title": "In form of easement, license, or permit.",
+            "source_passage": 1
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "An applicant, by accepting a right-of-way, agrees and consents to comply with and be bound by the following terms and conditions, excepting those which the Secretary may waive in a particular case:",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 1
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "To comply with State and Federal laws applicable to the project for which the right-of-way is approved, and to the lands which are included in the right-of-way, and lawful existing regulations thereunder.",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 2
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "To clear and keep clear the lands within the right-of-way to the extent and in the manner directed by the superintendent; and to dispose of all vegetative and other material cut, uprooted, or otherwise accumulated during the construction and maintenance of the project in such manner as to decrease the fire hazard and also in accordance with such instructions as the superintendent may specify.",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 3
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "To take such soil and resource conservation and protection measures including weed control, on the land covered by the right-of-way as the superintendent may request.",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 4
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "To do everything reasonably within his power, both independently and on request of any duly authorized representative of the United States, to prevent and suppress fires on or near the lands to be occupied under the right-of-way, including making available such construction and maintenance forces as may be reasonably obtainable for the suppression of such fires.",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 5
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "To build and repair such roads, fences, and trails as may be destroyed or injured by construction work and to build and maintain necessary and suitable crossings for all roads and trails that intersect the works constructed, maintained, or operated under the right-of-way.",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 6
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "To pay the United States the full value for all damages to the lands or other property of the United States caused by him or by his employees, contractors, or employees of the contractors, and to indemnify the United States against any liability for damages to life, person or property arising from the occupancy or use of the lands under the right-of-way; except that where a right-of-way is granted hereunder to a state or other governmental agency whose power to assume liability by agreement is limited by law, such agency shall indemnify the United States as provided above to the extent that it may legally do so.",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 7
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "To notify promptly the superintendent of the amount of merchantable timber, if any, which will be cut, removed, or destroyed in the construction and maintenance of the project, and to pay the United States through such superintendent in advance of construction such sum of money as such superintendent may determine to be the full stumpage value of the timber to be so cut, removed, or destroyed.",
+            "source_section": "14.9",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 8
+          }
+        ]
+      },
+      "after": {
+        "heading": "Resource impact and adjacent permit terms",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "The NPS may direct the use and disposition of resources disturbed under a right-of-way permit. The permittee may be required to mitigate or compensate for permitted impacts to NPS resources and lost uses.",
+            "source_section": "14.9",
+            "source_section_title": "Resource impact considerations.",
+            "source_passage": 1
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "A permittee, by accepting a right-of-way permit, agrees and consents to comply with and be bound by the following terms and conditions, and any additional terms and conditions or modifications that may be required by the NPS in a right-of-way permit:",
+            "source_section": "14.10",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 3
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "To comply with all applicable laws and policies, including NPS regulations and planning documents.",
+            "source_section": "14.10",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 4
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "To pay the United States the full value of all damage to the lands, waters, or other property of the United States caused by permittee or permittee's employees, agents, officers, contractors, and subcontractors, and to indemnify the United States against any liability for damages to life, person, or property arising from operation and maintenance; except that where a right-of-way permit is issued to a State or other government agency whose power to assume liability by agreement is limited by law, such State or agency shall indemnify the United States as provided above to the extent allowed by law.",
+            "source_section": "14.10",
+            "source_section_title": "Terms and conditions.",
+            "source_passage": 6
+          }
+        ]
+      }
+    },
+    {
+      "section": "14.7",
+      "before": {
+        "heading": "Cost recovery and application charges",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)(1)",
+            "heading": "",
+            "text": "An applicant for a right-of-way or a permit incident to a right-of-way shall reimburse the United States for administrative and other costs incurred by the United States in processing the application, including the preparation of reports and statements pursuant to the National Environmental Policy Act (42 U.S.C. 4321-4347), before the right-of-way or permit will be issued under the regulations of this part.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 1
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The regulations contained in this section do not apply to: (i) State or local governments or agencies or instrumentalities thereof where the lands will be used for governmental purposes and the lands and resources will continue to serve the general public; (ii) road use agreements or reciprocal road agreements; or (iii) Federal government agencies.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 2
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "An applicant must submit with each application a nonreturnable payment in accordance with the following schedule:",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 3
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "When an application is received, the authorized officer shall estimate the costs expected to be incurred by the United States in processing the application. If, in the judgment of the authorized officer, such costs will exceed the paragraph (a)(3) of this section, payment by an amount which is greater than the cost of maintaining actual cost records for the application review process, the authorized officer shall require the applicant to make periodic payments of the estimated reimbursable costs prior to the incurrence of such costs by the United States. Such payments may be refunded or adjusted as provided by paragraph (a)(8) of this section.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 7
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Prior to the issuance of any authorization for a right-of-way or permit incident to a right-of-way, the applicant will be required to pay additional amounts to the extent the costs of the United States have exceeded the payments required by paragraphs (a) (3) and (4) of this section.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 8
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(6)",
+            "heading": "",
+            "text": "An applicant whose application is denied shall be responsible for administrative and other costs incurred by the United States in processing its application, and such amounts as have not been paid in accordance with paragraphs (a) (3) and (4) of this section shall be due within thirty days of receipt of notice from the authorized officer of the amount due.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 9
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(7)",
+            "heading": "",
+            "text": "An applicant who withdraws its application before a decision is reached on it is responsible for costs incurred by the United States in processing such application up to the date upon which the authorized officer receives written notice of the withdrawal, and for costs subsequently incurred by the United States in terminating the application review process. Reimbursement of such costs shall be due within thirty days of receipt of notice from the authorized officer of the amount due.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 10
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(8)",
+            "heading": "",
+            "text": "If payment, as required by paragraphs (a)(4) and (b)(3) of this section exceeds actual costs to the United States, a refund may be made by the authorized officer from applicable funds, under authority of 43 U.S.C. 1374, or the authorized officer may adjust the next billing to reflect the overpayment previously received. Neither an applicant nor a holder shall set off or otherwise deduct any debt due to or any sum claimed to be owed them by the United States without the prior written approval of the authorized officer.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 11
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(9)",
+            "heading": "",
+            "text": "The authorized officer shall on request give an applicant or a prospective applicant an estimate, based on the best available cost information, of the costs which would be incurred by the United States in processing an application. However, reimbursement will not be limited to the estimate of the authorized officer if actual costs exceed the projected estimate.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 12
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(b)(1)",
+            "heading": "",
+            "text": "After issuance of a right-of-way or permit incident to a right-of-way, the holder thereof shall reimburse the United States for costs incurred by the United States in monitoring the construction, operation, maintenance, and termination of authorized facilities on the right-of-way or permit area, and for protection and rehabilitation of the lands involved.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 19
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "When a right-of-way or permit incident to a right-of-way is issued, the authorized officer shall estimate the costs, based on the best available cost information, expected to be incurred by the United States in monitoring holder activity. If such costs exceed the paragraph (b)(2) payment by an amount which is greater than the cost of maintaining actual cost records for the monitoring process, the authorized officer shall require the holder to make periodic payments of the estimated reimbursable costs prior to the incurrence of such costs by the United States. Such payments may be refunded or adjusted as provided by paragraph (a)(8) of this section.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 24
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Following termination of a right-of-way or permit incident to a right-of-way, the former holder will be required to pay additional amounts to the extent the actual costs incurred by the United States have exceeded the payments required by paragraphs (b) (2) and (3) of this section.",
+            "source_section": "14.22",
+            "source_section_title": "Reimbursement of costs.",
+            "source_passage": 25
+          }
+        ]
+      },
+      "after": {
+        "heading": "Cost recovery and application charges",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The NPS will recover all costs from applicants and permittees pursuant to 54 U.S.C. 103104, according to NPS cost recovery policy, even in the case of withdrawn or denied applications, and suspended or terminated right-of-way permits. In addition to the application charge referred to in paragraph (b) of this section, the NPS may recover other actual costs incurred in processing an application for a right-of-way permit or special use permit for construction, including, but not limited to, costs incurred from completion of required compliance and reviews, appraisal or valuation related costs, and costs incurred from monitoring or managing permittee activities during the term of a permit.",
+            "source_section": "14.7",
+            "source_section_title": "Cost recovery.",
+            "source_passage": 1
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "An applicant must pay an application charge with each application for a right-of-way permit unless this charge is waived by the NPS pursuant to NPS cost recovery policy. The application charge will include costs incurred by the NPS for review of the application to determine if it is complete. At its discretion, the NPS also may include costs incurred for initial discussions (including pre-application meetings) in the application charge.",
+            "source_section": "14.7",
+            "source_section_title": "Cost recovery.",
+            "source_passage": 2
+          }
+        ]
+      }
+    }
+  ]
+}

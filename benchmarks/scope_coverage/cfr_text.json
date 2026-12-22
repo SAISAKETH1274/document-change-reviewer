@@ -1,0 +1,719 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "HHS",
+      "editions": {
+        "before": {
+          "edition": 2023,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+          "source_sha256": "d77ed9c74909e769c7bfe1dc1e9bd28ac3c09ed025415a85ab795091d6e4d1fa"
+        },
+        "after": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+          "source_sha256": "aeff76198371f60470dceef686ecabe1995f8e217634fb631347a19232e61c95"
+        }
+      }
+    },
+    {
+      "name": "OMB",
+      "editions": {
+        "before": {
+          "edition": 2024,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+          "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+        },
+        "after": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+          "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+        }
+      }
+    },
+    {
+      "name": "CEQ",
+      "editions": {
+        "before": {
+          "edition": 2019,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+          "source_sha256": "01f7402471e7c3a96b06241c4b3bb6d41dd175b6c62a44b16c6d6d9746fb027a"
+        },
+        "after": {
+          "edition": 2021,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+          "source_sha256": "9f56b1c589b0337c7c35a6fe8b69688e7da22ec4265f9b02a0e6c497d17ebc91"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "438.362",
+      "before": {
+        "heading": "Exemption from external quality review.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Basis for exemption. The State may exempt an MCO from EQR if the following conditions are met:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The MCO has a current Medicare contract under part C of Title XVIII or under section 1876 of the Act, and a current Medicaid contract under section 1903(m) of the Act."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The two contracts cover all or part of the same geographic area within the State."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The Medicaid contract has been in effect for at least 2 consecutive years before the effective date of the exemption and during those 2 years the MCO has been subject to EQR under this part, and found to be performing acceptably for the quality, timeliness, and access to health care services it provides to Medicaid beneficiaries."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Information on exempted MCOs. When the State exercises this option, the State must obtain either of the following:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Information on Medicare review findings. Each year, the State must obtain from each MCO that it exempts from EQR the most recent Medicare review findings reported on the MCO including—"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "All data, correspondence, information, and findings pertaining to the MCO's compliance with Medicare standards for access, quality assessment and performance improvement, health services, or delegation of these activities."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "All measures of the MCO's performance."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The findings and results of all performance improvement projects pertaining to Medicare enrollees."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Medicare information from a private, national accrediting organization that CMS approves and recognizes for Medicare Advantage Organization deeming. (i) If an exempted MCO has been reviewed by a private accrediting organization, the State must require the MCO to provide the State with a copy of all findings pertaining to its most recent accreditation review if that review has been used for either of the following purposes:"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(A)",
+            "heading": "",
+            "text": "To fulfill certain requirements for Medicare external review under subpart D of part 422 of this chapter."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(B)",
+            "heading": "",
+            "text": "To deem compliance with Medicare requirements, as provided in § 422.156 of this chapter."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "These findings must include, but need not be limited to, accreditation review results of evaluation of compliance with individual accreditation standards, noted deficiencies, corrective action plans, and summaries of unmet accreditation requirements."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Identification of exempted MCOs. The State must annually identify, on the website required under § 438.10(c)(3) and in the same location where the EQR technical reports are posted in accordance with § 438.364(c)(2)(i), the names of the MCOs exempt from external quality review by the State, including the beginning date of the current exemption period, or that no MCOs are exempt, as appropriate."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Exemption from external quality review.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Basis for exemption. The State may exempt an MCO from EQR if the following conditions are met:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The MCO has a current Medicare contract under part C of Title XVIII or under section 1876 of the Act, and a current Medicaid contract under section 1903(m) of the Act."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The two contracts cover all or part of the same geographic area within the State."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The Medicaid contract has been in effect for at least 2 consecutive years before the effective date of the exemption and during those 2 years the MCO has been subject to EQR under this part, and found to be performing acceptably for the quality, timeliness, and access to health care services it provides to Medicaid beneficiaries."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Information on exempted MCOs. When the State exercises this option, the State must obtain either of the following:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Information on Medicare review findings. Each year, the State must obtain from each MCO that it exempts from EQR the most recent Medicare review findings reported on the MCO including—"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "All data, correspondence, information, and findings pertaining to the MCO's compliance with Medicare standards for access, quality assessment and performance improvement, health services, or delegation of these activities."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "All measures of the MCO's performance."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The findings and results of all performance improvement projects pertaining to Medicare enrollees."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Medicare information from a private accrediting organization. (i) If an exempted MCO has been reviewed by a private accrediting organization, the State must require the MCO to provide the State with a copy of all findings pertaining to its most recent accreditation review if that review has been used to fulfill certain requirements for Medicare external review under subpart D of part 422 of this chapter."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "These findings must include, but need not be limited to, accreditation review results of evaluation of compliance with individual accreditation standards, noted deficiencies, corrective action plans, and summaries of unmet accreditation requirements."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Identification of exempted MCOs. The State must annually identify, on the website required under § 438.10(c)(3) and in the same location where the EQR technical reports are posted in accordance with § 438.364(c)(2)(i), the names of the MCOs exempt from external quality review by the State, including the beginning date of the current exemption period, or that no MCOs are exempt, as appropriate."
+          }
+        ]
+      }
+    },
+    {
+      "section": "457.1170",
+      "before": {
+        "heading": "Program specific review process: Continuation of enrollment.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2023/title-42/CFR-2023-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "A State must ensure the opportunity for continuation of enrollment pending the completion of review of a suspension or termination of enrollment, including a decision to disenroll for failure to pay cost sharing."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Program specific review process: Continuation of enrollment.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-42/CFR-2024-title42-vol4.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "A State must ensure the opportunity for continuation of enrollment and benefits pending the completion of review of the following:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "A suspension or termination of enrollment, including a decision to disenroll for failure to pay cost sharing; and"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "A failure to make a timely determination of eligibility at application and renewal."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.202",
+      "before": {
+        "heading": "Program planning and design.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "The Federal awarding agency must design a program and create an Assistance Listing before announcing the Notice of Funding Opportunity. The program must be designed with clear goals and objectives that facilitate the delivery of meaningful results consistent with the Federal authorizing legislation of the program. Program performance shall be measured based on the goals and objectives developed during program planning and design. See § 200.301 for more information on performance measurement. Performance measures may differ depending on the type of program. The program must align with the strategic goals and objectives within the Federal awarding agency's performance plan and should support the Federal awarding agency's performance measurement, management, and reporting as required by Part 6 of OMB Circular A-11 (Preparation, Submission, and Execution of the Budget). The program must also be designed to align with the Program Management Improvement Accountability Act (Pub. L. 114-264)."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Program planning and design.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The Federal agency must design a program and create an Assistance Listing before announcing the Notice of Funding Opportunity. A program must be designed:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "With clear goals and objectives that provide meaningful results and be consistent with the Federal authorizing legislation of the program;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "To measure performance based on the goals and objectives developed during program planning and design. Performance measures may differ depending on the type of program. See § 200.301 for more information on performance measurement;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "To align with the strategic goals and objectives within the Federal agency's performance plan and support the Federal agency's performance measurement, management, customer service initiatives, and reporting as required by Part 6 of OMB Circular A-11 (Preparation, Submission, and Execution of the Budget);"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "To align with the Program Management Improvement Accountability Act (Pub. L. 114-264) as well as the Foundations for Evidence-Based Policymaking Act (Pub. L. 115-435), as applicable; and"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "To encourage applicants to engage, when practicable, during the design phase, members of the community that will benefit from or be impacted by a program."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Federal agencies should develop programs in consultation with communities benefiting from or impacted by the program. In addition, Federal agencies should consider available data, evidence, and evaluation results from past programs and make every effort to extend eligibility requirements to all potential applicants. Federal agencies are encouraged to coordinate with other agencies during program planning and design, particularly when the goals and objectives of a program or project align with those of other agencies."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.331",
+      "before": {
+        "heading": "Subrecipient and contractor determinations.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "The non-Federal entity may concurrently receive Federal awards as a recipient, a subrecipient, and a contractor, depending on the substance of its agreements with Federal awarding agencies and pass-through entities. Therefore, a pass-through entity must make case-by-case determinations whether each agreement it makes for the disbursement of Federal program funds casts the party receiving the funds in the role of a subrecipient or a contractor. The Federal awarding agency may supply and require recipients to comply with additional guidance to support these determinations provided such guidance does not conflict with this section."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Subrecipients. A subaward is for the purpose of carrying out a portion of a Federal award and creates a Federal assistance relationship with the subrecipient. See definition for Subaward in § 200.1 of this part. Characteristics which support the classification of the non-Federal entity as a subrecipient include when the non-Federal entity:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Determines who is eligible to receive what Federal assistance;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Has its performance measured in relation to whether objectives of a Federal program were met;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Has responsibility for programmatic decision-making;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Is responsible for adherence to applicable Federal program requirements specified in the Federal award; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "In accordance with its agreement, uses the Federal funds to carry out a program for a public purpose specified in authorizing statute, as opposed to providing goods or services for the benefit of the pass-through entity."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Contractors. A contract is for the purpose of obtaining goods and services for the non-Federal entity's own use and creates a procurement relationship with the contractor. See the definition of contract in § 200.1 of this part. Characteristics indicative of a procurement relationship between the non-Federal entity and a contractor are when the contractor:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Provides the goods and services within normal business operations;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Provides similar goods or services to many different purchasers;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Normally operates in a competitive environment;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Provides goods or services that are ancillary to the operation of the Federal program; and"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Is not subject to compliance requirements of the Federal program as a result of the agreement, though similar requirements may apply for other reasons."
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Use of judgment in making determination. In determining whether an agreement between a pass-through entity and another non-Federal entity casts the latter as a subrecipient or a contractor, the substance of the relationship is more important than the form of the agreement. All of the characteristics listed above may not be present in all cases, and the pass-through entity must use judgment in classifying each agreement as a subaward or a procurement contract."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Subrecipient and contractor determinations.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "An entity may concurrently receive Federal awards as a recipient, a subrecipient, and a contractor. The pass-through entity is responsible for making case-by-case determinations to determine whether the entity receiving Federal funds is a subrecipient or a contractor. The Federal agency may require the pass-through entity to comply with additional guidance to make these determinations, provided such guidance does not conflict with this section. The Federal agency does not have a direct legal relationship with subrecipients or contractors of any tier; however, the Federal agency is responsible for monitoring the pass-through entity's oversight of first-tier subrecipients. All of the characteristics listed below may not be present in all cases, and some characteristics from both categories may be present at the same time. No single factor or any combination of factors is necessarily determinative. The pass-through entity must use judgment in classifying each agreement as a subaward or a procurement contract. In making this determination, the substance of the relationship is more important than the form of the agreement."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Subrecipients. A subaward is for the purpose of carrying out a portion of the Federal award and creates a Federal financial assistance relationship with a subrecipient. See the definition of Subaward in § 200.1. Characteristics that support the classification of the entity as a subrecipient include, but are not limited to, when the entity:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Determines who is eligible to receive what Federal assistance;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Has its performance measured in relation to whether the objectives of a Federal program were met;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Has responsibility for programmatic decision-making;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Is responsible for adherence to applicable Federal program requirements specified in the Federal award; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Implements a program for a public purpose specified in authorizing statute, as opposed to providing goods or services for the benefit of the pass-through entity."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Contractors. A contract is for the purpose of obtaining goods and services for the recipient's or subrecipient's use and creates a procurement relationship with a contractor. See the definition of contract in § 200.1. Characteristics that support a procurement relationship between the recipient or subrecipient and a contractor include, but are not limited to, when the contractor:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Provides the goods and services within normal business operations;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Provides similar goods or services to many different purchasers;"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Normally operates in a competitive environment;"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Provides goods or services that are ancillary to the implementation of a Federal program; and"
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "Is not subject to compliance requirements of a Federal program as a result of the agreement. However, similar requirements may apply for other reasons."
+          }
+        ]
+      }
+    },
+    {
+      "section": "1505.2",
+      "before": {
+        "heading": "Record of decision in cases requiring environmental impact statements.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2019/title-40/CFR-2019-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "At the time of its decision (§ 1506.10) or, if appropriate, its recommendation to Congress, each agency shall prepare a concise public record of decision. The record, which may be integrated into any other record prepared by the agency, including that required by OMB Circular A-95 (Revised), part I, sections 6(c) and (d), and part II, section 5(b)(4), shall:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "State what the decision was."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Identify all alternatives considered by the agency in reaching its decision, specifying the alternative or alternatives which were considered to be environmentally preferable. An agency may discuss preferences among alternatives based on relevant factors including economic and technical considerations and agency statutory missions. An agency shall identify and discuss all such factors including any essential considerations of national policy which were balanced by the agency in making its decision and state how those considerations entered into its decision."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "State whether all practicable means to avoid or minimize environmental harm from the alternative selected have been adopted, and if not, why they were not. A monitoring and enforcement program shall be adopted and summarized where applicable for any mitigation."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Record of decision in cases requiring environmental impact statements.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2021/title-40/CFR-2021-title40-vol37.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "At the time of its decision (§ 1506.11 of this chapter) or, if appropriate, its recommendation to Congress, each agency shall prepare and timely publish a concise public record of decision or joint record of decision. The record, which each agency may integrate into any other record it prepares, shall:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "State the decision."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Identify alternatives considered by the agency in reaching its decision, specifying the alternative or alternatives considered environmentally preferable. An agency may discuss preferences among alternatives based on relevant factors including economic and technical considerations and agency statutory missions. An agency shall identify and discuss all such factors, including any essential considerations of national policy, that the agency balanced in making its decision and state how those considerations entered into its decision."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "State whether the agency has adopted all practicable means to avoid or minimize environmental harm from the alternative selected, and if not, why the agency did not. The agency shall adopt and summarize, where applicable, a monitoring and enforcement program for any enforceable mitigation requirements or commitments."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Informed by the summary of the submitted alternatives, information, and analyses in the final environmental impact statement (§ 1502.17(b) of this chapter), together with any other material in the record that he or she determines to be relevant, the decision maker shall certify in the record of decision that the agency has considered all of the alternatives, information, analyses, and objections submitted by State, Tribal, and local governments and public commenters for consideration by the lead and cooperating agencies in developing the environmental impact statement. Agency environmental impact statements certified in accordance with this section are entitled to a presumption that the agency has considered the submitted alternatives, information, and analyses, including the summary thereof, in the final environmental impact statement (§ 1502.17(b))."
+          }
+        ]
+      }
+    }
+  ]
+}

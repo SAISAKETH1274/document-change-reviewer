@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "cases": {
+    "1206.200": {
+      "matches": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          1
+        ]
+      ],
+      "added": [],
+      "removed": [
+        4
+      ],
+      "rewritten": [],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25181.htm",
+      "note": "The final explanation identifies former §§1206.201–203 as duplicative of the new section or other applicable law. In this excerpt the revised §1206.200 retains the public records and electronic reading-room material from former §§1206.200–202; the former §1206.203 incorporation-by-reference rule is absent from the replacement. This uses a distinct subpart from the first NASA evaluation, with the same rulemaking."
+    },
+    "1401.22": {
+      "matches": [
+        [
+          [
+            1,
+            3
+          ],
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "added": [],
+      "removed": [
+        2
+      ],
+      "rewritten": [
+        4,
+        5
+      ],
+      "annotation_source": "https://www.govinfo.gov/content/pkg/FR-2021-09-28/html/2021-19906.htm",
+      "note": "Former submission and reasonable-description sections contribute to revised §1401.22. The former §1401.32 logging and envelope-labeling requirements are absent from this excerpt. Appeals and fees are separate rewritten controls. Other parts of the 2021 amendment are outside this excerpt."
+    }
+  }
+}

@@ -1,0 +1,1611 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "before": {
+      "edition": 2024,
+      "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-2/CFR-2024-title2-vol1.xml",
+      "source_sha256": "8f386b7b37ee40a69519eb2f55730cb465d1f8b0a36f7dd5865bf9b0c4331e9f"
+    },
+    "after": {
+      "edition": 2025,
+      "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-2/CFR-2025-title2-vol1.xml",
+      "source_sha256": "cabc2187266483d09b6cd3cd4351c7d0fadd32bfda8417e9735fd6159b9f149c"
+    }
+  },
+  "cases": [
+    {
+      "section": "200.100",
+      "before": {
+        "heading": "Purpose.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.100",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Purpose. (1) This part establishes uniform administrative requirements, cost principles, and audit requirements for Federal awards to non-Federal entities, as described in § 200.101. Federal awarding agencies must not impose additional or inconsistent requirements, except as provided in §§ 200.102 and 200.211, or unless specifically required by Federal statute, regulation, or Executive order."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "This part provides the basis for a systematic and periodic collection and uniform submission by Federal agencies of information on all Federal financial assistance programs to the Office of Management and Budget (OMB). It also establishes Federal policies related to the delivery of this information to the public, including through the use of electronic media. It prescribes the manner in which General Services Administration (GSA), OMB, and Federal agencies that administer Federal financial assistance programs are to carry out their statutory responsibilities under the Federal Program Information Act (31 U.S.C. 6101-6106)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Administrative requirements. Subparts B through D of this part set forth the uniform administrative requirements for grant and cooperative agreements, including the requirements for Federal awarding agency management of Federal grant programs before the Federal award has been made, and the requirements Federal awarding agencies may impose on non-Federal entities in the Federal award."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Cost principles. Subpart E of this part establishes principles for determining the allowable costs incurred by non-Federal entities under Federal awards. The principles are for the purpose of cost determination and are not intended to identify the circumstances or dictate the extent of Federal Government participation in the financing of a particular program or project. The principles are designed to provide that Federal awards bear their fair share of cost recognized under these principles except where restricted or prohibited by statute."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Single Audit Requirements and Audit Follow-up. Subpart F of this part is issued pursuant to the Single Audit Act Amendments of 1996, (31 U.S.C. 7501-7507). It sets forth standards for obtaining consistency and uniformity among Federal agencies for the audit of non-Federal entities expending Federal awards. These provisions also provide the policies and procedures for Federal awarding agencies and pass-through entities when using the results of these audits."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Guidance on challenges and prizes. For OMB guidance to Federal awarding agencies on challenges and prizes, please see memo M-10-11 Guidance on the Use of Challenges and Prizes to Promote Open Government, issued March 8, 2010, or its successor."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Purpose.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.100",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Purpose. (1) This part establishes uniform administrative requirements, cost principles, and audit requirements for Federal awards. Federal agencies must not impose additional requirements except as allowed in §§ 200.102, 200.211, or unless specifically required by Federal statute, regulation, or Executive order."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "This part provides Federal agencies with the policy for collecting and submitting information on all Federal financial assistance programs to the Office of Management and Budget (OMB) and communicating this information to the public. It also establishes Federal policies related to the delivery of this information to the public, including through the use of electronic media. It also sets forth how the General Services Administration (GSA), OMB, and Federal agencies implement the Federal Program Information Act (31 U.S.C. 6101-6106)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Administrative requirements. Subparts B through D set forth the uniform administrative requirements for Federal financial assistance. This includes establishing requirements for Federal agencies management of Federal financial assistance programs before a Federal award is made, and requirements that Federal agencies may impose on recipients and subrecipients throughout the lifecycle of a Federal award."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Cost principles. Subpart E establishes principles for determining allowable costs incurred by recipients and subrecipients under Federal awards. These principles are for the purpose of cost determination. They do not address the circumstances nor dictate the extent of Federal Government funding of a particular program or project."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Single Audit Requirements and Audit Follow-up. Subpart F is issued pursuant to the Single Audit Act Amendments of 1996 (31 U.S.C. 7501-7507). Subpart F sets forth the standards for achieving consistency and uniformity among Federal agencies for the audit of non-Federal entities expending Federal awards. Subpart F also provides the policies and procedures for Federal agencies or pass-through entities when using the results of these audits."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.102",
+      "before": {
+        "heading": "Exceptions.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.102",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "With the exception of subpart F of this part, OMB may allow exceptions for classes of Federal awards or non-Federal entities subject to the requirements of this part when exceptions are not prohibited by statute. In the interest of maximum uniformity, exceptions from the requirements of this part will be permitted as described in this section."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Exceptions on a case-by-case basis for individual non-Federal entities may be authorized by the Federal awarding agency or cognizant agency for indirect costs, except where otherwise required by law or where OMB or other approval is expressly required by this part."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The Federal awarding agency may adjust requirements to a class of Federal awards or non-Federal entities when approved by OMB, or when required by Federal statutes or regulations, except for the requirements in subpart F of this part. A Federal awarding agency may apply less restrictive requirements when making fixed amount awards as defined in subpart A of this part, except for those requirements imposed by statute or in subpart F of this part."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Federal awarding agencies may request exceptions in support of innovative program designs that apply a risk-based, data-driven framework to alleviate select compliance requirements and hold recipients accountable for good performance. See also § 200.206."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Exceptions.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.102",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "OMB class exceptions. Except for subpart F, OMB may allow exceptions from requirements of this part for classes of Federal awards, recipients, or subrecipients when the exceptions are not prohibited by statute. For example, Federal agencies may request exceptions in support of innovative program designs that apply a risk-based, data-driven framework to alleviate select compliance requirements and hold recipients accountable for good performance. See also § 200.206. Federal agencies may also request exceptions in emergency situations. When OMB allows an exception to requirements of this part, the Federal agency remains responsible for ensuring the exception is applied to Federal awards in a manner consistent with Federal statutes and regulations."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Statutory and regulatory exceptions. A Federal agency may adjust requirements to a class of Federal awards, recipients, or subrecipients when required by Federal statutes or regulations, except for the requirements in subpart F. Except for provisions in subpart F, when a Federal statute requires exceptions to requirements of this part for a class of Federal awards, recipients, or subrecipients, a Federal agency does not need OMB approval to allow those exceptions. See also § 200.106."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Federal agency exceptions. Federal agencies may allow exceptions to requirements of this part on a case-by-case basis for individual Federal awards, recipients, or subrecipients, except when the exceptions are prohibited by law or other approval is expressly required by this part. Only the cognizant agency for indirect costs may authorize exceptions related to cost allocation plans or indirect cost rate proposals. A Federal agency may also apply less restrictive requirements when issuing fixed amount awards (see § 200.1), except for those requirements imposed by statute or in subpart F."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.105",
+      "before": {
+        "heading": "Effect on other issuances.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.105",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Superseding inconsistent requirements. For Federal awards subject to this part, all administrative requirements, program manuals, handbooks and other non-regulatory materials that are inconsistent with the requirements of this part must be superseded upon implementation of this part by the Federal agency, except to the extent they are required by statute or authorized in accordance with the provisions in § 200.102."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Imposition of requirements on recipients. Agencies may impose legally binding requirements on recipients only through the notice and public comment process through an approved agency process, including as authorized by this part, other statutes or regulations, or as incorporated into the terms of a Federal award."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Effect on other issuances.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.105",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Superseding inconsistent requirements. For Federal awards made subject to this part by a Federal agency, this part takes precedence over any administrative requirements, program manuals, handbooks, and other non-regulatory materials that are inconsistent with the requirements of this part upon implementation by the Federal agency, except to the extent that they are required by statute or authorized in accordance with § 200.102."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Imposition of requirements on recipients. Agencies may only impose legally binding requirements on recipients and subrecipients through:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Notice and public comment procedures through an approved agency process, including as authorized by this part, other statutes, or regulations; or"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Incorporating requirements into the terms and conditions of a Federal award as permitted by Federal statute, regulation, or this part."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.111",
+      "before": {
+        "heading": "English language.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.111",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "All Federal financial assistance announcements and Federal award information must be in the English language. Applications must be submitted in the English language and must be in the terms of U.S. dollars. If the Federal awarding agency receives applications in another currency, the Federal awarding agency will evaluate the application by converting the foreign currency to United States currency using the date specified for receipt of the application."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Non-Federal entities may translate the Federal award and other documents into another language. In the event of inconsistency between any terms and conditions of the Federal award and any translation into another language, the English language meaning will control. Where a significant portion of the non-Federal entity's employees who are working on the Federal award are not fluent in English, the non-Federal entity must provide the Federal award in English and the language(s) with which employees are more familiar."
+          }
+        ]
+      },
+      "after": {
+        "heading": "English language.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.111",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "All Federal financial assistance announcements, applications, and Federal award information should be in the English language and must be in terms of U.S. dollars. However, Federal agencies, recipients, and subrecipients may issue or translate a Federal award or other documents into another language. A Federal agency may translate formal or informal announcements of the availability of Federal funding through a financial assistance program, such as a notice of funding opportunity, when translations may serve to increase the pool of applicants or the participation of a specific community (for example, programs administered in foreign countries where the primary language is not English). Federal agencies must maintain an official controlling English version of the Federal financial assistance announcement and the Federal award, including the terms and conditions."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 1,
+            "xml_segment": 2,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Applications, reports, and official correspondence may be submitted in languages other than English if specified in the notice of funding opportunity or the terms and conditions of the Federal award."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "In the event of inconsistency between English and another language, the English language meaning will control. When a significant portion of the recipient's or subrecipient's employees administering a Federal award are not fluent in English, the Federal award should be provided in English and the language(s) with which employees are more familiar."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.216",
+      "before": {
+        "heading": "Prohibition on certain telecommunications and video surveillance services or equipment.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.216",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Recipients and subrecipients are prohibited from obligating or expending loan or grant funds to:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Procure or obtain;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Extend or renew a contract to procure or obtain; or"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Enter into a contract (or extend or renew a contract) to procure or obtain equipment, services, or systems that uses covered telecommunications equipment or services as a substantial or essential component of any system, or as critical technology as part of any system. As described in Public Law 115-232, section 889, covered telecommunications equipment is telecommunications equipment produced by Huawei Technologies Company or ZTE Corporation (or any subsidiary or affiliate of such entities)."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "For the purpose of public safety, security of government facilities, physical security surveillance of critical infrastructure, and other national security purposes, video surveillance and telecommunications equipment produced by Hytera Communications Corporation, Hangzhou Hikvision Digital Technology Company, or Dahua Technology Company (or any subsidiary or affiliate of such entities)."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Telecommunications or video surveillance services provided by such entities or using such equipment."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Telecommunications or video surveillance equipment or services produced or provided by an entity that the Secretary of Defense, in consultation with the Director of the National Intelligence or the Director of the Federal Bureau of Investigation, reasonably believes to be an entity owned or controlled by, or otherwise connected to, the government of a covered foreign country."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "In implementing the prohibition under Public Law 115-232, section 889, subsection (f), paragraph (1), heads of executive agencies administering loan, grant, or subsidy programs shall prioritize available funding and technical support to assist affected businesses, institutions and organizations as is reasonably necessary for those affected entities to transition from covered communications equipment and services, to procure replacement equipment and services, and to ensure that communications service to users and customers is sustained."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "See Public Law 115-232, section 889 for additional information."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "See also § 200.471."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Prohibition on certain telecommunications and video surveillance equipment or services.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.216",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Recipients and subrecipients are prohibited from obligating or expending loan or grant funds to:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Procure or obtain covered telecommunications equipment or services;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Extend or renew a contract to procure or obtain covered telecommunications equipment or services; or"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Enter into a contract (or extend or renew a contract) to procure or obtain covered telecommunications equipment or services."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "As described in section 889 of Public Law 115-232, “covered telecommunications equipment or services” means any of the following:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Telecommunications equipment produced by Huawei Technologies Company or ZTE Corporation (or any subsidiary or affiliate of such entities);"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "For the purpose of public safety, security of government facilities, physical security surveillance of critical infrastructure, and other national security purposes, video surveillance and telecommunications equipment produced by Hytera Communications Corporation, Hangzhou Hikvision Digital Technology Company, or Dahua Technology Company (or any subsidiary or affiliate of such entities);"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Telecommunications or video surveillance services provided by such entities or using such equipment;"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Telecommunications or video surveillance equipment or services produced or provided by an entity that the Secretary of Defense, in consultation with the Director of the National Intelligence or the Director of the Federal Bureau of Investigation, reasonably believes to be an entity owned or controlled by, or otherwise connected to, the government of a covered foreign country;"
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "For the purposes of this section, “covered telecommunications equipment or services” also include systems that use covered telecommunications equipment or services as a substantial or essential component of any system, or as critical technology as part of any system."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "In implementing the prohibition under section 889 of Public Law 115-232, heads of executive agencies administering loan, grant, or subsidy programs must prioritize available funding and technical support to assist affected businesses, institutions, and organizations as is reasonably necessary for those affected entities to transition from covered telecommunications equipment or services, to procure replacement equipment or services, and to ensure that communications service to users and customers is sustained."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "When the recipient or subrecipient accepts a loan or grant, it is certifying that it will comply with the prohibition on covered telecommunications equipment and services in this section. The recipient or subrecipient is not required to certify that funds will not be expended on covered telecommunications equipment or services beyond the certification provided upon accepting the loan or grant and those provided upon submitting payment requests and financial reports."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "For additional information, see section 889 of Public Law 115-232 and § 200.471."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.300",
+      "before": {
+        "heading": "Statutory and national policy requirements.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.300",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The Federal awarding agency must manage and administer the Federal award in a manner so as to ensure that Federal funding is expended and associated programs are implemented in full accordance with the U.S. Constitution, Federal Law, and public policy requirements: Including, but not limited to, those protecting free speech, religious liberty, public welfare, the environment, and prohibiting discrimination. The Federal awarding agency must communicate to the non-Federal entity all relevant public policy requirements, including those in general appropriations provisions, and incorporate them either directly or by reference in the terms and conditions of the Federal award."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The non-Federal entity is responsible for complying with all requirements of the Federal award. For all Federal awards, this includes the provisions of FFATA, which includes requirements on executive compensation, and also requirements implementing the Act for the non-Federal entity at 2 CFR parts 25 and 170. See also statutory requirements for whistleblower protections at 10 U.S.C. 2409, 41 U.S.C. 4712, and 10 U.S.C. 2324, 41 U.S.C. 4304 and 4310."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Statutory and national policy requirements.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.300",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The Federal agency or pass-through entity must manage and administer the Federal award in a manner so as to ensure that Federal funding is expended and associated programs are implemented in full accordance with the U.S. Constitution, applicable Federal statutes and regulations—including provisions protecting free speech, religious liberty, public welfare, and the environment, and those prohibiting discrimination—and the requirements of this part. The Federal agency or pass-through entity must communicate to a recipient or subrecipient all relevant requirements, including those contained in general appropriations provisions, and incorporate them directly or by reference in the terms and conditions of the Federal award."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "In administering Federal awards that are subject to a Federal statute prohibiting discrimination based on sex, the Federal agency or pass-through entity must ensure that the award is administered in a way that does not unlawfully discriminate based on sexual orientation or gender identity if the statute's prohibition on sex discrimination encompasses discrimination based on sexual orientation and gender identity consistent with the Supreme Court's reasoning in Bostock v. Clayton County, 140 S. Ct. 1731 (2020)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "In administering awards in accordance with the U.S. Constitution, the Federal agency must take account of the heightened constitutional scrutiny that may apply under the Constitution's Equal Protection guarantee for government action that provides differential treatment based on protected characteristics."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.304",
+      "before": {
+        "heading": "Bonds.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.304",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "The Federal awarding agency may include a provision on bonding, insurance, or both in the following circumstances:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Where the Federal Government guarantees or insures the repayment of money borrowed by the recipient, the Federal awarding agency, at its discretion, may require adequate bonding and insurance if the bonding and insurance requirements of the non-Federal entity are not deemed adequate to protect the interest of the Federal Government."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The Federal awarding agency may require adequate fidelity bond coverage where the non-Federal entity lacks sufficient coverage to protect the Federal Government's interest."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Where bonds are required in the situations described above, the bonds must be obtained from companies holding certificates of authority as acceptable sureties, as prescribed in 31 CFR part 223."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Bonds.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.304",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Where the Federal Government guarantees or insures the repayment of money borrowed by the recipient, the Federal agency may require adequate bonding and insurance if the bonding and insurance requirements of the recipient are not deemed adequate to protect the interest of the Federal Government."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The Federal agency may require adequate fidelity bond coverage where the recipient lacks coverage to protect the interest of the Federal Government."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Where bonds, insurance, or both are required in the situations described above, the bonds and insurance must be obtained from companies holding certificates of authority issued by the U.S. Department of Treasury (see 31 CFR part 223)."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.307",
+      "before": {
+        "heading": "Program income.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.307",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General. Non-Federal entities are encouraged to earn income to defray program costs where appropriate."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Cost of generating program income. If authorized by Federal regulations or the Federal award, costs incidental to the generation of program income may be deducted from gross income to determine program income, provided these costs have not been charged to the Federal award."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Governmental revenues. Taxes, special assessments, levies, fines, and other such revenues raised by a non-Federal entity are not program income unless the revenues are specifically identified in the Federal award or Federal awarding agency regulations as program income."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Property. Proceeds from the sale of real property, equipment, or supplies are not program income; such proceeds will be handled in accordance with the requirements of the Property Standards §§ 200.311, 200.313, and 200.314, or as specifically identified in Federal statutes, regulations, or the terms and conditions of the Federal award."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Use of program income. If the Federal awarding agency does not specify in its regulations or the terms and conditions of the Federal award, or give prior approval for how program income is to be used, paragraph (e)(1) of this section must apply. For Federal awards made to IHEs and nonprofit research institutions, if the Federal awarding agency does not specify in its regulations or the terms and conditions of the Federal award how program income is to be used, paragraph (e)(2) of this section must apply. In specifying alternatives to paragraphs (e)(1) and (2) of this section, the Federal awarding agency may distinguish between income earned by the recipient and income earned by subrecipients and between the sources, kinds, or amounts of income. When the Federal awarding agency authorizes the approaches in paragraphs (e)(2) and (3) of this section, program income in excess of any amounts specified must also be deducted from expenditures."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Deduction. Ordinarily program income must be deducted from total allowable costs to determine the net allowable costs. Program income must be used for current costs unless the Federal awarding agency authorizes otherwise. Program income that the non-Federal entity did not anticipate at the time of the Federal award must be used to reduce the Federal award and non-Federal entity contributions rather than to increase the funds committed to the project."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Addition. With prior approval of the Federal awarding agency (except for IHEs and nonprofit research institutions, as described in this paragraph (e)) program income may be added to the Federal award by the Federal agency and the non-Federal entity. The program income must be used for the purposes and under the conditions of the Federal award."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Cost sharing or matching. With prior approval of the Federal awarding agency, program income may be used to meet the cost sharing or matching requirement of the Federal award. The amount of the Federal award remains the same."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Income after the period of performance. There are no Federal requirements governing the disposition of income earned after the end of the period of performance for the Federal award, unless the Federal awarding agency regulations or the terms and conditions of the Federal award provide otherwise. The Federal awarding agency may negotiate agreements with recipients regarding appropriate uses of income earned after the period of performance as part of the grant closeout process. See also § 200.344."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "License fees and royalties. Unless the Federal statute, regulations, or terms and conditions for the Federal award provide otherwise, the non-Federal entity is not accountable to the Federal awarding agency with respect to program income earned from license fees and royalties for copyrighted material, patents, patent applications, trademarks, and inventions made under a Federal award to which 37 CFR part 401 is applicable."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Program income.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.307",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "General. The recipient or subrecipient is encouraged to earn income to defray program costs when appropriate. Program income must be used for the original purpose of the Federal award. Program income earned during the period of performance may only be used for costs incurred during the period of performance or allowable closeout costs. See § 200.472(b). Program income must be expended prior to requesting additional Federal funds. Program income exceeding amounts specified in the Federal award may be added to or deducted from the total allowable costs in accordance with the terms and conditions of the Federal award."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Use of program income. There are three methods of applying program income: deduction; addition; and cost-sharing. The Federal agency should specify what program income method(s) will be used in the terms and conditions of the Federal award. The deduction method will be used if the Federal agency does not specify a method for applying program income. When no program income method is specified in the Federal award, prior approval is required to use the addition or cost sharing methods. However, the addition method will be used when no method is specified for awards made to institutions of higher education (IHE) and nonprofit research institutions. In specifying alternatives to the deduction and addition methods, the Federal agency may distinguish between income earned by the recipient and income earned by subrecipients as well as between the sources, kinds, or amounts of income."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Deduction. Program income is deducted from the total allowable costs, reducing the overall total amount of the Federal award."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Addition. Program income is added to the total allowable costs, increasing the overall total amount of the Federal award."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Cost sharing. Program income is used to meet the Federal award's cost sharing requirement."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Income after the period of performance. There are no requirements governing the disposition of program income earned after the end of the period of performance of the Federal award unless stipulated in the Federal agency regulations or the terms and conditions of the Federal award. The Federal agency may negotiate agreements with recipients regarding appropriate uses of income earned after the end of the period of performance as part of the closeout process. See § 200.344."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Cost of generating program income. If authorized by Federal regulations or the Federal award, costs incidental to generating program income may be deducted from gross income to determine program income, provided these costs have not been charged to the Federal award."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Not considered program income. The following are not considered program income unless specified in Federal statutes, regulations, or the terms and conditions of the Federal award:"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Governmental revenues. Taxes, special assessments, levies, fines, and similar revenues the recipient or subrecipient raised."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Property. Proceeds from the sale of real property, equipment, or supplies. The proceeds must be handled in accordance with the requirements of the Property Standards of §§ 200.311, 200.313, 200.314, or as explicitly identified in Federal statutes, regulations, or the terms and conditions of the Federal award."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "License fees and royalties. License fees and royalties for copyrighted material, patents, patent applications, trademarks, and inventions made under the Federal award subject to 37 CFR part 401."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.324",
+      "before": {
+        "heading": "Contract cost and price.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.324",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The non-Federal entity must perform a cost or price analysis in connection with every procurement action in excess of the Simplified Acquisition Threshold including contract modifications. The method and degree of analysis is dependent on the facts surrounding the particular procurement situation, but as a starting point, the non-Federal entity must make independent estimates before receiving bids or proposals."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "The non-Federal entity must negotiate profit as a separate element of the price for each contract in which there is no price competition and in all cases where cost analysis is performed. To establish a fair and reasonable profit, consideration must be given to the complexity of the work to be performed, the risk borne by the contractor, the contractor's investment, the amount of subcontracting, the quality of its record of past performance, and industry profit rates in the surrounding geographical area for similar work."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Costs or prices based on estimated costs for contracts under the Federal award are allowable only to the extent that costs incurred or cost estimates included in negotiated prices would be allowable for the non-Federal entity under subpart E of this part. The non-Federal entity may reference its own cost principles that comply with the Federal cost principles."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The cost plus a percentage of cost and percentage of construction cost methods of contracting must not be used."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Contract cost and price.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.324",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The recipient or subrecipient must perform a cost or price analysis for every procurement transaction, including contract modifications, in excess of the simplified acquisition threshold. The method and degree of analysis conducted depend on the facts surrounding the particular procurement transaction. For example, the recipient or subrecipient should consider potential workforce impacts in their analysis if the procurement transaction will displace public sector employees. However, as a starting point, the recipient or subrecipient must make independent estimates before receiving bids or proposals."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Costs or prices based on estimated costs for contracts under the Federal award are allowable only to the extent that the costs incurred or cost estimates included in negotiated prices would be allowable for the recipient or subrecipient under subpart E of this part. The recipient or subrecipient may reference its own cost principles as long as they comply with subpart E of this part."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The recipient or subrecipient must not use the “cost plus a percentage of cost” and “percentage of construction costs” methods of contracting."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.337",
+      "before": {
+        "heading": "Access to records.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.337",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Records of non-Federal entities. The Federal awarding agency, Inspectors General, the Comptroller General of the United States, and the pass-through entity, or any of their authorized representatives, must have the right of access to any documents, papers, or other records of the non-Federal entity which are pertinent to the Federal award, in order to make audits, examinations, excerpts, and transcripts. The right also includes timely and reasonable access to the non-Federal entity's personnel for the purpose of interview and discussion related to such documents."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Extraordinary and rare circumstances. Only under extraordinary and rare circumstances would such access include review of the true name of victims of a crime. Routine monitoring cannot be considered extraordinary and rare circumstances that would necessitate access to this information. When access to the true name of victims of a crime is necessary, appropriate steps to protect this sensitive information must be taken by both the non-Federal entity and the Federal awarding agency. Any such access, other than under a court order or subpoena pursuant to a bona fide confidential investigation, must be approved by the head of the Federal awarding agency or delegate."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Expiration of right of access. The rights of access in this section are not limited to the required retention period but last as long as the records are retained. Federal awarding agencies and pass-through entities must not impose any other access requirements upon non-Federal entities."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Access to records.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.337",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Records of recipients and subrecipients. The Federal agency or pass-through entity, Inspectors General, the Comptroller General of the United States, or any of their authorized representatives must have the right of access to any records of the recipient or subrecipient pertinent to the Federal award to perform audits, execute site visits, or for any other official use. This right also includes timely and reasonable access to the recipient's or subrecipient's personnel for the purpose of interview and discussion related to such documents or the Federal award in general."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Extraordinary and rare circumstances. The recipient or subrecipient and Federal agency or pass-through entity must take measures to protect the name of victims of a crime when access to the victim's name is necessary. Only under extraordinary and rare circumstances would such access include a review of the true name of victims of a crime. Routine monitoring cannot be considered extraordinary and rare circumstances that would necessitate access to this information. Any such access, other than under a court order or subpoena pursuant to a bona fide confidential investigation, must be approved by the head or delegate of the Federal agency."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Expiration of right of access. The Federal agency's or pass-through entity's rights of access are not limited to the required retention period of this part but last as long as the records are retained. Federal agencies or pass-through entities must not impose any other access requirements upon recipients and subrecipients."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.344",
+      "before": {
+        "heading": "Closeout.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.344",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "",
+            "heading": "",
+            "text": "The Federal awarding agency or pass-through entity will close out the Federal award when it determines that all applicable administrative actions and all required work of the Federal award have been completed by the non-Federal entity. If the non-Federal entity fails to complete the requirements, the Federal awarding agency or pass-through entity will proceed to close out the Federal award with the information available. This section specifies the actions the non-Federal entity and Federal awarding agency or pass-through entity must take to complete this process at the end of the period of performance."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The recipient must submit, no later than 120 calendar days after the end date of the period of performance, all financial, performance, and other reports as required by the terms and conditions of the Federal award. A subrecipient must submit to the pass-through entity, no later than 90 calendar days (or an earlier date as agreed upon by the pass-through entity and subrecipient) after the end date of the period of performance, all financial, performance, and other reports as required by the terms and conditions of the Federal award. The Federal awarding agency or pass-through entity may approve extensions when requested and justified by the non-Federal entity, as applicable."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Unless the Federal awarding agency or pass-through entity authorizes an extension, a non-Federal entity must liquidate all financial obligations incurred under the Federal award no later than 120 calendar days after the end date of the period of performance as specified in the terms and conditions of the Federal award."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The Federal awarding agency or pass-through entity must make prompt payments to the non-Federal entity for costs meeting the requirements in Subpart E of this part under the Federal award being closed out."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The non-Federal entity must promptly refund any balances of unobligated cash that the Federal awarding agency or pass-through entity paid in advance or paid and that are not authorized to be retained by the non-Federal entity for use in other projects. See OMB Circular A-129 and see § 200.346, for requirements regarding unreturned amounts that become delinquent debts."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Consistent with the terms and conditions of the Federal award, the Federal awarding agency or pass-through entity must make a settlement for any upward or downward adjustments to the Federal share of costs after closeout reports are received."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "The non-Federal entity must account for any real and personal property acquired with Federal funds or received from the Federal Government in accordance with §§ 200.310 through 200.316 and 200.330."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "When a recipient or subrecipient completes all closeout requirements, the Federal awarding agency or pass-through entity must promptly complete all closeout actions for Federal awards. The Federal awarding agency must make every effort to complete closeout actions no later than one year after the end of the period of performance unless otherwise directed by authorizing statutes. Closeout actions include Federal awarding agency actions in the grants management and payment systems."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "If the non-Federal entity does not submit all reports in accordance with this section and the terms and conditions of the Federal Award, the Federal awarding agency must proceed to close out with the information available within one year of the period of performance end date."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "If the non-Federal entity does not submit all reports in accordance with this section within one year of the period of performance end date, the Federal awarding agency must report the non-Federal entity's material failure to comply with the terms and conditions of the award with the OMB-designated integrity and performance system (currently FAPIIS). Federal awarding agencies may also pursue other enforcement actions per § 200.339."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Closeout.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.344",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The Federal agency or pass-through entity must close out the Federal award when it determines that all administrative actions and required work of the Federal award have been completed. When the recipient or subrecipient fails to complete the necessary administrative actions or the required work for an award, the Federal agency or pass-through entity must proceed with closeout based on the information available. This section specifies the administrative actions required at the end of the period of performance."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "A recipient must submit all reports (financial, performance, and other reports required by the Federal award) no later than 120 calendar days after the conclusion of the period of performance. A subrecipient must submit all reports (financial, performance, and other reports required by a subaward) to the pass-through entity no later than 90 calendar days after the conclusion of the period of performance of the subaward (or an earlier date as agreed upon by the pass-through entity and subrecipient). When justified, the Federal agency or pass-through entity may approve extensions for the recipient or subrecipient. When the recipient does not have a final indirect cost rate covering the period of performance, a final financial report must still be submitted to fulfill the requirements of this section. The recipient must submit a revised final financial report when all applicable indirect cost rates have been finalized."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The recipient must liquidate all financial obligations incurred under the Federal award no later than 120 calendar days after the conclusion of the period of performance. A subrecipient must liquidate all financial obligations incurred under a subaward no later than 90 calendar days after the conclusion of the period of performance of the subaward (or an earlier date as agreed upon by the pass-through entity and subrecipient). When justified, the Federal agency or pass-through entity may approve extensions for the recipient or subrecipient."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "The Federal agency or pass-through entity must not delay payments to the recipient or subrecipient for costs meeting the requirements of subpart E of this part."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The recipient or subrecipient must promptly refund any unobligated funds that the Federal agency or pass-through entity paid and that are not authorized to be retained. See OMB Circular A-129 and § 200.346."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "The Federal agency or pass-through entity must make all necessary adjustments to the Federal share of costs after closeout reports are received (for example, to reflect the disallowance of any costs or the deobligation of an unliquidated balance)."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "The recipient or subrecipient must account for any property acquired with Federal funds or received from the Federal Government in accordance with §§ 200.310 through 200.316 and 200.330."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "The Federal agency must make every effort to complete all closeout actions no later than one year after the end of the period of performance. If the indirect cost rate has not been finalized and would delay closeout, the Federal agency is authorized to mutually agree with the recipient to close an award using the current or most recently negotiated rate. However, the recipient is not required to agree to a final rate for a Federal award for the purpose of prompt closeout."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "If the recipient does not comply with the requirements of this section, including submitting all final reports, the Federal agency must report the recipient's material failure to comply with the terms and conditions of the Federal award in SAM.gov . A Federal agency must use the Contractor Performance Assessment Reporting System (CPARS) to enter or amend information in SAM.gov . Federal agencies may also pursue other enforcement actions as appropriate. See § 200.339."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.466",
+      "before": {
+        "heading": "Scholarships and student aid costs.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.466",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Costs of scholarships, fellowships, and other programs of student aid at IHEs are allowable only when the purpose of the Federal award is to provide training to selected participants and the charge is approved by the Federal awarding agency. However, tuition remission and other forms of compensation paid as, or in lieu of, wages to students performing necessary work are allowable provided that:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The individual is conducting activities necessary to the Federal award;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Tuition remission and other support are provided in accordance with established policy of the IHE and consistently provided in a like manner to students in return for similar activities conducted under Federal awards as well as other activities; and"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "During the academic period, the student is enrolled in an advanced degree program at a non-Federal entity or affiliated institution and the activities of the student in relation to the Federal award are related to the degree program;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "The tuition or other payments are reasonable compensation for the work performed and are conditioned explicitly upon the performance of necessary work; and"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "It is the IHE's practice to similarly compensate students under Federal awards as well as other activities."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Charges for tuition remission and other forms of compensation paid to students as, or in lieu of, salaries and wages must be subject to the reporting requirements in § 200.430, and must be treated as direct or indirect cost in accordance with the actual work being performed. Tuition remission may be charged on an average rate basis. See also § 200.431."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Scholarships, student aid costs, and tuition remission.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.466",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Costs of scholarships, fellowships, and student aid programs at IHEs are allowable only when the purpose of the Federal award is to provide training to participants, and the Federal agency approves the cost."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Tuition remission and other forms of compensation paid as, or instead of, wages to students performing necessary work are allowable provided that:"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The individual is conducting activities necessary to the Federal award;"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Tuition remission and other support are provided in accordance with the established written policy of the IHE and consistently provided in a like manner to students in return for similar activities conducted under Federal awards as well as other activities; and"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The student is enrolled in an advanced degree program at the IHE or an affiliated institution during the academic period and the student's activities under the Federal award are related to their degree program;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "The tuition or other payments are reasonable compensation for the work performed and are conditioned explicitly upon the performance of necessary work; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(5)",
+            "heading": "",
+            "text": "The IHE compensates students under Federal awards as well as other activities in similar manners."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Charges for tuition remission and other forms of compensation paid to students as, or instead of, salaries and wages are subject to the reporting requirements in § 200.430. The charges must be treated as a direct or indirect cost in accordance with the actual work performed. Tuition remission may be charged on an average rate basis. See § 200.431."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.470",
+      "before": {
+        "heading": "Taxes (including Value Added Tax).",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.470",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "For states, local governments and Indian tribes:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Taxes that a governmental unit is legally required to pay are allowable, except for self-assessed taxes that disproportionately affect Federal programs or changes in tax policies that disproportionately affect Federal programs."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Gasoline taxes, motor vehicle fees, and other taxes that are in effect user fees for benefits provided to the Federal Government are allowable."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "This provision does not restrict the authority of the Federal awarding agency to identify taxes where Federal participation is inappropriate. Where the identification of the amount of unallowable taxes would require an inordinate amount of effort, the cognizant agency for indirect costs may accept a reasonable approximation thereof."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "For nonprofit organizations and IHEs:"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "In general, taxes which the non-Federal entity is required to pay and which are paid or accrued in accordance with GAAP, and payments made to local governments in lieu of taxes which are commensurate with the local government services received are allowable, except for:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Taxes from which exemptions are available to the non-Federal entity directly or which are available to the non-Federal entity based on an exemption afforded the Federal Government and, in the latter case, when the Federal awarding agency makes available the necessary exemption certificates,"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Special assessments on land which represent capital improvements, and"
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Federal income taxes."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Any refund of taxes, and any payment to the non-Federal entity of interest thereon, which were allowed as Federal award costs, will be credited either as a cost reduction or cash refund, as appropriate, to the Federal Government. However, any interest actually paid or credited to an non-Federal entity incident to a refund of tax, interest, and penalty will be paid or credited to the Federal Government only to the extent that such interest accrued over the period during which the non-Federal entity has been reimbursed by the Federal Government for the taxes, interest, and penalties."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Value Added Tax (VAT) Foreign taxes charged for the purchase of goods or services that a non-Federal entity is legally required to pay in country is an allowable expense under Federal awards. Foreign tax refunds or applicable credits under Federal awards refer to receipts, or reduction of expenditures, which operate to offset or reduce expense items that are allocable to Federal awards as direct or indirect costs. To the extent that such credits accrued or received by the non-Federal entity relate to allowable cost, these costs must be credited to the Federal awarding agency either as costs or cash refunds. If the costs are credited back to the Federal award, the non-Federal entity may reduce the Federal share of costs by the amount of the foreign tax reimbursement, or where Federal award has not expired, use the foreign government tax refund for approved activities under the Federal award with prior approval of the Federal awarding agency."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Taxes (including Value Added Tax).",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.470",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "For States, local governments, and Indian Tribes. (1) Taxes that a governmental unit is legally required to pay are allowable, except for self-assessed taxes that disproportionately affect Federal programs or changes in tax policies that disproportionately affect Federal programs."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Gasoline taxes, motor vehicle fees, and other taxes that are, in effect, user fees for benefits provided to the Federal Government are allowable."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "This provision does not restrict the authority of the Federal agency to identify taxes where Federal participation is inappropriate. The cognizant agency for indirect costs may accept a reasonable approximation in circumstances where determining the amount of unallowable taxes would require an excessive amount of effort."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "For nonprofit organizations and IHEs. (1) Taxes that the recipient or subrecipient is required to pay and which are paid or accrued in accordance with GAAP are generally allowable. These costs include payments made to local governments instead of taxes and that are commensurate with the local government services received. The following taxes are unallowable:"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Taxes for which exemptions are available to the recipient or subrecipient directly or which are available to the recipient or subrecipient based on an exemption afforded the Federal Government and, in the latter case, when the Federal agency makes available the necessary exemption certificates;"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Special assessments on land which represent capital improvements; and"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "Federal income taxes."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Any refund of taxes and interest thereon, which were allowed as Federal award costs, must be credited to the Federal Government as a cost reduction or cash refund, as appropriate. However, any interest paid or credited to a recipient or subrecipient incident to a refund of tax, interest, and penalty will be paid or credited to the Federal Government only to the extent that such interest accrued over the period during which the Federal Government has reimbursed the recipient or subrecipient for the taxes, interest, and penalties."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Value Added Tax (VAT). Foreign taxes charged for procurement transactions that a recipient or subrecipient is legally required to pay in a country are allowable. Foreign tax refunds or applicable credits under Federal awards refer to receipts or reduction of expenditures, which operate to offset or reduce expense items that are allocable to Federal awards as direct or indirect costs. To the extent that such credits accrued or received by the recipient or subrecipient relate to allowable cost, these costs must be credited to the Federal agency as a cost reduction or cash refunds, as appropriate. In cases where the costs are credited back to the Federal award, the recipient or subrecipient may reduce the Federal share of costs by the amount of the foreign tax reimbursement, or where Federal award has not expired, the Federal agency may allow the recipient or subrecipient to use the foreign government tax refund for approved activities under the Federal award."
+          }
+        ]
+      }
+    },
+    {
+      "section": "200.501",
+      "before": {
+        "heading": "Audit requirements.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title2-vol1/xhtml/CFR-2024-title2-vol1-part200.html#seqnum200.501",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Audit required. A non-Federal entity that expends $750,000 or more during the non-Federal entity's fiscal year in Federal awards must have a single or program-specific audit conducted for that year in accordance with the provisions of this part."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Single audit. A non-Federal entity that expends $750,000 or more during the non-Federal entity's fiscal year in Federal awards must have a single audit conducted in accordance with § 200.514 except when it elects to have a program-specific audit conducted in accordance with paragraph (c) of this section."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Program-specific audit election. When an auditee expends Federal awards under only one Federal program (excluding R&D) and the Federal program's statutes, regulations, or the terms and conditions of the Federal award do not require a financial statement audit of the auditee, the auditee may elect to have a program-specific audit conducted in accordance with § 200.507. A program-specific audit may not be elected for R&D unless all of the Federal awards expended were received from the same Federal agency, or the same Federal agency and the same pass-through entity, and that Federal agency, or pass-through entity in the case of a subrecipient, approves in advance a program-specific audit."
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Exemption when Federal awards expended are less than $750,000. A non-Federal entity that expends less than $750,000 during the non-Federal entity's fiscal year in Federal awards is exempt from Federal audit requirements for that year, except as noted in § 200.503, but records must be available for review or audit by appropriate officials of the Federal agency, pass-through entity, and Government Accountability Office (GAO)."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Federally Funded Research and Development Centers (FFRDC). Management of an auditee that owns or operates a FFRDC may elect to treat the FFRDC as a separate entity for purposes of this part."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Subrecipients and contractors. An auditee may simultaneously be a recipient, a subrecipient, and a contractor. Federal awards expended as a recipient or a subrecipient are subject to audit under this part. The payments received for goods or services provided as a contractor are not Federal awards. Section § 200.331 sets forth the considerations in determining whether payments constitute a Federal award or a payment for goods or services provided as a contractor."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Compliance responsibility for contractors. In most cases, the auditee's compliance responsibility for contractors is only to ensure that the procurement, receipt, and payment for goods and services comply with Federal statutes, regulations, and the terms and conditions of Federal awards. Federal award compliance requirements normally do not pass through to contractors. However, the auditee is responsible for ensuring compliance for procurement transactions which are structured such that the contractor is responsible for program compliance or the contractor's records must be reviewed to determine program compliance. Also, when these procurement transactions relate to a major program, the scope of the audit must include determining whether these transactions are in compliance with Federal statutes, regulations, and the terms and conditions of Federal awards."
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "For-profit subrecipient. Since this part does not apply to for-profit subrecipients, the pass-through entity is responsible for establishing requirements, as necessary, to ensure compliance by for-profit subrecipients. The agreement with the for-profit subrecipient must describe applicable compliance requirements and the for-profit subrecipient's compliance responsibility. Methods to ensure compliance for Federal awards made to for-profit subrecipients may include pre-award audits, monitoring during the agreement, and post-award audits. See also § 200.332."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Audit requirements.",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xhtml/CFR-2025-title2-vol1-part200.html#seqnum200.501",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "Audit required. A non-Federal entity that expends $1,000,000 or more during the non-Federal entity's fiscal year in Federal awards must have a single or program-specific audit conducted for that year in accordance with the provisions of this part."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "Single audit. A non-Federal entity that expends $1,000,000 or more in Federal awards during the non-Federal entity's fiscal year must have a single audit conducted in accordance with § 200.514 except when it elects to have a program-specific audit conducted in accordance with paragraph (c) or (d) of this section."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "Program-specific audit election (in general). A non-Federal entity may elect to have a program-specific audit conducted in accordance with § 200.507 if the following conditions are met:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The non-Federal entity expends Federal awards under only one Federal program (excluding research and development); and"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The Federal program's statutes or regulations, or terms and conditions of the Federal award, do not require a financial statement audit of the non-Federal entity."
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "Program-specific audit election for research and development. A non-Federal entity may elect to have a program-specific audit for research and development conducted in accordance with § 200.507, but only if all of the following conditions are met:"
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The non-Federal entity expends Federal awards only from the same Federal agency, or the same Federal agency and the same pass-through entity; and"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The Federal agency, or pass-through entity in the case of a subrecipient, approves a program-specific audit in advance."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "Exemption when Federal awards expended are less than $1,000,000. A non-Federal entity that expends less than $1,000,000 in Federal awards during its fiscal year is exempt from Federal audit requirements for that year, except as noted in § 200.503. However, in all instances, the records of the non-Federal entity must be available for review or audit by appropriate officials of the Federal agency, pass-through entity, and the Government Accountability Office (GAO)."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "Federally Funded Research and Development Centers (FFRDC). Management of an auditee that owns or operates a FFRDC may elect to treat the FFRDC as a separate entity for purposes of this part."
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "Subrecipients and contractors. An auditee may simultaneously be a recipient, a subrecipient, and a contractor. Unless a program is exempt by Federal statute, Federal awards expended as a recipient or a subrecipient are subject to audit under this part. Payments received for goods or services provided as a contractor under a Federal award (see § 200.331) are not subject to audit under this part."
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "Compliance responsibility for contractors. In most cases, the auditee's compliance responsibility for contractors is to ensure that the procurement, receipt, and payment for goods and services comply with Federal statutes, regulations, and the terms and conditions of a Federal award. Federal award compliance requirements normally do not flow down to contractors. However, for procurement transactions in which the contractor is made responsible for meeting program requirements, the auditee must ensure those requirements are met, including by clearly stating the contractor's responsibilities within the contract and reviewing the contractor's records to determine compliance. Also, when these procurement transactions relate to a major program, the scope of the audit must include a determination of whether these transactions comply with Federal statutes, regulations, and the terms and conditions of a Federal award. See also § 200.318(b)."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "For-profit subrecipient. This subpart does not apply to for-profit organizations. As necessary, the pass-through entity is responsible for establishing requirements to ensure compliance by for-profit subrecipients. The subaward with a for-profit subrecipient must describe applicable compliance requirements and the for-profit subrecipient's compliance responsibility. Methods to ensure compliance for Federal awards made to for-profit subrecipients may include pre-award audits, monitoring throughout the performance of the subaward, and post-award audits (see § 200.332)."
+          }
+        ]
+      }
+    }
+  ]
+}

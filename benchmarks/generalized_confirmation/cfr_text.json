@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "walking-2016": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2016-title29-vol5/xml/CFR-2016-title29-vol5.xml",
+      "sha256": "ab6df2379fc227bac565ce27493e5b37f67bcbe8a8991e0b4e713022a2f4006d"
+    },
+    "walking-2017": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2017-title29-vol5/xml/CFR-2017-title29-vol5.xml",
+      "sha256": "753c0c8026fd82e1dcd8543a1ea9a887bf9566c1279f6044ce980cd9146a4874"
+    },
+    "head-2015": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2015-title45-vol4/xml/CFR-2015-title45-vol4.xml",
+      "sha256": "48472e05730422f6ed35a9360de035fcb5876753b3136c59ca42c05cedea01a2"
+    },
+    "head-2017": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2017-title45-vol4/xml/CFR-2017-title45-vol4.xml",
+      "sha256": "f5daf04122fb30b2bf0c9caeb6a49856705c0a3d839f6ea42dabd7ba9bd8814b"
+    }
+  },
+  "cases": [
+    {
+      "section": "1910.21",
+      "before": {
+        "heading": "Walking-working surfaces",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1910.22",
+            "marker": "§ 1910.22",
+            "heading": "",
+            "text": "This section applies to all permanent places of employment, except where domestic, mining, or agricultural work only is performed. Measures for the control of toxic materials are considered to be outside the scope of this section.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 2,
+            "source_section": "1910.22",
+            "marker": "(a)",
+            "heading": "",
+            "text": "Housekeeping. (1) All places of employment, passageways, storerooms, and service rooms shall be kept clean and orderly and in a sanitary condition.",
+            "locator": "P[2]"
+          },
+          {
+            "id": 3,
+            "source_section": "1910.22",
+            "marker": "(2)",
+            "heading": "",
+            "text": "The floor of every workroom shall be maintained in a clean and, so far as possible, a dry condition. Where wet processes are used, drainage shall be maintained, and false floors, platforms, mats, or other dry standing places should be provided where practicable.",
+            "locator": "P[3]"
+          },
+          {
+            "id": 4,
+            "source_section": "1910.24",
+            "marker": "(a)",
+            "heading": "",
+            "text": "Application of requirements. This section contains specifications for the safe design and construction of fixed general industrial stairs. This classification includes interior and exterior stairs around machinery, tanks, and other equipment, and stairs leading to or from floors, platforms, or pits. This section does not apply to stairs used for fire exit purposes, to construction operations to private residences, or to articulated stairs, such as may be installed on floating roof tanks or on dock facilities, the angle of which changes with the rise and fall of the base support.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 5,
+            "source_section": "1910.25",
+            "marker": "(a)",
+            "heading": "",
+            "text": "Application of requirements. This section is intended to prescribe rules and establish minimum requirements for the construction, care, and use of the common types of portable wood ladders, in order to insure safety under normal conditions of usage. Other types of special ladders, fruitpicker's ladders, combination step and extension ladders, stockroom step ladders, aisle-way step ladders, shelf ladders, and library ladders are not specifically covered by this section.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 6,
+            "source_section": "1910.27",
+            "marker": "(3)",
+            "heading": "",
+            "text": "Scope of coverage in this section. This section covers only fixed ladders within the pitch range of 60 degrees and 90 degrees with the horizontal.",
+            "locator": "P[42]"
+          },
+          {
+            "id": 7,
+            "source_section": "1910.29",
+            "marker": "(a)",
+            "heading": "",
+            "text": "General requirements—(1) Application. This section is intended to prescribe rules and requirements for the design, construction, and use of mobile work platforms (including ladder stands but not including aerial ladders) and rolling (mobile) scaffolds (towers). This standard is promulgated to aid in providing for the safety of life, limb, and property, by establishing minimum standards for structural design requirements and for the use of mobile work platforms and towers.",
+            "locator": "P[1]"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2016-title29-vol5"
+      },
+      "after": {
+        "heading": "Walking-working surfaces",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1910.21",
+            "marker": "(a)",
+            "heading": "",
+            "text": "Scope. This subpart applies to all general industry workplaces. It covers all walking-working surfaces unless specifically excluded by an individual section of this subpart.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 2,
+            "source_section": "1910.22",
+            "marker": "(1)",
+            "heading": "",
+            "text": "All places of employment, passageways, storerooms, service rooms, and walking-working surfaces are kept in a clean, orderly, and sanitary condition.",
+            "locator": "P[2]"
+          },
+          {
+            "id": 3,
+            "source_section": "1910.22",
+            "marker": "(2)",
+            "heading": "",
+            "text": "The floor of each workroom is maintained in a clean and, to the extent feasible, in a dry condition. When wet processes are used, drainage must be maintained and, to the extent feasible, dry standing places, such as false floors, platforms, and mats must be provided.",
+            "locator": "P[3]"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2017-title29-vol5"
+      }
+    },
+    {
+      "section": "1303.4",
+      "before": {
+        "heading": "Head Start financial requirements",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1301.11",
+            "marker": "§ 1301.11",
+            "heading": "Insurance and bonding.",
+            "text": "(a) Private nonprofit Head Start agencies and their delegate agencies shall carry reasonable amounts of student accident insurance, liability insurance for accidents of their premises, and transportation liability insurance.\n(b) Private nonprofit Head Start and delegate agencies shall make arrangements for bonding officials and employees authorized to disburse program funds.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 2,
+            "source_section": "1301.20",
+            "marker": "(a)",
+            "heading": "",
+            "text": "Federal financial assistance granted under the act for a Head Start program shall not exceed 80 percent of the total costs of the program, unless:",
+            "locator": "P[1]"
+          },
+          {
+            "id": 3,
+            "source_section": "1301.20",
+            "marker": "(1)",
+            "heading": "",
+            "text": "An amount in excess of that percentage is approved under section 1301.21; or",
+            "locator": "P[2]"
+          },
+          {
+            "id": 4,
+            "source_section": "1301.20",
+            "marker": "(b)",
+            "heading": "",
+            "text": "The non-Federal share will not be required to exceed 20 percent of the total costs of the program.",
+            "locator": "P[5]"
+          },
+          {
+            "id": 5,
+            "source_section": "1301.21",
+            "marker": "§ 1301.21",
+            "heading": "Criteria for increase in Federal financial assistance.",
+            "text": "The responsible HHS official, on the basis of a written application and any supporting evidence he or she may require, will approve financial assistance in excess of 80 percent if he or she concludes that the Head Start agency has made a reasonable effort to meet its required non-Federal share but is unable to do so; and the Head Start agency is located in a county:\n(a) That has a personal per capita income of less that $3,000 per year; or\n(b) That has been involved in a major disaster.",
+            "locator": "all P elements"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2015-title45-vol4"
+      },
+      "after": {
+        "heading": "Head Start financial requirements",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1303.4",
+            "marker": "§ 1303.4",
+            "heading": "Federal financial assistance, non-federal match, and waiver requirements.",
+            "text": "In accordance with section 640(b) of the Act, federal financial assistance to a grantee will not exceed 80 percent of the approved total program costs. A grantee must contribute 20 percent as non-federal match each budget period. The responsible HHS official may approve a waiver of all or a portion of the non-federal match requirement on the basis of the grantee's written application submitted for the budget period and any supporting evidence the responsible HHS official requires. In deciding whether to grant a waiver, the responsible HHS official will consider the circumstances specified at section 640(b) of the Act and whether the grantee has made a reasonable effort to comply with the non-federal match requirement.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 2,
+            "source_section": "1303.12",
+            "marker": "§ 1303.12",
+            "heading": "Insurance and bonding.",
+            "text": "An agency must have an ongoing process to identify risks and have cost-effective insurance for those identified risks; a grantee must require the same for its delegates. The agency must specifically consider the risk of accidental injury to children while participating in the program. The grantee must submit proof of appropriate coverage in its initial application for funding. The process of identifying risks must also consider the risk of losses resulting from fraudulent acts by individuals authorized to disburse Head Start funds. Consistent with 45 CFR part 75, if the agency lacks sufficient coverage to protect the federal government's interest, the agency must maintain adequate fidelity bond coverage.",
+            "locator": "all P elements"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2017-title45-vol4"
+      }
+    }
+  ]
+}

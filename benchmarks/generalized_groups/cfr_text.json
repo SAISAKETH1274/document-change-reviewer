@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "ship-2010": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2010-title29-vol7/xml/CFR-2010-title29-vol7.xml",
+      "sha256": "0c39ea346ce497d6f5446f0f5664e5da03b77b1e55a03628ae95e028ad1bc1e4"
+    },
+    "ship-2012": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2012-title29-vol7/xml/CFR-2012-title29-vol7.xml",
+      "sha256": "aedd0b0c362d78d9eb7f9d1c4347f9fd0fa16e5383c9096a4be3d01c2b53e759"
+    },
+    "faa-2016": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2016-title14-vol1/xml/CFR-2016-title14-vol1.xml",
+      "sha256": "551c7d19848bf18077427c785be48705a52e5b3d217a3de63a3a9fa5b624fe27"
+    },
+    "faa-2018": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2018-title14-vol1/xml/CFR-2018-title14-vol1.xml",
+      "sha256": "73b26bc687b78f7ff3eb986181865ae93910b9f6f8ff2563ab9d86fa41b03b54"
+    },
+    "boem-2023": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2023-title30-vol2/xml/CFR-2023-title30-vol2.xml",
+      "sha256": "68c2f18473ecfe47220363f1969fc5f0ec30a82ddeb6a1be26fcf6e2bdfc1a4b"
+    },
+    "boem-2025": {
+      "xml": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol2/xml/CFR-2025-title30-vol2.xml",
+      "sha256": "fc2160cee766893e0ce68ddde6e76435f16d7a6e371a6f8ee5e076c6a1152410"
+    }
+  },
+  "cases": [
+    {
+      "section": "1915.80",
+      "before": {
+        "heading": "General working conditions in shipyards",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1915.91",
+            "marker": "§ 1915.91",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing, shipbuilding and shipbreaking except that paragraphs (c) and (e) of this section do not apply to shipbreaking.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 2,
+            "source_section": "1915.92",
+            "marker": "§ 1915.92",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing, shipbuilding and shipbreaking.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 3,
+            "source_section": "1915.92",
+            "marker": "(a)",
+            "heading": "",
+            "text": "All means of access and walkways leading to working areas as well as the working areas themselves shall be adequately illuminated.",
+            "locator": "P[2]"
+          },
+          {
+            "id": 4,
+            "source_section": "1915.93",
+            "marker": "§ 1915.93",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing, shipbuilding, and shipbreaking except that paragraph (c) of this section applies to ship repairing and shipbuilding only.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 5,
+            "source_section": "1915.94",
+            "marker": "§ 1915.94",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing, shipbuilding and shipbreaking.",
+            "locator": "P[1] first sentence"
+          },
+          {
+            "id": 6,
+            "source_section": "1915.95",
+            "marker": "§ 1915.95",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing and shipbuilding.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 7,
+            "source_section": "1915.96",
+            "marker": "§ 1915.96",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing, shipbuilding, and shipbreaking except that paragraph (b) of this section applies to ship repairing and shipbuilding only.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 8,
+            "source_section": "1915.97",
+            "marker": "§ 1915.97",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing, shipbuilding and shipbreaking, except where indicated otherwise.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 9,
+            "source_section": "1915.98",
+            "marker": "§ 1915.98",
+            "heading": "",
+            "text": "The provisions of this section shall apply to ship repairing, shipbuilding and shipbreaking.",
+            "locator": "P[1]"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2010-title29-vol7"
+      },
+      "after": {
+        "heading": "General working conditions in shipyards",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "1915.80",
+            "marker": "(a)",
+            "heading": "",
+            "text": "The provisions of this subpart apply to general working conditions in shipyard employment, including work on vessels, on vessel sections, and at landside operations, regardless of geographic location.",
+            "locator": "P[1]"
+          },
+          {
+            "id": 2,
+            "source_section": "1915.82",
+            "marker": "(a)",
+            "heading": "",
+            "text": "General Requirements. (1) The employer shall ensure that each work area and walkway is adequately lighted whenever an employee is present.",
+            "locator": "P[1]"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2012-title29-vol7"
+      }
+    },
+    {
+      "section": "23.2155",
+      "before": {
+        "heading": "Flight characteristics",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "23.231",
+            "marker": "§ 23.231",
+            "heading": "Longitudinal stability and control.",
+            "text": "(a) A landplane may have no uncontrollable tendency to nose over in any reasonably expected operating condition, including rebound during landing or takeoff. Wheel brakes must operate smoothly and may not induce any undue tendency to nose over.\n(b) A seaplane or amphibian may not have dangerous or uncontrollable porpoising characteristics at any normal operating speed on the water.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 2,
+            "source_section": "23.233",
+            "marker": "§ 23.233",
+            "heading": "Directional stability and control.",
+            "text": "(a) A 90 degree cross-component of wind velocity, demonstrated to be safe for taxiing, takeoff, and landing must be established and must be not less than 0.2 VSO.\n(b) The airplane must be satisfactorily controllable in power-off landings at normal landing speed, without using brakes or engine power to maintain a straight path until the speed has decreased to at least 50 percent of the speed at touchdown.\n(c) The airplane must have adequate directional control during taxiing.\n(d) Seaplanes must demonstrate satisfactory directional stability and control for water operations up to the maximum wind velocity specified in paragraph (a) of this section.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 3,
+            "source_section": "23.235",
+            "marker": "§ 23.235",
+            "heading": "Operation on unpaved surfaces.",
+            "text": "The airplane must be demonstrated to have satisfactory characteristics and the shock-absorbing mechanism must not damage the structure of the airplane when the airplane is taxied on the roughest ground that may reasonably be expected in normal operation and when takeoffs and landings are performed on unpaved runways having the roughest surface that may reasonably be expected in normal operation.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 4,
+            "source_section": "23.237",
+            "marker": "§ 23.237",
+            "heading": "Operation on water.",
+            "text": "A wave height, demonstrated to be safe for operation, and any necessary water handling procedures for seaplanes and amphibians must be established.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 5,
+            "source_section": "23.239",
+            "marker": "§ 23.239",
+            "heading": "Spray characteristics.",
+            "text": "Spray may not dangerously obscure the vision of the pilots or damage the propellers or other parts of a seaplane or amphibian at any time during taxiing, takeoff, and landing.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 6,
+            "source_section": "23.251",
+            "marker": "§ 23.251",
+            "heading": "Vibration and buffeting.",
+            "text": "(a) There must be no vibration or buffeting severe enough to result in structural damage, and each part of the airplane must be free from excessive vibration, under any appropriate speed and power conditions up to VD/MD, or VDF/MDF for turbojets. In addition, there must be no buffeting in any normal flight condition, including configuration changes during cruise, severe enough to interfere with the satisfactory control of the airplane or cause excessive fatigue to the flight crew. Stall warning buffeting within these limits is allowable.\n(b) There must be no perceptible buffeting condition in the cruise configuration in straight flight at any speed up to VMO/MMO, except stall buffeting, which is allowable.\n(c) For airplanes with MD greater than M 0.6 or a maximum operating altitude greater than 25,000 feet, the positive maneuvering load factors at which the onset of perceptible buffeting occurs must be determined with the airplane in the cruise configuration for the ranges of airspeed or Mach number, weight, and altitude for which the airplane is to be certificated. The envelopes of load factor, speed, altitude, and weight must provide a sufficient range of speeds and load factors for normal operations. Probable inadvertent excursions beyond the boundaries of the buffet onset envelopes may not result in unsafe conditions.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 7,
+            "source_section": "23.253",
+            "marker": "§ 23.253",
+            "heading": "High speed characteristics.",
+            "text": "If a maximum operating speed VMO/MMO is established under § 23.1505(c), the following speed increase and recovery characteristics must be met:\n(a) Operating conditions and characteristics likely to cause inadvertent speed increases (including upsets in pitch and roll) must be simulated with the airplane trimmed at any likely speed up to VMO/MMO. These conditions and characteristics include gust upsets, inadvertent control movements, low stick force gradients in relation to control friction, passenger movement, leveling off from climb, and descent from Mach to airspeed limit altitude.\n(b) Allowing for pilot reaction time after occurrence of the effective inherent or artificial speed warning specified in § 23.1303, it must be shown that the airplane can be recovered to a normal attitude and its speed reduced to VMO/MMO, without—\n(1) Exceptional piloting strength or skill;\n(2) Exceeding VD/MD, or VDF/MDF for turbojets, the maximum speed shown under § 23.251, or the structural limitations; and\n(3) Buffeting that would impair the pilot's ability to read the instruments or to control the airplane for recovery.\n(c) There may be no control reversal about any axis at any speed up to the maximum speed shown under § 23.251. Any reversal of elevator control force or tendency of the airplane to pitch, roll, or yaw must be mild and readily controllable, using normal piloting techniques.\n(d) Maximum speed for stability characteristics, V FC /M FC. VFC/MFC may not be less than a speed midway between VMO/MMO and VDF/MDF except that, for altitudes where Mach number is the limiting factor, MFC need not exceed the Mach number at which effective speed warning occurs.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 8,
+            "source_section": "23.255",
+            "marker": "§ 23.255",
+            "heading": "Out of trim characteristics.",
+            "text": "For airplanes with an MD greater than M 0.6 and that incorporate a trimmable horizontal stabilizer, the following requirements for out-of-trim characteristics apply:\n(a) From an initial condition with the airplane trimmed at cruise speeds up to VMO/MMO, the airplane must have satisfactory maneuvering stability and controllability with the degree of out-of-trim in both the airplane nose-up and nose-down directions, which results from the greater of the following:\n(1) A three-second movement of the longitudinal trim system at its normal rate for the particular flight condition with no aerodynamic load (or an equivalent degree of trim for airplanes that do not have a power-operated trim system), except as limited by stops in the trim system, including those required by § 23.655(b) for adjustable stabilizers; or\n(2) The maximum mistrim that can be sustained by the autopilot while maintaining level flight in the high speed cruising condition.\n(b) In the out-of-trim condition specified in paragraph (a) of this section, when the normal acceleration is varied from + l g to the positive and negative values specified in paragraph (c) of this section, the following apply:\n(1) The stick force versus g curve must have a positive slope at any speed up to and including VFC/MFC; and\n(2) At speeds between VFC/MFC and VDF/MDF , the direction of the primary longitudinal control force may not reverse.\n(c) Except as provided in paragraphs (d) and (e) of this section, compliance with the provisions of paragraph (a) of this section must be demonstrated in flight over the acceleration range as follows:\n(1) −1 g to + 2.5 g; or\n(2) 0 g to 2.0 g, and extrapolating by an acceptable method to −1 g and + 2.5 g.\n(d) If the procedure set forth in paragraph (c)(2) of this section is used to demonstrate compliance and marginal conditions exist during flight test with regard to reversal of primary longitudinal control force, flight tests must be accomplished from the normal acceleration at which a marginal condition is found to exist to the applicable limit specified in paragraph (b)(1) of this section.\n(e) During flight tests required by paragraph (a) of this section, the limit maneuvering load factors, prescribed in §§ 23.333(b) and 23.337, need not be exceeded. In addition, the entry speeds for flight test demonstrations at normal acceleration values less than 1 g must be limited to the extent necessary to accomplish a recovery without exceeding VDF/MDF.\n(f) In the out-of-trim condition specified in paragraph (a) of this section, it must be possible from an overspeed condition at VDF/MDF to produce at least 1.5 g for recovery by applying not more than 125 pounds of longitudinal control force using either the primary longitudinal control alone or the primary longitudinal control and the longitudinal trim system. If the longitudinal trim is used to assist in producing the required load factor, it must be shown at VDF/MDF that the longitudinal trim can be actuated in the airplane nose-up direction with the primary surface loaded to correspond to the least of the following airplane nose-up control forces:\n(1) The maximum control forces expected in service, as specified in §§ 23.301 and 23.397.\n(2) The control force required to produce 1.5 g.\n(3) The control force corresponding to buffeting or other phenomena of such intensity that it is a strong deterrent to further application of primary longitudinal control force.",
+            "locator": "all P elements"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2016-title14-vol1"
+      },
+      "after": {
+        "heading": "Flight characteristics",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "23.2155",
+            "marker": "§ 23.2155",
+            "heading": "Ground and water handling characteristics.",
+            "text": "For airplanes intended for operation on land or water, the airplane must have controllable longitudinal and directional handling characteristics during taxi, takeoff, and landing operations.",
+            "locator": "all P elements"
+          },
+          {
+            "id": 2,
+            "source_section": "23.2160",
+            "marker": "§ 23.2160",
+            "heading": "Vibration, buffeting, and high-speed characteristics.",
+            "text": "(a) Vibration and buffeting, for operations up to VD/MD, must not interfere with the control of the airplane or cause excessive fatigue to the flightcrew. Stall warning buffet within these limits is allowable.\n(b) For high-speed airplanes and all airplanes with a maximum operating altitude greater than 25,000 feet (7,620 meters) pressure altitude, there must be no perceptible buffeting in cruise configuration at 1g and at any speed up to VMO/MMO, except stall buffeting.\n(c) For high-speed airplanes, the applicant must determine the positive maneuvering load factors at which the onset of perceptible buffet occurs in the cruise configuration within the operational envelope. Likely inadvertent excursions beyond this boundary must not result in structural damage.\n(d) High-speed airplanes must have recovery characteristics that do not result in structural damage or loss of control, beginning at any likely speed up to VMO/MMO, following—\n(1) An inadvertent speed increase; and\n(2) A high-speed trim upset for airplanes where dynamic pressure can impair the longitudinal trim system operation.",
+            "locator": "all P elements"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2018-title14-vol1"
+      }
+    },
+    {
+      "section": "585.626",
+      "before": {
+        "heading": "Construction and operations plan",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "585.626",
+            "marker": "(1)",
+            "heading": "",
+            "text": "Shallow hazards. The results of the shallow hazards survey with supporting data",
+            "locator": "GPOTABLE[1] ROW[1] ENT[1:2]"
+          },
+          {
+            "id": 2,
+            "source_section": "585.626",
+            "marker": "(2)",
+            "heading": "",
+            "text": "Geological survey relevant to the design and siting of your facility. The results of the geological survey with supporting data",
+            "locator": "GPOTABLE[1] ROW[7] ENT[1:2]"
+          },
+          {
+            "id": 3,
+            "source_section": "585.626",
+            "marker": "(3)",
+            "heading": "",
+            "text": "Biological. The results of the biological survey with supporting data",
+            "locator": "GPOTABLE[1] ROW[8] ENT[1:2]"
+          },
+          {
+            "id": 4,
+            "source_section": "585.626",
+            "marker": "(4)",
+            "heading": "",
+            "text": "Geotechnical survey. The results of your sediment testing program with supporting data, the various field and laboratory test methods employed, and the applicability of these methods as they pertain to the quality of the samples, the type of sediment, and the anticipated design application. You must explain how the engineering properties of each sediment stratum affect the design of your facility. In your explanation, you must describe the uncertainties inherent in your overall testing program, and the reliability and applicability of each test method",
+            "locator": "GPOTABLE[1] ROW[9] ENT[1:2]"
+          },
+          {
+            "id": 5,
+            "source_section": "585.626",
+            "marker": "(5)",
+            "heading": "",
+            "text": "Archaeological resources. The results of the archaeological resource survey with supporting data",
+            "locator": "GPOTABLE[1] ROW[10] ENT[1:2]"
+          },
+          {
+            "id": 6,
+            "source_section": "585.626",
+            "marker": "(6)",
+            "heading": "",
+            "text": "Overall site investigation. An overall site investigation report for your facility that integrates the findings of your shallow hazards surveys and geologic surveys, and, if required, your subsurface surveys with supporting data",
+            "locator": "GPOTABLE[1] ROW[11] ENT[1:2]"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2023-title30-vol2"
+      },
+      "after": {
+        "heading": "Construction and operations plan",
+        "clauses": [
+          {
+            "id": 1,
+            "source_section": "585.626",
+            "marker": "(1)",
+            "heading": "",
+            "text": "Geological and geotechnical. To define the baseline geological conditions of the seabed and provide sufficient data to develop a geologic model, assess geologic hazards, and determine the feasibility of the proposed site for your proposed facility",
+            "locator": "GPOTABLE[2] ROW[1] ENT[1:2]"
+          },
+          {
+            "id": 2,
+            "source_section": "585.626",
+            "marker": "(2)",
+            "heading": "",
+            "text": "Biological. To determine the presence of biological features and marine resources",
+            "locator": "GPOTABLE[2] ROW[2] ENT[1:2]"
+          },
+          {
+            "id": 3,
+            "source_section": "585.626",
+            "marker": "(3)",
+            "heading": "",
+            "text": "Archaeological resources and other historic properties. To provide BOEM with required information to conduct review of the COP under NHPA",
+            "locator": "GPOTABLE[2] ROW[3] ENT[1:2]"
+          },
+          {
+            "id": 4,
+            "source_section": "585.626",
+            "marker": "(4)",
+            "heading": "",
+            "text": "Meteorological and oceanographic (metocean). To provide an overall understanding of the meteorological and oceanographic conditions at the site of the proposed facility, and to identify conditions that may pose a significant risk to the facility",
+            "locator": "GPOTABLE[2] ROW[4] ENT[1:2]"
+          }
+        ],
+        "url": "https://www.govinfo.gov/app/details/CFR-2025-title30-vol2"
+      }
+    }
+  ]
+}

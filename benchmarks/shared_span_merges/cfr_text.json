@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "BLM critical environmental concern designation",
+      "editions": {
+        "before": {
+          "edition": 2025,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-43/CFR-2025-title43-vol2.xml",
+          "source_sha256": "572900ff266abbbdaf3fed52f728ed011430caf8397a2b400b60651a6456fca3"
+        },
+        "after": {
+          "edition": "2026-11-10",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22860.htm",
+          "source_sha256": "fdbe4180a5b5ace66b4ad3e83329575b9014c15a3d5cd003b69bc0db29ece6bf"
+        }
+      }
+    },
+    {
+      "name": "BLM wilderness management proposal and final rule",
+      "editions": {
+        "before": {
+          "edition": "1996-12-19",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1996-12-19/html/96-31957.htm",
+          "source_sha256": "2e4ca6398bf140c69ea7dc4c709a0b22a5b05dd665d59c7f9e4c97e5a246b3aa"
+        },
+        "after": {
+          "edition": "2000-12-14",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2000-12-14/html/00-31656.htm",
+          "source_sha256": "111efdf14c9eeefbcfa18e89f779ae6a83cb561f1f1577fab94a006565f838a4"
+        }
+      }
+    },
+    {
+      "name": "EPA small storm sewer system rules, 2016 and 2017",
+      "editions": {
+        "before": {
+          "edition": 2016,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-40/CFR-2016-title40-vol24.xml",
+          "source_sha256": "75b788e9010bcc27f2d3a297131e2f2d887afa392618c8e4d4946eda17e7f10c"
+        },
+        "after": {
+          "edition": 2017,
+          "url": "https://www.govinfo.gov/bulkdata/CFR/2017/title-40/CFR-2017-title40-vol24.xml",
+          "source_sha256": "a5dcbafc2b815b513ecf059a048badb6824529021bd1eb43952f9c24a5fc9387"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "section": "1610.70",
+      "before": {
+        "heading": "Designation of areas of critical environmental concern.",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-43/CFR-2025-title43-vol2.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "An area of critical environmental concern (ACEC) designation is the principal BLM designation for public lands where special management is required to protect and prevent irreparable damage to important historic, cultural, or scenic values; fish or wildlife resources; or natural systems or processes or to protect life and safety from natural hazards. The BLM designates ACECs when issuing a decision to approve a resource management plan, plan revision, or plan amendment. ACECs shall be managed to protect the relevant and important values for which they are designated."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "In the land use planning process, authorized officers must identify, evaluate, and give priority to areas that have potential for designation and management as ACECs. Identification, evaluation, and priority management of ACECs shall be considered during the development and revision of resource management plans and during amendments to resource management plans when such action falls within the scope of the amendment ( see §§ 1610.4-1 through 1610.4-9). Proposed and existing ACECs that will be addressed by a resource management plan, plan revision, or plan amendment will be identified in all public notices required by this part ( see, e.g., § 1610.2)."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(c)",
+            "heading": "",
+            "text": "The authorized officer must facilitate the identification of eligible ACECs early in the land use planning process by:"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Analyzing inventory, assessment, and monitoring data to determine whether there are areas containing important historic, cultural, or scenic values; fish or wildlife resources; natural systems or processes; or natural hazards potentially impacting life and safety that are eligible for designation;"
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Reevaluating existing ACECs in order to determine if the relevant and important values are still present and special management attention is still necessary; and"
+          },
+          {
+            "id": 6,
+            "xml_paragraph": 6,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Seeking nominations for ACECs, during public scoping, from the public, State and local governments, Indian Tribes, and other Federal agencies ( see §§ 1610.2(c), 1602.5(b)(4) through (6))."
+          },
+          {
+            "id": 7,
+            "xml_paragraph": 7,
+            "xml_segment": 1,
+            "marker": "(d)",
+            "heading": "",
+            "text": "To be designated as an ACEC, an area must meet the following criteria:"
+          },
+          {
+            "id": 8,
+            "xml_paragraph": 8,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Relevance. The area contains important historic, cultural, or scenic values; fish or wildlife resources; natural systems or processes; or natural hazards potentially impacting life and safety."
+          },
+          {
+            "id": 9,
+            "xml_paragraph": 9,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Importance. A historic, cultural, or scenic value; a fish or wildlife resource; a natural system or process; or a natural hazard potentially impacting life and safety has importance if it has qualities of special worth, consequence, meaning, distinctiveness, or cause for concern; national or more than local importance, subsistence value, or regional contribution of a resource, value, system, or process; or contributes to ecosystem resilience, landscape intactness, or habitat connectivity. A natural hazard can be important if it is a significant threat to human life and safety."
+          },
+          {
+            "id": 10,
+            "xml_paragraph": 10,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Special management attention. The important historic, cultural, or scenic values; fish or wildlife resources; natural systems or processes; or natural hazards potentially impacting life and safety require special management attention. “Special management attention” means management prescriptions that:"
+          },
+          {
+            "id": 11,
+            "xml_paragraph": 11,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Protect and prevent irreparable damage to the relevant and important values, or that protect life and safety from natural hazards; and"
+          },
+          {
+            "id": 12,
+            "xml_paragraph": 12,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Would not be prescribed if the relevant and important values were not present. In this context, “irreparable damage” means harm to a value, resource, system, or process that substantially diminishes the relevance or importance of that value, resource, system, or process in such a way that recovery of the value, resource, system, or process to the extent necessary to restore its prior relevance or importance is impossible."
+          },
+          {
+            "id": 13,
+            "xml_paragraph": 13,
+            "xml_segment": 1,
+            "marker": "(e)",
+            "heading": "",
+            "text": "The authorized officer may designate an ACEC research natural area if the area:"
+          },
+          {
+            "id": 14,
+            "xml_paragraph": 14,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Meets all of the criteria identified in § 1610.7-2(d)(1) through (3); and"
+          },
+          {
+            "id": 15,
+            "xml_paragraph": 15,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Is consistent with one or more of the primary purposes found at § 8223.0-5 of this chapter. A designated ACEC research natural area will be subject to the use restrictions at § 8223.1 of this title in addition to the special management attention prescribed by the authorized officer through land use planning."
+          },
+          {
+            "id": 16,
+            "xml_paragraph": 16,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "The boundaries of proposed ACECs shall be identified for public lands, as appropriate, to encompass the relevant and important values and geographic extent of the special management attention needed to provide protection."
+          },
+          {
+            "id": 17,
+            "xml_paragraph": 17,
+            "xml_segment": 1,
+            "marker": "(g)",
+            "heading": "",
+            "text": "During a planning process, the planning documents must analyze in detail any proposed ACEC that has relevant and important values. Where the BLM has received ACEC proposals that do not have relevant and important values, the agency is not required to review those proposals in detail in planning documents. Through land use planning, the BLM will evaluate the need for special management attention to protect the relevant and important values, which could include other allocations and designations being considered, in order to provide for informed decision-making on the trade-offs associated with ACEC designation."
+          },
+          {
+            "id": 18,
+            "xml_paragraph": 18,
+            "xml_segment": 1,
+            "marker": "(h)",
+            "heading": "",
+            "text": "The approved resource management plan, plan revision, or plan amendment shall list all designated ACECs, identify their relevant and important values, and include the special management attention, including management prescriptions for other uses, identified for each designated ACEC."
+          },
+          {
+            "id": 19,
+            "xml_paragraph": 19,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "ACEC nominations typically should be evaluated during a planning process. If a nomination for an ACEC is received outside of the planning process, the following provisions apply."
+          },
+          {
+            "id": 20,
+            "xml_paragraph": 20,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The State Director will evaluate whether the relevant, important, and special management criteria identified in paragraph (d) of this section are met. The State Director will determine the appropriate time to complete this analysis. If the criteria identified in paragraph (d) of this section are met, then the State Director shall, at their discretion, either:"
+          },
+          {
+            "id": 21,
+            "xml_paragraph": 21,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "Initiate a land use planning process; or"
+          },
+          {
+            "id": 22,
+            "xml_paragraph": 22,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "Provide temporary management consistent with the applicable resource management plan to protect the relevant and important values from irreparable damage. Any temporary management that is implemented would be in effect until the BLM either completes a land use planning process to determine whether to designate the area as an ACEC or, through periodic evaluation, finds designation is no longer necessary. The BLM will publish a public notice if temporary management is implemented."
+          },
+          {
+            "id": 23,
+            "xml_paragraph": 23,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The State Director may defer evaluating the nomination to an upcoming planning process."
+          },
+          {
+            "id": 24,
+            "xml_paragraph": 24,
+            "xml_segment": 1,
+            "marker": "(j)",
+            "heading": "",
+            "text": "The State Director shall:"
+          },
+          {
+            "id": 25,
+            "xml_paragraph": 25,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "Determine which ACECs to designate based on:"
+          },
+          {
+            "id": 26,
+            "xml_paragraph": 26,
+            "xml_segment": 1,
+            "marker": "(i)",
+            "heading": "",
+            "text": "The presumption that all areas found to require special management attention will be designated;"
+          },
+          {
+            "id": 27,
+            "xml_paragraph": 27,
+            "xml_segment": 1,
+            "marker": "(ii)",
+            "heading": "",
+            "text": "The value of other resource uses in the area;"
+          },
+          {
+            "id": 28,
+            "xml_paragraph": 28,
+            "xml_segment": 1,
+            "marker": "(iii)",
+            "heading": "",
+            "text": "The feasibility of managing the designation; and"
+          },
+          {
+            "id": 29,
+            "xml_paragraph": 29,
+            "xml_segment": 1,
+            "marker": "(iv)",
+            "heading": "",
+            "text": "The relationship to other types of designations and protective management available."
+          },
+          {
+            "id": 30,
+            "xml_paragraph": 30,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "In the decision document for the resource management plan or plan amendment, provide a justification and rationale for both ACEC designation decisions and decisions not to designate a proposed ACEC."
+          },
+          {
+            "id": 31,
+            "xml_paragraph": 31,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "Administer designated ACECs in a manner that conserves, protects, and enhances the relevant and important values and only allow casual use or uses that will ensure the protection of the relevant and important values. This paragraph (j)(3) does not apply to those ACECs designated for natural hazards potentially impacting life and safety."
+          },
+          {
+            "id": 32,
+            "xml_paragraph": 32,
+            "xml_segment": 1,
+            "marker": "(4)",
+            "heading": "",
+            "text": "Prioritize acquisition of inholdings within ACECs and adjacent or connecting lands identified as holding relevant and important values related to the designated ACEC."
+          },
+          {
+            "id": 33,
+            "xml_paragraph": 33,
+            "xml_segment": 1,
+            "marker": "(k)",
+            "heading": "",
+            "text": "The State Director, through the land use planning process, may remove the designation of an ACEC, in whole or in part, only when:"
+          },
+          {
+            "id": 34,
+            "xml_paragraph": 34,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The State Director finds that special management attention is not needed because another legally enforceable mechanism provides an equal or greater level of protection; or"
+          },
+          {
+            "id": 35,
+            "xml_paragraph": 35,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The State Director finds that the relevant and important values are no longer present, cannot be recovered, or have recovered to the point where special management is no longer necessary. The findings must be supported by data or documented changes on the ground."
+          },
+          {
+            "id": 36,
+            "xml_paragraph": 36,
+            "xml_segment": 1,
+            "marker": "(l)",
+            "heading": "",
+            "text": "As used in this section, the terms casual use, conservation, ecosystem resilience, intactness, landscape, monitoring, protection, and restoration have the same meanings as in § 6101.4 of this chapter."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 1610.70 Designation of areas of critical environmental concern.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22860.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(a)",
+            "text": "The Bureau of Land Management shall identify and evaluate if public lands have the potential for areas of critical environmental concern designation and management for protection against irreparable damage. The Bureau of Land Management evaluates and considers designation only through the process of developing or revising a land use plan, or when amending a land use plan when the evaluation and consideration falls within the scope of the amendment. If a nomination for an area of critical environmental concern is received outside of the planning process, the evaluation and consideration will be deferred to an upcoming planning process."
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(b)",
+            "text": "In order for the Bureau of Land Management to designate an area of critical environmental concern, it must find that an area of public lands meets all three of the following criteria:"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(1)",
+            "text": "Relevance. There shall be present historic, cultural, or scenic values, fish and wildlife resources or other natural systems or processes, or natural hazards."
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(2)",
+            "text": "Importance. The resource, system, process, or hazard that the Bureau of Land Management determines to be relevant shall also have substantial value. This generally requires characteristics that demonstrate qualities of more than localized distinctiveness, especially when compared to similar resources. A natural hazard can be important if it is a threat to human life or property."
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Special management attention. The area requires special management to protect and prevent irreparable damage from a reasonably foreseeable use to those values that the Bureau of Land Management determines to be relevant and important."
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(c)",
+            "text": "The boundaries of designated areas of critical environmental concern shall encompass the smallest area of public lands necessary to protect and prevent irreparable damage of the relevant and important values."
+          },
+          {
+            "id": 7,
+            "heading": "",
+            "marker": "(d)",
+            "text": "The State Director, through the land use planning process, may in whole or in part remove or modify the designation of an area of critical environmental concern."
+          }
+        ]
+      }
+    },
+    {
+      "section": "6304.11",
+      "before": {
+        "heading": "Sec. 6303.30 What special provisions apply to operations under the mining laws?",
+        "url": "https://www.govinfo.gov/content/pkg/FR-1996-12-19/html/96-31957.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "",
+            "text": "The general mining laws will apply to each BLM wilderness area for the period specified in the legislation designating the area as wilderness. The mining laws will apply to valid existing rights only to the extent provided in the legislation designating the area as wilderness."
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(a)",
+            "text": "You cannot establish any right to or interest in any mineral deposits discovered after the date on which the general mining laws cease to apply to the specific wilderness area."
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(b)",
+            "text": "You must conduct your mining operations in BLM wilderness areas in conformance with the applicable standards provided in the legislation designating the wilderness and your approved plan of operations as required by subpart 3809 of this chapter."
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(c)",
+            "text": "If you hold a valid mining claim, mill site, or tunnel site located on any BLM wilderness area before the general mining laws ceased to apply to that area, you may maintain your mining claim or site in accordance with the general mining laws and the legislation designating the wilderness."
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(d)",
+            "text": "If you are a mining claimant, you must comply with all reasonable requirements established by BLM regarding your mining activities to protect wilderness values consistent with the use of your valid claim or site for mineral activities."
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(e)",
+            "text": "You must remove all structures, equipment, and other facilities as soon as feasible after mining operations cease, but not more than 1 year thereafter. You must begin reclamation no more than 6 months after mining operations cease. You must complete reclamation, including appropriate revegetation, within a reasonable time as determined by BLM. Whenever possible and feasible, your reclamation activities must restore the surface to a contour which appears to be natural. Where such measures are impractical or impossible, as determined by BLM, reclamation must result in the maximum achievable slope stability."
+          },
+          {
+            "id": 7,
+            "heading": "",
+            "marker": "(f)",
+            "text": "BLM will require you to post a financial guarantee as provided in subpart 3809 of this chapter in order to assure completion of reclamation."
+          },
+          {
+            "id": 8,
+            "heading": "",
+            "marker": "(g)",
+            "text": "In conducting mineral activities on your mining claims and sites, you must prevent, to the extent practicable as determined by BLM and consistent with the use of your valid claim or site for mineral activities, erosion, deterioration of the lands, impairment of wilderness characteristics, and the obstruction, pollution, or siltation of streams, lakes, and springs."
+          },
+          {
+            "id": 9,
+            "heading": "",
+            "marker": "(h)",
+            "text": "BLM will allow the gathering of mineral information in wilderness areas after the date on which the general mining laws cease to apply in designated wilderness only to the extent such activities are conducted in a manner compatible with the preservation of the wilderness environment."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 6304.11 What special provisions apply to operations under the mining laws?",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2000-12-14/html/00-31656.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "",
+            "text": "The general mining laws apply to valid existing mining claims and mill sites within BLM wilderness, except as provided in this section."
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(a)",
+            "text": "After the date on which the general mining laws cease to apply to a specific wilderness area--"
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(1)",
+            "text": "You cannot locate a mining claim or establish any right to or interest in any mineral deposits discovered in that wilderness area; and"
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(2)",
+            "text": "You cannot locate a mill site in that wilderness area."
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(b)",
+            "text": "If you hold a valid existing mining claim or mill site within a wilderness area--"
+          },
+          {
+            "id": 6,
+            "heading": "",
+            "marker": "(b)(1)–(2)",
+            "text": "You must conduct any mining operations following the applicable standards provided in-- The Wilderness Act; The legislation designating the wilderness; Your approved plan of operations; Subpart 3809 of this chapter; and Subpart 3715 of this chapter; You must minimize impairment of wilderness characteristics to the extent BLM determines practicable, consistent with the use of a valid claim or site for mineral activities; and",
+            "source_paragraphs": [
+              "(b)(1)",
+              "(b)(1)(i)",
+              "(b)(1)(ii)",
+              "(b)(1)(iii)",
+              "(b)(1)(iv)",
+              "(b)(1)(v)",
+              "(b)(2)"
+            ]
+          },
+          {
+            "id": 7,
+            "heading": "",
+            "marker": "(3)",
+            "text": "Your temporary structures used in mining operations are subject to the use and occupancy regulations in subpart 3715 of this chapter."
+          },
+          {
+            "id": 8,
+            "heading": "",
+            "marker": "(4)",
+            "text": "You must post a financial guarantee under subpart 3809 of this chapter in order to ensure completion of reclamation."
+          },
+          {
+            "id": 9,
+            "heading": "",
+            "marker": "(c)",
+            "text": "If you hold a valid mining claim, mill site, or tunnel site located in any BLM wilderness area before the general mining laws ceased to apply to that area, you may maintain your mining claim or site, so long as you comply with the general mining laws, the regulations in part 3830 of this chapter, and the Act of Congress designating the wilderness."
+          },
+          {
+            "id": 10,
+            "heading": "",
+            "marker": "(d)",
+            "text": "As required in your approved plan of operations, when you complete mining operations in a wilderness area--"
+          },
+          {
+            "id": 11,
+            "heading": "",
+            "marker": "(1)",
+            "text": "You must remove all structures, equipment, and other facilities and begin reclamation as soon as feasible after mining operations end. However, you must start reclamation no later than 18 months after mining operations end."
+          },
+          {
+            "id": 12,
+            "heading": "",
+            "marker": "(2)",
+            "text": "You must restore the surface as near as practicable to the appearance and contour of the surface before mining operations began, following the regulations in subpart 3809 of this chapter."
+          }
+        ]
+      }
+    },
+    {
+      "section": "6304.12",
+      "before": {
+        "heading": "Sec. 6303.31 How will BLM determine the validity of unpatented mining claims or sites?",
+        "url": "https://www.govinfo.gov/content/pkg/FR-1996-12-19/html/96-31957.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(a)",
+            "text": "BLM will conduct a mineral examination to determine if your claim or site was valid prior to the date that lands within the wilderness area were withdrawn from appropriation under the mining laws and whether your claim or site remains valid. BLM must complete this validity determination before approving your plan of operations or allowing you to continue previously approved operations on unpatented mining claims or sites."
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(b)",
+            "text": "If BLM concludes that your mining claim lacks a discovery of a valuable mineral deposit or your claim or site is invalid for any other reason, BLM will either deny the plan of operation or, in the case of an existing approved operation, issue a notice ordering cessation of operations and begin contest proceedings to determine the status of your mining claim as provided in subpart 3870 of this chapter."
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(c)",
+            "text": "If a final administrative decision is rendered declaring your claim or site null and void, you must complete all reclamation required under subpart 3800 of this chapter."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Sec. 6304.12 How will BLM determine the validity of unpatented mining claims or sites?",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2000-12-14/html/00-31656.htm",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(a)",
+            "text": "BLM will conduct a mineral examination to determine whether your claim or site was valid as of the date that lands within the wilderness area were withdrawn from appropriation under the mining laws. We also will determine whether your claim or site remains valid at the time of the examination."
+          },
+          {
+            "id": 2,
+            "heading": "",
+            "marker": "(1)",
+            "text": "If you do not have an approved plan of operations, BLM must complete this validity determination before approving your plan of operations."
+          },
+          {
+            "id": 3,
+            "heading": "",
+            "marker": "(2)",
+            "text": "If you have a plan of operations that was approved before the wilderness designation, BLM will determine whether operations may begin or continue while we conduct the validity determination."
+          },
+          {
+            "id": 4,
+            "heading": "",
+            "marker": "(b)",
+            "text": "If BLM concludes that your mining claim lacks a discovery of a valuable mineral deposit or your claim or site is invalid for any other reason, we will disapprove your application for a plan of operations. For an existing approved operation, BLM may issue a notice ordering suspension or cessation of operations. We will begin contest proceedings to determine the validity of your mining claim or site under subpart E of part 4 of this title. However, you may take samples and gather other evidence to confirm or corroborate mineral exposures that were physically disclosed on the claim before the date the wilderness area was withdrawn."
+          },
+          {
+            "id": 5,
+            "heading": "",
+            "marker": "(c)",
+            "text": "If the Department of the Interior issues a final administrative decision declaring your claim or site null and void, you must cease all operations and complete all reclamation required under subpart 3809 of this chapter and Sec. 6304.11(d) of this part."
+          }
+        ]
+      }
+    },
+    {
+      "section": "122.34",
+      "before": {
+        "heading": "Other requirements and associated guidance",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-40/CFR-2016-title40-vol24.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 38,
+            "xml_segment": 1,
+            "marker": "(e)(1)",
+            "heading": "",
+            "text": "You must comply with any more stringent effluent limitations in your permit, including permit requirements that modify, or are in addition to, the minimum control measures based on an approved total maximum daily load (TMDL) or equivalent analysis. The permitting authority may include such more stringent limitations based on a TMDL or equivalent analysis that determines such limitations are needed to protect water quality."
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 39,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "Guidance: EPA strongly recommends that until the evaluation of the storm water program in § 122.37, no additional requirements beyond the minimum control measures be imposed on regulated small MS4s without the agreement of the operator of the affected small MS4, except where an approved TMDL or equivalent analysis provides adequate information to develop more specific measures to protect water quality."
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 40,
+            "xml_segment": 1,
+            "marker": "(f)",
+            "heading": "",
+            "text": "You must comply with other applicable NPDES permit requirements, standards and conditions established in the individual or general permit, developed consistent with the provisions of §§ 122.41 through 122.49, as appropriate."
+          }
+        ]
+      },
+      "after": {
+        "heading": "Other applicable requirements",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2017/title-40/CFR-2017-title40-vol24.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "heading": "",
+            "marker": "(c)",
+            "text": "Other applicable requirements. As appropriate, the permit will include: More stringent terms and conditions, including permit requirements that modify, or are in addition to, the minimum control measures based on an approved total maximum daily load (TMDL) or equivalent analysis, or where the Director determines such terms and conditions are needed to protect water quality. Other applicable NPDES permit requirements, standards and conditions established in the individual or general permit, developed consistent with the provisions of §§ 122.41 through 122.49.",
+            "xml_paragraphs": [
+              31,
+              32,
+              33
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "122.35",
+      "before": {
+        "heading": "As an operator of a regulated small MS4, may I share the responsibility to implement the minimum control measures with other entities?",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-40/CFR-2016-title40-vol24.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "You may rely on another entity to satisfy your NPDES permit obligations to implement a minimum control measure if:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The other entity, in fact, implements the control measure;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The particular control measure, or component thereof, is at least as stringent as the corresponding NPDES permit requirement; and"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The other entity agrees to implement the control measure on your behalf. In the reports you must submit under § 122.34(g)(3), you must also specify that you rely on another entity to satisfy some of your permit obligations. If you are relying on another governmental entity regulated under section 122 to satisfy all of your permit obligations, including your obligation to file periodic reports required by § 122.34(g)(3), you must note that fact in your NOI, but you are not required to file the periodic reports. You remain responsible for compliance with your permit obligations if the other entity fails to implement the control measure (or component thereof). Therefore, EPA encourages you to enter into a legally binding agreement with that entity if you want to minimize any uncertainty about compliance with your permit."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "In some cases, the NPDES permitting authority may recognize, either in your individual NPDES permit or in an NPDES general permit, that another governmental entity is responsible under an NPDES permit for implementing one or more of the minimum control measures for your small MS4 or that the permitting authority itself is responsible. Where the permitting authority does so, you are not required to include such minimum control measure(s) in your storm water management program. (For example, if a State or Tribe is subject to an NPDES permit that requires it to administer a program to control construction site runoff at the State or Tribal level and that program satisfies all of the requirements of § 122.34(b)(4), you could avoid responsibility for the construction measure, but would be responsible for the remaining minimum control measures.) Your permit may be reopened and modified to include the requirement to implement a minimum control measure if the entity fails to implement it."
+          }
+        ]
+      },
+      "after": {
+        "heading": "May the operator of a regulated small MS4 share the responsibility to implement the minimum control measures with other entities?",
+        "url": "https://www.govinfo.gov/bulkdata/CFR/2017/title-40/CFR-2017-title40-vol24.xml",
+        "clauses": [
+          {
+            "id": 1,
+            "xml_paragraph": 1,
+            "xml_segment": 1,
+            "marker": "(a)",
+            "heading": "",
+            "text": "The permittee may rely on another entity to satisfy its NPDES permit obligations to implement a minimum control measure if:"
+          },
+          {
+            "id": 2,
+            "xml_paragraph": 2,
+            "xml_segment": 1,
+            "marker": "(1)",
+            "heading": "",
+            "text": "The other entity, in fact, implements the control measure;"
+          },
+          {
+            "id": 3,
+            "xml_paragraph": 3,
+            "xml_segment": 1,
+            "marker": "(2)",
+            "heading": "",
+            "text": "The particular control measure, or component thereof, is at least as stringent as the corresponding NPDES permit requirement; and"
+          },
+          {
+            "id": 4,
+            "xml_paragraph": 4,
+            "xml_segment": 1,
+            "marker": "(3)",
+            "heading": "",
+            "text": "The other entity agrees to implement the control measure on the permittee's behalf. In the reports, the permittee must submit under § 122.34(d)(3), the permittee must also specify that it is relying on another entity to satisfy some of the permit obligations. If the permittee is relying on another governmental entity regulated under section 122 to satisfy all of the permit obligations, including the obligation to file periodic reports required by § 122.34(d)(3), the permittee must note that fact in its NOI, but the permittee is not required to file the periodic reports. The permittee remains responsible for compliance with the permit obligations if the other entity fails to implement the control measure (or component thereof). Therefore, EPA encourages the permittee to enter into a legally binding agreement with that entity if the permittee wants to minimize any uncertainty about compliance with the permit."
+          },
+          {
+            "id": 5,
+            "xml_paragraph": 5,
+            "xml_segment": 1,
+            "marker": "(b)",
+            "heading": "",
+            "text": "In some cases, the NPDES permitting authority may recognize, either in your individual NPDES permit or in an NPDES general permit, that another governmental entity is responsible under an NPDES permit for implementing one or more of the minimum control measures for your small MS4 or that the permitting authority itself is responsible. Where the permitting authority does so, you are not required to include such minimum control measure(s) in your storm water management program. (For example, if a State or Tribe is subject to an NPDES permit that requires it to administer a program to control construction site runoff at the State or Tribal level and that program satisfies all of the requirements of § 122.34(b)(4), you could avoid responsibility for the construction measure, but would be responsible for the remaining minimum control measures.) Your permit may be reopened and modified to include the requirement to implement a minimum control measure if the entity fails to implement it."
+          }
+        ]
+      }
+    }
+  ]
+}

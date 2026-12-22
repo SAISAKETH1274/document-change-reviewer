@@ -1,0 +1,1487 @@
+{
+  "dataset": {
+    "sources": [
+      {
+        "name": "Occupational Safety and Health Administration",
+        "editions": {
+          "before": {
+            "edition": 2016,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2016/title-29/CFR-2016-title29-vol5.xml",
+            "source_sha256": "ab6df2379fc227bac565ce27493e5b37f67bcbe8a8991e0b4e713022a2f4006d"
+          },
+          "after": {
+            "edition": 2017,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2017/title-29/CFR-2017-title29-vol5.xml",
+            "source_sha256": "753c0c8026fd82e1dcd8543a1ea9a887bf9566c1279f6044ce980cd9146a4874"
+          }
+        },
+        "final_rule": "https://www.govinfo.gov/content/pkg/FR-2016-11-18/html/2016-24557.htm"
+      },
+      {
+        "name": "National Park Service",
+        "editions": {
+          "before": {
+            "edition": 2024,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+            "source_sha256": "d600b99597718e4a5b1a2acd458f20d1e071905f98dae895665f9b02142bd52c"
+          },
+          "after": {
+            "edition": 2025,
+            "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml",
+            "source_sha256": "89fb332279d0fdc37521310dcfc35d93b1da0549e267b60c9fe391a63c2f9db0"
+          }
+        },
+        "final_rule": "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28348.htm"
+      }
+    ],
+    "text_sha256": "43745d0284a82a7ddbf311471b9de81e9ddd9f50c5bdb940c4248ed3258e7910",
+    "gold_sha256": "4356107d275579ab31aa6ba3a23938cf4c45a324c0981c9d97f84a5276cfed03",
+    "sections": 3,
+    "old_passages": 45,
+    "new_passages": 16
+  },
+  "previous": {
+    "source_hashes": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "alignment.py": "77e3cce6ac76499dac19d11e54ed09ebe99bb4f8e9cba35fe08aece4bae23e70",
+      "baseline.py": "4097b405a753ebc103789b49641e22f01fb9e391f824560d31fe366ee39224c4",
+      "changes.py": "f344d42ef846f7a20a958e6a02b6c35d32e7d9badf499140651396c321cb7c22",
+      "compare.py": "20af6cf3d24996aae48b8a33bbd55596b20f54d67b58803f7305cf73b20aa879",
+      "contextual_encoder.py": "1f825857a59e77f9d3cba60fd6fb6c9dc0d845deb042dc7404b80765a6ab2c96",
+      "document.py": "7e32d20ce8db1b12c43fd38e1eff8644b42bff7abfce33da620d1a4de7706327",
+      "explain.py": "e55bd1c9b1567a9fdcc8891e8b534e688933693a5cd7168141b6cef2215d449e",
+      "main.py": "ed3ff95b4caf2450b390a813812d10ba618747de70a2b7cc3984bebd288f38af",
+      "ordered_groups.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reranker.py": "5a4d164d0da6ee10eb8bea0c68175bade1d402de681ff399cd5c669e2e3f6fa4",
+      "scoped_groups.py": "80c57ba95d2ea11f32b0093fb6c3f2ac66393a657eef5d73962ece4a8b0d5cc7",
+      "semantic_merges.py": "aed5342f0b2828d36993042642cb500ecdafa08d4cc1738a83c35f3507fa9a24",
+      "semantics.py": "5a81e043f17a317e0c723af7f2138a0ebed8098c2c0034a0c5081c61317327d5",
+      "sentence_groups.py": "182900dd27d9d45b71dd8df869faae366509d00de2113a12e1155b0eee9117fd",
+      "structural.py": "9f903f62f0d600371b185d03cd9f6c7acd64f4c9f3e0c862a9b24b1394f72b24"
+    },
+    "runtime": {
+      "semantic_splits": false
+    },
+    "merge_comparison": {
+      "totals": {
+        "large_nonadjacent_gold": 5,
+        "complete_large_proposals": 0,
+        "exact_large_merges": 0,
+        "false_merges": 2,
+        "false_large_nonadjacent_merges": 0,
+        "exact_merges_all_sizes": 0
+      },
+      "sections": {
+        "1910.23": {
+          "large_nonadjacent_gold": [
+            [
+              [
+                1,
+                3,
+                15,
+                16,
+                22,
+                24
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                6,
+                10,
+                18
+              ],
+              [
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                13,
+                21
+              ],
+              [
+                3
+              ]
+            ]
+          ],
+          "complete_large_proposals": [],
+          "exact_large_merges": [],
+          "false_merges": [
+            [
+              [
+                2,
+                23
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                20,
+                21
+              ],
+              [
+                8
+              ]
+            ]
+          ],
+          "false_large_nonadjacent_merges": []
+        },
+        "14.9": {
+          "large_nonadjacent_gold": [
+            [
+              [
+                1,
+                4,
+                5,
+                7,
+                9
+              ],
+              [
+                1
+              ]
+            ]
+          ],
+          "complete_large_proposals": [],
+          "exact_large_merges": [],
+          "false_merges": [],
+          "false_large_nonadjacent_merges": []
+        },
+        "14.7": {
+          "large_nonadjacent_gold": [
+            [
+              [
+                1,
+                6,
+                7,
+                10,
+                12
+              ],
+              [
+                1
+              ]
+            ]
+          ],
+          "complete_large_proposals": [],
+          "exact_large_merges": [],
+          "false_merges": [],
+          "false_large_nonadjacent_merges": []
+        }
+      }
+    },
+    "full_evaluation": {
+      "correct": 9,
+      "false": 35,
+      "missed": 17,
+      "precision": 0.20454545454545456,
+      "recall": 0.34615384615384615,
+      "f1": 0.2571428571428571,
+      "by_relation": {
+        "one_to_one": {
+          "correct": 3,
+          "false": 0,
+          "missed": 7,
+          "precision": 1.0,
+          "recall": 0.3,
+          "f1": 0.4615384615384615
+        },
+        "split": {
+          "correct": 0,
+          "false": 0,
+          "missed": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "merge": {
+          "correct": 0,
+          "false": 2,
+          "missed": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "addition": {
+          "correct": 0,
+          "false": 8,
+          "missed": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "removal": {
+          "correct": 6,
+          "false": 25,
+          "missed": 4,
+          "precision": 0.1935483870967742,
+          "recall": 0.6,
+          "f1": 0.2926829268292683
+        }
+      },
+      "candidate_recall": 0.3125,
+      "candidate_hits": 5,
+      "candidate_total": 16,
+      "candidate_count": 15,
+      "structural_candidates": {
+        "merge_total": 6,
+        "merge_hits": 0
+      },
+      "rewrite_hits": 0,
+      "rewrite_total": 0,
+      "deferred_passages": 10,
+      "passages": 61,
+      "missed_flagged": 7,
+      "median_ms_per_section": 291.37,
+      "section_results": [
+        {
+          "section": "1910.23",
+          "sources": {
+            "before": "https://www.govinfo.gov/bulkdata/CFR/2016/title-29/CFR-2016-title29-vol5.xml",
+            "after": "https://www.govinfo.gov/bulkdata/CFR/2017/title-29/CFR-2017-title29-vol5.xml"
+          },
+          "correct": 4,
+          "false": [
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                3
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                4
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                6
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                7
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                10
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                1
+              ],
+              "after": []
+            },
+            {
+              "kind": "merge",
+              "before": [
+                2,
+                23
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                3
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                4
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                6
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                8
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                10
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                11
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                12
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                13
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                14
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                15
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                16
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                18
+              ],
+              "after": []
+            },
+            {
+              "kind": "merge",
+              "before": [
+                20,
+                21
+              ],
+              "after": [
+                8
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                22
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                24
+              ],
+              "after": []
+            }
+          ],
+          "missed": [
+            {
+              "kind": "merge",
+              "before": [
+                1,
+                3,
+                15,
+                16,
+                22,
+                24
+              ],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                2
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "merge",
+              "before": [
+                4,
+                6,
+                10,
+                18
+              ],
+              "after": [
+                4
+              ]
+            },
+            {
+              "kind": "merge",
+              "before": [
+                8,
+                13,
+                21
+              ],
+              "after": [
+                3
+              ]
+            },
+            {
+              "kind": "merge",
+              "before": [
+                11,
+                20
+              ],
+              "after": [
+                8
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                12
+              ],
+              "after": [
+                6
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                14
+              ],
+              "after": [
+                7
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                19
+              ],
+              "after": [
+                5
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                23
+              ],
+              "after": [
+                10
+              ]
+            }
+          ],
+          "deferred": [
+            {
+              "kind": "one_to_one",
+              "before": [
+                19
+              ],
+              "after": [
+                5
+              ]
+            }
+          ],
+          "structural_candidates_found": [],
+          "optimizer": "mixed-integer optimization"
+        },
+        {
+          "section": "14.9",
+          "sources": {
+            "before": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+            "after": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml"
+          },
+          "correct": 3,
+          "false": [
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                3
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                1
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                3
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                4
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                5
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                7
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                9
+              ],
+              "after": []
+            }
+          ],
+          "missed": [
+            {
+              "kind": "merge",
+              "before": [
+                1,
+                4,
+                5,
+                7,
+                9
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                3
+              ],
+              "after": [
+                3
+              ]
+            }
+          ],
+          "deferred": [],
+          "structural_candidates_found": [],
+          "optimizer": "linear assignment"
+        },
+        {
+          "section": "14.7",
+          "sources": {
+            "before": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+            "after": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml"
+          },
+          "correct": 2,
+          "false": [
+            {
+              "kind": "removal",
+              "before": [
+                3
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                6
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                7
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                10
+              ],
+              "after": []
+            }
+          ],
+          "missed": [
+            {
+              "kind": "merge",
+              "before": [
+                1,
+                6,
+                7,
+                10,
+                12
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                3
+              ],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                4
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                5
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                9
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                11
+              ],
+              "after": []
+            }
+          ],
+          "deferred": [
+            {
+              "kind": "one_to_one",
+              "before": [
+                1
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                4
+              ],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                5
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                9
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                11
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                12
+              ],
+              "after": []
+            }
+          ],
+          "structural_candidates_found": [],
+          "optimizer": "linear assignment"
+        }
+      ]
+    }
+  },
+  "updated": {
+    "source_hashes": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "alignment.py": "e173e9b927e9eaa3acf3f6f7e2294310f5eca65b7773cbb7ecace907b93a10db",
+      "baseline.py": "4097b405a753ebc103789b49641e22f01fb9e391f824560d31fe366ee39224c4",
+      "changes.py": "f344d42ef846f7a20a958e6a02b6c35d32e7d9badf499140651396c321cb7c22",
+      "compare.py": "9a83e9580dc5f4b80bb48dcac658d108dba08a2609f563a3146347f58c8040ef",
+      "contextual_encoder.py": "1f825857a59e77f9d3cba60fd6fb6c9dc0d845deb042dc7404b80765a6ab2c96",
+      "document.py": "4d5bc737281c8d279b95fb7242e33c18fe171c5666947b208a2182e09ad5e299",
+      "explain.py": "e55bd1c9b1567a9fdcc8891e8b534e688933693a5cd7168141b6cef2215d449e",
+      "main.py": "9c9e667c0715b0fb545776fc783b1a3363a3187d3beea8f692381757d13aa9b0",
+      "ordered_groups.py": "dd56e58cfdd49bb74840dc8ea6fa3f616ffa7373c4ad45c6f71c970b4eb3c7d8",
+      "reranker.py": "5a4d164d0da6ee10eb8bea0c68175bade1d402de681ff399cd5c669e2e3f6fa4",
+      "scoped_groups.py": "2e20995eb8ed3b3af9eb351e615d0d48f72ca4b7b554e71b703075993628d528",
+      "semantic_merges.py": "951faa1d7dae0d888b6ddf1bccd4885f043acc7604e2232770e532dfd3f52421",
+      "semantics.py": "5a81e043f17a317e0c723af7f2138a0ebed8098c2c0034a0c5081c61317327d5",
+      "sentence_groups.py": "9a2642b6329def1043f39dde4f5f3bb8207f310a15dba64502ba39c796d56ead",
+      "structural.py": "9f903f62f0d600371b185d03cd9f6c7acd64f4c9f3e0c862a9b24b1394f72b24"
+    },
+    "runtime": {
+      "semantic_splits": true
+    },
+    "merge_comparison": {
+      "totals": {
+        "large_nonadjacent_gold": 5,
+        "complete_large_proposals": 0,
+        "exact_large_merges": 0,
+        "false_merges": 2,
+        "false_large_nonadjacent_merges": 0,
+        "exact_merges_all_sizes": 0
+      },
+      "sections": {
+        "1910.23": {
+          "large_nonadjacent_gold": [
+            [
+              [
+                1,
+                3,
+                15,
+                16,
+                22,
+                24
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                6,
+                10,
+                18
+              ],
+              [
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                13,
+                21
+              ],
+              [
+                3
+              ]
+            ]
+          ],
+          "complete_large_proposals": [],
+          "exact_large_merges": [],
+          "false_merges": [
+            [
+              [
+                2,
+                23
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                20,
+                21
+              ],
+              [
+                8
+              ]
+            ]
+          ],
+          "false_large_nonadjacent_merges": []
+        },
+        "14.9": {
+          "large_nonadjacent_gold": [
+            [
+              [
+                1,
+                4,
+                5,
+                7,
+                9
+              ],
+              [
+                1
+              ]
+            ]
+          ],
+          "complete_large_proposals": [],
+          "exact_large_merges": [],
+          "false_merges": [],
+          "false_large_nonadjacent_merges": []
+        },
+        "14.7": {
+          "large_nonadjacent_gold": [
+            [
+              [
+                1,
+                6,
+                7,
+                10,
+                12
+              ],
+              [
+                1
+              ]
+            ]
+          ],
+          "complete_large_proposals": [],
+          "exact_large_merges": [],
+          "false_merges": [],
+          "false_large_nonadjacent_merges": []
+        }
+      }
+    },
+    "full_evaluation": {
+      "correct": 9,
+      "false": 35,
+      "missed": 17,
+      "precision": 0.20454545454545456,
+      "recall": 0.34615384615384615,
+      "f1": 0.2571428571428571,
+      "by_relation": {
+        "one_to_one": {
+          "correct": 3,
+          "false": 0,
+          "missed": 7,
+          "precision": 1.0,
+          "recall": 0.3,
+          "f1": 0.4615384615384615
+        },
+        "split": {
+          "correct": 0,
+          "false": 0,
+          "missed": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "merge": {
+          "correct": 0,
+          "false": 2,
+          "missed": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "addition": {
+          "correct": 0,
+          "false": 8,
+          "missed": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "removal": {
+          "correct": 6,
+          "false": 25,
+          "missed": 4,
+          "precision": 0.1935483870967742,
+          "recall": 0.6,
+          "f1": 0.2926829268292683
+        }
+      },
+      "candidate_recall": 0.3125,
+      "candidate_hits": 5,
+      "candidate_total": 16,
+      "candidate_count": 15,
+      "structural_candidates": {
+        "merge_total": 6,
+        "merge_hits": 0
+      },
+      "rewrite_hits": 0,
+      "rewrite_total": 0,
+      "deferred_passages": 10,
+      "passages": 61,
+      "missed_flagged": 7,
+      "median_ms_per_section": 338.2,
+      "section_results": [
+        {
+          "section": "1910.23",
+          "sources": {
+            "before": "https://www.govinfo.gov/bulkdata/CFR/2016/title-29/CFR-2016-title29-vol5.xml",
+            "after": "https://www.govinfo.gov/bulkdata/CFR/2017/title-29/CFR-2017-title29-vol5.xml"
+          },
+          "correct": 4,
+          "false": [
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                3
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                4
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                6
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                7
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                10
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                1
+              ],
+              "after": []
+            },
+            {
+              "kind": "merge",
+              "before": [
+                2,
+                23
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                3
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                4
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                6
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                8
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                10
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                11
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                12
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                13
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                14
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                15
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                16
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                18
+              ],
+              "after": []
+            },
+            {
+              "kind": "merge",
+              "before": [
+                20,
+                21
+              ],
+              "after": [
+                8
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                22
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                24
+              ],
+              "after": []
+            }
+          ],
+          "missed": [
+            {
+              "kind": "merge",
+              "before": [
+                1,
+                3,
+                15,
+                16,
+                22,
+                24
+              ],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                2
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "merge",
+              "before": [
+                4,
+                6,
+                10,
+                18
+              ],
+              "after": [
+                4
+              ]
+            },
+            {
+              "kind": "merge",
+              "before": [
+                8,
+                13,
+                21
+              ],
+              "after": [
+                3
+              ]
+            },
+            {
+              "kind": "merge",
+              "before": [
+                11,
+                20
+              ],
+              "after": [
+                8
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                12
+              ],
+              "after": [
+                6
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                14
+              ],
+              "after": [
+                7
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                19
+              ],
+              "after": [
+                5
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                23
+              ],
+              "after": [
+                10
+              ]
+            }
+          ],
+          "deferred": [
+            {
+              "kind": "one_to_one",
+              "before": [
+                19
+              ],
+              "after": [
+                5
+              ]
+            }
+          ],
+          "structural_candidates_found": [],
+          "optimizer": "mixed-integer optimization"
+        },
+        {
+          "section": "14.9",
+          "sources": {
+            "before": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+            "after": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml"
+          },
+          "correct": 3,
+          "false": [
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "addition",
+              "before": [],
+              "after": [
+                3
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                1
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                3
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                4
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                5
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                7
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                9
+              ],
+              "after": []
+            }
+          ],
+          "missed": [
+            {
+              "kind": "merge",
+              "before": [
+                1,
+                4,
+                5,
+                7,
+                9
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                3
+              ],
+              "after": [
+                3
+              ]
+            }
+          ],
+          "deferred": [],
+          "structural_candidates_found": [],
+          "optimizer": "linear assignment"
+        },
+        {
+          "section": "14.7",
+          "sources": {
+            "before": "https://www.govinfo.gov/bulkdata/CFR/2024/title-36/CFR-2024-title36-vol1.xml",
+            "after": "https://www.govinfo.gov/bulkdata/CFR/2025/title-36/CFR-2025-title36-vol1.xml"
+          },
+          "correct": 2,
+          "false": [
+            {
+              "kind": "removal",
+              "before": [
+                3
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                6
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                7
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                10
+              ],
+              "after": []
+            }
+          ],
+          "missed": [
+            {
+              "kind": "merge",
+              "before": [
+                1,
+                6,
+                7,
+                10,
+                12
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                3
+              ],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                4
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                5
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                9
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                11
+              ],
+              "after": []
+            }
+          ],
+          "deferred": [
+            {
+              "kind": "one_to_one",
+              "before": [
+                1
+              ],
+              "after": [
+                1
+              ]
+            },
+            {
+              "kind": "one_to_one",
+              "before": [
+                4
+              ],
+              "after": [
+                2
+              ]
+            },
+            {
+              "kind": "removal",
+              "before": [
+                5
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                9
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                11
+              ],
+              "after": []
+            },
+            {
+              "kind": "removal",
+              "before": [
+                12
+              ],
+              "after": []
+            }
+          ],
+          "structural_candidates_found": [],
+          "optimizer": "linear assignment"
+        }
+      ]
+    }
+  },
+  "checkpoints": {
+    "model.safetensors": "f65d0f325faadc1e121c319e2faa41170d3fa07d8c89abd48ca5358d9a223de2",
+    "model_qint8_arm64.onnx": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+    "model.onnx": "5d3e70fd0c9ff14b9b5169a51e957b7a9c74897afd0a35ce4bd318150c1d4d4a"
+  },
+  "previous_replay_verified": true
+}
